@@ -7,3 +7,5 @@ __pycache__/
 .brandworld/
 outputs/
 eval/results/*.sqlite
+site/
+.DS_Store

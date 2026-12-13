@@ -325,6 +325,20 @@ Please read this section before drawing conclusions from the numbers above.
   tone, implication or a claim phrased in new words, and it cannot tell "do not say
   eco-friendly" from "eco-friendly", so it blocks some harmless drafts.
 
+## Rollout pack
+
+[`rollout/README.md`](rollout/README.md) is a complete working pack for rolling this system
+out to one team: a fictional 40-person Fernlow brand and content team. It holds:
+
+- an 8-week adoption plan;
+- a readiness survey and readout;
+- three half-day facilitator packs whose exercises use the real CLI and the real eval cases;
+- quick-reference cards and an FAQ;
+- champions, comms, measurement and feedback.
+
+All of its data is synthetic. A script builds the measurement dashboard from that data,
+and GitHub Pages publishes it on every push to `main`.
+
 ## Project layout
 
 ```
@@ -337,6 +351,7 @@ eval/             test cases, rubric, baseline, review sheet; results/ (offline)
 examples/         finished offline example runs
 examples-live/    finished live example runs (Sonnet 5.5)
 tests/            pytest suite (runs offline)
+rollout/          rollout pack for a fictional 40-person team, with dashboard builder
 SPEC.md           the specification written before the build
 ```
 
