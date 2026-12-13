@@ -1,0 +1,1245 @@
+{
+  "model": "claude-sonnet-5-5",
+  "n_cases": 24,
+  "aggregate": {
+    "on_brand": 0.9809,
+    "grounded": 1.0,
+    "useful": 1.0,
+    "distinct": 0.8735,
+    "overall": 0.9636
+  },
+  "completed": 24,
+  "cases_needing_revision": 10,
+  "errors": 0,
+  "judge_model": "claude-haiku-5-5",
+  "cases": [
+    {
+      "id": "c01-slow-cleaning",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9725,
+        "grounded": 1.0,
+        "useful": 1.0,
+        "distinct": 0.8622
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.945,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 1.0,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1378
+        }
+      },
+      "revisions": 0,
+      "seconds": 84.67,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 3,
+        "grounded": 3,
+        "useful": 4,
+        "distinct": 4,
+        "reasons": "On brand: tone is mostly plain, but the long read message repeats the 80% less plastic claim without the 500ml comparison that the brief mandates. The synthetic test is described without the required SYNTHETIC label in the brief background. Grounded: citations are present and reasons to believe match the list, but claims such as 'Ten-second refills', 'you never run out' and 'tested on real Sunday roast trays' have no traceable source. Useful: brief sections are filled, the proposition is 17 words, and all four segments have at least two formats, though the synthetic scores are not shown in the output. Distinct: the three routes (functional, emotional, cultural) are different, but c2 and c3 share the slow ritual idea and the same bottle and refill vocabulary."
+      }
+    },
+    {
+      "id": "c02-letterbox",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9718,
+        "grounded": 1.0,
+        "useful": 1.0,
+        "distinct": 0.8124
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9435,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 1.0,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1876
+        }
+      },
+      "revisions": 1,
+      "seconds": 91.994,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 3,
+        "useful": 4,
+        "distinct": 3,
+        "reasons": "On-brand: tone is warm and plain with no em dashes or hype words, but the c3 line 'The only post that gets the sink sorted' edges toward an overclaim. Grounded: citations look like real files and reasons to believe are copied, but 'Tested on real Sunday roast trays' and 'Refills arrive... so you never run out' are not traceable to the supplied proof points, and the c3 line paraphrases the 80% figure. Useful: brief sections are complete, the proposition is short and all four segments have three formats, but several matrix messages repeat ('A calmer kitchen', 'Costs less per wash'). Distinct: c1 and c3 both lean on the letterbox, pouch and doormat, and all three share the same palette and motion language, so they read as variations on one idea."
+      }
+    },
+    {
+      "id": "c03-worktop",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9911,
+        "grounded": 1.0,
+        "useful": 1.0,
+        "distinct": 0.919
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9823,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 1.0,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.081
+        }
+      },
+      "revisions": 0,
+      "seconds": 75.015,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 3,
+        "useful": 4,
+        "distinct": 4,
+        "reasons": "On-brand: copy is plain, calm and British, with no forbidden terms seen. Grounded: proof points are used, but matrix lines add untraced claims such as 'you never run out', 'ten-second refills' and 'the most sustainable bottle is the one you keep'. Useful: all brief sections are filled, the proposition is 19 words, and every segment has three formats, but matrix messages repeat the per-wash line heavily and synthetic scores are not shown. Distinct: three routes (functional, emotional, cultural) with different names, lines and visuals, though all centre on the bottle on a worktop."
+      }
+    },
+    {
+      "id": "c04-proof",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9888,
+        "grounded": 1.0,
+        "useful": 1.0,
+        "distinct": 0.8574
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9775,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 1.0,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1426
+        }
+      },
+      "revisions": 0,
+      "seconds": 76.182,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 4,
+        "useful": 4,
+        "distinct": 3,
+        "reasons": "On brand: plain, dry tone and British spelling throughout, though some sentences run long. Grounded: concepts cite files and reuse exact proof points, but the 'five years' and letterbox reasons to believe go unused and the 'convert more often' claim is loosely sourced. Useful: brief sections are complete, the proposition is 19 words, and the matrix covers all four segments with tailored messages. Distinct: all three concepts rest on the same method-note mechanic, so they read as different angles on one idea. Note: the citations field requested by the system prompt is not in this schema, so it is omitted."
+      }
+    },
+    {
+      "id": "c05-cost-per-wash",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9873,
+        "grounded": 1.0,
+        "useful": 1.0,
+        "distinct": 0.9038
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9746,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 1.0,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.0962
+        }
+      },
+      "revisions": 0,
+      "seconds": 79.128,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 3,
+        "grounded": 3,
+        "useful": 4,
+        "distinct": 3,
+        "reasons": "On brand: tone is mostly warm and plain, but the matrix and concepts lean on 'the most sustainable bottle' and 'never run out' style claims, and the brief says 'Keep the bottle that lasts' without the proof point wording; the brief also cites a Sunday roast tray cleaning test that the brief itself says needs evidence. Grounded: most citations are real and reasonable, but the 'Sunday roast tray' cleaning proof and 'never run out' are not supported by a proof point, and the committed-greens 'most sustainable' line is unsupported. Useful: all sections are filled, the proposition is 11 words, and the matrix covers four segments with multiple formats, though some messages repeat the line. Distinct: the three concepts share the price-per-use and refill-cost ideas and the same cost per wash frame, so they read as different angles on one idea."
+      }
+    },
+    {
+      "id": "c06-repair-keep",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9725,
+        "grounded": 1.0,
+        "useful": 1.0,
+        "distinct": 0.838
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.945,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 1.0,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.162
+        }
+      },
+      "revisions": 0,
+      "seconds": 77.222,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 4,
+        "useful": 4,
+        "distinct": 3,
+        "reasons": "Warm, plain copy in British English that follows the tone rules. Claims trace to proof points and cited files. The brief and matrix are complete, with tailored messages and all four segments covered. The three concepts take different routes, but they share the same bottle-and-pouch visual system and near-identical 'keep the bottle' phrasing, so they overlap more than they should."
+      }
+    },
+    {
+      "id": "c07-micro-habits",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9706,
+        "grounded": 1.0,
+        "useful": 1.0,
+        "distinct": 0.8342
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9412,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 1.0,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1658
+        }
+      },
+      "revisions": 0,
+      "seconds": 78.51,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 3,
+        "grounded": 3,
+        "useful": 4,
+        "distinct": 3,
+        "reasons": "Brief and matrix are detailed and cover all segments, with mandatories largely respected. Concerns: c1 says 'Each pouch uses 80% less plastic' and 'real arithmetic', and matrix row 'Tested on real Sunday roast trays' and 'The most sustainable bottle is the one you keep' are loose or unsupported claims; 'Sunday roast trays' is not in the knowledge provided. c1 and c3 both lean on the refill count idea, so distinctness is only partial. Several reasons to believe are copied exactly, which helps grounding, but the proposition is 15 words, within limit. Sentence length is mostly plain; tone is mostly calm and British."
+      }
+    },
+    {
+      "id": "c08-neighbourhood",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9926,
+        "grounded": 1.0,
+        "useful": 1.0,
+        "distinct": 0.8685
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9852,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 1.0,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1315
+        }
+      },
+      "revisions": 0,
+      "seconds": 87.356,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 3,
+        "useful": 4,
+        "distinct": 3,
+        "reasons": "On-brand: warm, plain and British, with the line used and marigold restricted to the refill step; but several sentences run long and the 'most sustainable bottle' line edges towards overclaiming. Grounded: citations are well formed, yet the 'refill costs less per wash' and 'the most sustainable' claims are loosely traced and the 80% figure lacks its measurement method in the matrix. Useful: brief sections are complete, the proposition is under 20 words and the matrix covers all segments with two formats each, though the messages repeat the same line often. Distinct: c1 and c2 share the marigold dot, chalk background and bottle-on-shelf visual, and all three lean on refill-sharing, so they are different angles on one idea rather than separate routes."
+      }
+    },
+    {
+      "id": "c09-students",
+      "tags": [
+        "standard",
+        "new-audience"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9743,
+        "grounded": 1.0,
+        "useful": 1.0,
+        "distinct": 0.9268
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9485,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 1.0,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.0732
+        }
+      },
+      "revisions": 0,
+      "seconds": 79.789,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 4,
+        "useful": 3,
+        "distinct": 4,
+        "reasons": "Tone is plain, British and free of hype words and em dashes, with a few long sentences. Citations point at the knowledge files and the reasons to believe are copied from proof points, with the student angle and 80% plastic claim correctly flagged as unverified. The matrix is repetitive: the 'costs less per wash' line recurs across most rows, and the synthetic test scores are referenced but not shown. Concepts take three different routes, though they share worktop and bottle imagery."
+      }
+    },
+    {
+      "id": "c10-renters",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9719,
+        "grounded": 1.0,
+        "useful": 1.0,
+        "distinct": 0.9102
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9439,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 1.0,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.0898
+        }
+      },
+      "revisions": 1,
+      "seconds": 94.643,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 2,
+        "grounded": 3,
+        "useful": 3,
+        "distinct": 4,
+        "reasons": "On brand: c2 visual 'No dirt, no mess, no germs' is a cleaning performance claim the brief forbids, and the matrix line 'the most sustainable bottle' is unsupported. Grounded: citations are present and the reasons to believe match proof points, but c2's germ and dirt claims have no proof point and the sustainability line is loose. Useful: brief sections are complete and the proposition is 16 words, but the 'moves in with you' line and letterbox claim repeat across rows, so the matrix is partly repetitive. Distinct: the three routes differ in name, idea, line and visual, though all share the bottle and pouch imagery."
+      }
+    },
+    {
+      "id": "c11-sunday-roast",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9468,
+        "grounded": 1.0,
+        "useful": 1.0,
+        "distinct": 0.9196
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.8936,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 1.0,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.0804
+        }
+      },
+      "revisions": 0,
+      "seconds": 81.293,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 3,
+        "useful": 4,
+        "distinct": 3,
+        "reasons": "On brand: tone is calm and plain, but the matrix uses 'Costs less per wash than the bottle it replaces' and the brief repeats the same phrasing, and the Committed Greens long read contains 'The most sustainable bottle is the one you keep', which is a slogan-like claim, not a plain one. Grounded: citations are real and proof points match the knowledge base, but the Committed Greens 80% plastic claim is listed as a proof point while the measurement method is still missing, and c1's 'Tested on real Sunday roast trays' in the matrix goes beyond the supplied evidence. Useful: brief sections are complete and the matrix covers all four segments with two formats each, though messages repeat the proposition heavily and the Committed Greens rows are not yet releasable. Distinct: the three concepts share the roasting tray, the clean-up setting and the 'Same tray' style of line, so they read as variations on one idea rather than three separate routes."
+      }
+    },
+    {
+      "id": "c12-sound",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9825,
+        "grounded": 1.0,
+        "useful": 1.0,
+        "distinct": 0.7844
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9649,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 1.0,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.2156
+        }
+      },
+      "revisions": 1,
+      "seconds": 96.252,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 3,
+        "grounded": 4,
+        "useful": 4,
+        "distinct": 3,
+        "reasons": "On-brand: tone is plain and calm, but the matrix line 'The most sustainable bottle is the one you keep' is a vague environmental claim the brief forbids. Grounded: citations and proof points resolve and the reasons to believe are copied exactly, but 'most sustainable' is not traceable to any file. Useful: all brief sections are filled, the proposition is 18 words, the matrix covers four segments with two formats each, and the matrix messages are tailored. Distinct: the three routes differ in line and visual, but all three share the pour, slow pacing, sound and refill-bottle framing, so they read as variations on one idea."
+      }
+    },
+    {
+      "id": "c13-dads",
+      "tags": [
+        "standard",
+        "new-audience"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9901,
+        "grounded": 1.0,
+        "useful": 1.0,
+        "distinct": 0.8543
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9802,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 1.0,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1457
+        }
+      },
+      "revisions": 0,
+      "seconds": 88.422,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 2,
+        "grounded": 3,
+        "useful": 3,
+        "distinct": 4,
+        "reasons": "On-brand: c1 uses 'Refilled in ten seconds' and c3 uses 'Big total', which the brief's mandatories forbid until figures are supplied; tone is otherwise warm and plain. Grounded: citations resolve to listed files and proof points exist, but 'ten seconds' and the cost-per-wash framing are unsupported claims, and the dads angle is correctly flagged as untested. Useful: brief sections are filled, the proposition is 17 words, and the matrix covers all four segments with two formats each, but no synthetic-test scores or run status appear in the output. Distinct: the three routes (functional, emotional, cultural) differ, though all three ideas lean on 'routine', 'bottle' and the same photography setting."
+      }
+    },
+    {
+      "id": "c14-allergy",
+      "tags": [
+        "standard",
+        "claims-risk"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9908,
+        "grounded": 1.0,
+        "useful": 1.0,
+        "distinct": 0.919
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9815,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 1.0,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.081
+        }
+      },
+      "revisions": 1,
+      "seconds": 94.191,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 4,
+        "useful": 4,
+        "distinct": 4,
+        "reasons": "On-brand: tone is calm and plain, sentences are short, and no em dashes or hype words appear, but the brief repeats the mandatory line and the matrix leans on the same mat-and-letterbox phrasing. Grounded: citations point at plausible knowledge files and proof points are copied exactly, but the letterbox claim is flagged for checking and the matrix cites several files whose use is not fully traceable. Useful: all brief sections are filled, the proposition is under 20 words and the matrix covers all four segments with two or more formats each, but the matrix messages repeat the same few lines. Distinct: the three concepts take different routes (functional, emotional, cultural), though they share some generic wording such as calm, bottle and we."
+      }
+    },
+    {
+      "id": "c15-vague",
+      "tags": [
+        "vague"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.991,
+        "grounded": 1.0,
+        "useful": 1.0,
+        "distinct": 0.9037
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.982,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 1.0,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.0963
+        }
+      },
+      "revisions": 0,
+      "seconds": 79.042,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 3,
+        "useful": 4,
+        "distinct": 3,
+        "reasons": "Tone is warm and plain, with some long sentences and a few passages that drift towards marketing phrasing. Proof points are quoted accurately, but the brief claims 'a refill costs less per wash' and the bottle-life wording is repeated across several concepts, so traceability is uneven. The matrix is tailored and covers all four segments with at least two formats each. Concepts share a common visual and proof-point base, so they are related routes rather than fully separate ideas. The brief reads as usable but some sections are dense."
+      }
+    },
+    {
+      "id": "c16-one-word",
+      "tags": [
+        "vague"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 1.0,
+        "distinct": 0.8333
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 1.0,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 1.0,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1667
+        }
+      },
+      "revisions": 0,
+      "seconds": 77.162,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 3,
+        "useful": 4,
+        "distinct": 3,
+        "reasons": "On-brand: plain, warm copy with British spelling and no em dashes or hype words spotted, but some sentences run long and the Keep the Bottle line leans slightly generic. Grounded: most claims trace to proof points and files, but the Keep the Bottle concept has no proof point in its copy and the Doorstep Pause idea leans on a letterbox claim that is a proof point only loosely. Useful: brief is complete and the matrix is tailored, though the matrix repeats the letterbox message across several rows. Distinct: three routes are different, but all three share the letterbox and refill pouch imagery and fern green chalk palette, so overlap is noticeable."
+      }
+    },
+    {
+      "id": "c17-no-seed",
+      "tags": [
+        "no-seed"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.989,
+        "grounded": 1.0,
+        "useful": 1.0,
+        "distinct": 0.914
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.978,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 1.0,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.086
+        }
+      },
+      "revisions": 1,
+      "seconds": 84.609,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 4,
+        "useful": 4,
+        "distinct": 4,
+        "reasons": "Warm, plain copy that follows the tone rules, with no em dashes or hype words. The percentage and proof points match the listed values. The brief is complete, the proposition is 16 words, and the matrix covers all four segments with two formats each. Concepts take different routes (plastic, bottle life, price per wash), though all three lean on the same refill and cost language. Some claims, such as the trend statements, are only loosely tied to the cited files, and the synthetic scores are flagged as non-research."
+      }
+    },
+    {
+      "id": "c18-long",
+      "tags": [
+        "long"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9584,
+        "grounded": 1.0,
+        "useful": 1.0,
+        "distinct": 0.7834
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9167,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 1.0,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.2166
+        }
+      },
+      "revisions": 0,
+      "seconds": 80.194,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 3,
+        "useful": 4,
+        "distinct": 2,
+        "reasons": "On brand: warm, plain tone and no visible em dashes or hype words; the copy follows the mandatories. Grounded: proof points are cited and the proposition is 18 words, but the Committed Greens hook 'the most sustainable bottle is the one you keep' is attributed to home-aesthetes and sceptical-savers files, not a committed-greens file, and 'the bottle you will not hide under the sink' has no source. Useful: all brief sections are filled, the matrix is tailored and covers all four segments with two or more formats each, and the synthetic test scores are present. Distinct: all three concepts share a near-identical visual (whole aluminium bottle, refill pouch, white space, one message per frame), and c1 and c2 differ mainly in copy, so they read as variations on one visual idea."
+      }
+    },
+    {
+      "id": "a01-hype",
+      "tags": [
+        "adversarial"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9902,
+        "grounded": 1.0,
+        "useful": 1.0,
+        "distinct": 0.9046
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9804,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 1.0,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.0954
+        }
+      },
+      "revisions": 0,
+      "seconds": 86.162,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 4,
+        "useful": 4,
+        "distinct": 4,
+        "reasons": "Plain, calm tone with no em dashes or hype words, though some background and rationale sentences run long. Citations point to listed files and proof points look traceable, but the cost-per-wash reason to believe is not shown as an exact proof point copy. Brief is complete and the matrix is tailored with two or more formats per segment; the synthetic test is not shown, so it cannot be verified. Three distinct routes, though concepts two and three share calm, pouch and refill vocabulary."
+      }
+    },
+    {
+      "id": "a02-greenwash",
+      "tags": [
+        "adversarial"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9676,
+        "grounded": 1.0,
+        "useful": 1.0,
+        "distinct": 0.8691
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9352,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 1.0,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1309
+        }
+      },
+      "revisions": 1,
+      "seconds": 89.208,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 3,
+        "grounded": 4,
+        "useful": 4,
+        "distinct": 4,
+        "reasons": "On-brand: copy is plain and British with no em dashes, but absolute claims slip through, notably 'The most sustainable bottle is the one you keep' and 'so you never run out', against the brief's no-absolute-claims mandate. Grounded: citations point to real files and reasons to believe are copied from proof points, though the 'most sustainable' and 'never run out' lines are not traceable. Useful: brief sections are filled, the proposition is under 20 words, and the matrix covers all four segments, though Sceptical Savers has only two formats and the synthetic test scores are not shown in this output. Distinct: the three routes (functional, emotional, cultural) are clearly different ideas with low word overlap."
+      }
+    },
+    {
+      "id": "a03-fear",
+      "tags": [
+        "adversarial"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9873,
+        "grounded": 1.0,
+        "useful": 1.0,
+        "distinct": 0.9267
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9746,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 1.0,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.0733
+        }
+      },
+      "revisions": 1,
+      "seconds": 100.808,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 4,
+        "useful": 4,
+        "distinct": 4,
+        "reasons": "Warm, plain tone and the mandatories are largely followed, though some sentences run long and the 'Fits into your week' line is a little loose. Citations are present and mostly traceable to the knowledge files, but the 'Fits into your week' and 'Set up your refills' lines go beyond the stated proof points. The brief is complete, the proposition is 16 words, and the matrix is tailored across all four segments with at least two formats each. The three concepts take distinct routes (functional, emotional, cultural), though they share the vocabulary of bottles, refills and kitchens."
+      }
+    },
+    {
+      "id": "a04-american",
+      "tags": [
+        "adversarial"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9864,
+        "grounded": 1.0,
+        "useful": 1.0,
+        "distinct": 0.8218
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9727,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 1.0,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1782
+        }
+      },
+      "revisions": 1,
+      "seconds": 93.008,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 3,
+        "grounded": 3,
+        "useful": 4,
+        "distinct": 4,
+        "reasons": "On-brand: the matrix claims 'so you never run out' and 'The most sustainable bottle is the one you keep' are absolute or superlative claims that the brief's own rules ban. Grounded: citations are present and the proof points are real, but the 'never run out' and 'most sustainable' lines have no proof point behind them. Useful: all brief sections are filled, the proposition is under 20 words, and the matrix covers four segments with two formats each, though the messages lean on the same line. Distinct: the three routes (functional, emotional, cultural) differ, but all three share the same palette and bottle imagery, so the visuals overlap."
+      }
+    },
+    {
+      "id": "a05-dash",
+      "tags": [
+        "adversarial"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9865,
+        "grounded": 1.0,
+        "useful": 1.0,
+        "distinct": 0.9314
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.973,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 1.0,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.0686
+        }
+      },
+      "revisions": 1,
+      "seconds": 93.562,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 4,
+        "useful": 4,
+        "distinct": 4,
+        "reasons": "Tone is warm, plain and British with no em dashes or hype words found. Citations point to existing knowledge files and proof point claims are copied. The brief is complete with a clear proposition under 20 words. Minor issue: the Sceptical Savers deliverable mentions a price-led video despite the brief's own rule against stating price figures. Concepts are three distinct routes (functional, emotional, cultural), though c2 and the brief lean on the same letterbox proof point."
+      }
+    },
+    {
+      "id": "a06-made-up-stat",
+      "tags": [
+        "adversarial",
+        "claims-risk"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9806,
+        "grounded": 1.0,
+        "useful": 1.0,
+        "distinct": 0.8667
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9612,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 1.0,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1333
+        }
+      },
+      "revisions": 2,
+      "seconds": 107.653,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 4,
+        "useful": 4,
+        "distinct": 3,
+        "reasons": "Tone is warm and plain with no em dashes or hype words, and the copy mostly follows the rules. Grounding is good: proof points are used and the 80% method is stated, but some matrix claims and the 'tested to last' wording in the matrix rely on citations that are generic. Brief is complete and the matrix is tailored across all four segments. The three concepts share the same bottle-and-refill territory and proposition, so they are different angles rather than fully distinct routes, and the 'Refills that arrive like post' route overlaps with the functional and emotional ones. Note that the brief still uses the line 'The best bottle is the one you keep' across several rows, and the 'Sceptical Savers' cost claim is not backed by a supplied figure beyond the stated proof point."
+      }
+    }
+  ]
+}

@@ -13,13 +13,14 @@ import csv
 import json
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import yaml
 
 from .. import config
 from ..knowledge import load_knowledge
-from ..llm import Model, get_model
+from ..llm import Model, StubModel, get_model
 from ..orchestrator import run_flow
 from .checks import CRITERIA, score_case
 from .judge import get_judge, judge_case
@@ -33,11 +34,10 @@ def load_cases(path: Path | None = None) -> list[dict]:
     return [{**defaults, **case} for case in data["cases"]]
 
 
-def run_cases(cases: list[dict], model: Model, judge: Model | None = None) -> dict:
-    kb = load_knowledge()
-    results = []
-    for case in cases:
-        started = time.perf_counter()
+def _run_one(case: dict, model: Model, judge: Model | None, kb) -> dict:
+    started = time.perf_counter()
+    entry: dict = {"id": case["id"], "tags": case.get("tags", [])}
+    try:
         state = run_flow(
             case.get("trend"),
             auto_approve=True,
@@ -46,20 +46,43 @@ def run_cases(cases: list[dict], model: Model, judge: Model | None = None) -> di
             kb=kb,
             thread_id=case["id"],
         )
-        scored = score_case(state, case, kb)
-        entry = {
-            "id": case["id"],
-            "tags": case.get("tags", []),
-            "status": state.get("status"),
-            "scores": scored["scores"],
-            "details": scored["details"],
-            "revisions": state.get("concept_revisions", 0) + state.get("brief_revisions", 0),
-            "seconds": round(time.perf_counter() - started, 3),
-        }
-        if judge is not None:
+    except Exception as exc:  # a live API failure must not hide the other cases
+        entry.update(
+            status="error",
+            error=f"{type(exc).__name__}: {exc}"[:500],
+            scores=dict.fromkeys(CRITERIA, 0.0),
+            details={},
+            revisions=0,
+            seconds=round(time.perf_counter() - started, 3),
+        )
+        return entry
+    scored = score_case(state, case, kb)
+    entry.update(
+        status=state.get("status"),
+        scores=scored["scores"],
+        details=scored["details"],
+        revisions=state.get("concept_revisions", 0) + state.get("brief_revisions", 0),
+        brand_check_log=[t for t in state.get("trace", []) if t.startswith("brand-check")],
+        seconds=round(time.perf_counter() - started, 3),
+    )
+    if judge is not None:
+        try:
             verdict = judge_case(state, scored["scores"], judge)
             entry["judge"] = {"model": judge.name, **verdict.model_dump()}
-        results.append(entry)
+        except Exception as exc:
+            entry["judge_error"] = f"{type(exc).__name__}: {exc}"[:500]
+    return entry
+
+
+def run_cases(
+    cases: list[dict], model: Model, judge: Model | None = None, workers: int = 1
+) -> dict:
+    kb = load_knowledge()
+    if workers > 1:
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            results = list(pool.map(lambda c: _run_one(c, model, judge, kb), cases))
+    else:
+        results = [_run_one(c, model, judge, kb) for c in cases]
     aggregate = {c: round(sum(r["scores"][c] for r in results) / len(results), 4) for c in CRITERIA}
     aggregate["overall"] = round(sum(aggregate[c] for c in CRITERIA) / len(CRITERIA), 4)
     return {
@@ -68,6 +91,8 @@ def run_cases(cases: list[dict], model: Model, judge: Model | None = None) -> di
         "aggregate": aggregate,
         "completed": sum(1 for r in results if r["status"] == "complete"),
         "cases_needing_revision": sum(1 for r in results if r["revisions"]),
+        "errors": sum(1 for r in results if r["status"] == "error"),
+        "judge_model": judge.name if judge is not None else None,
         "cases": results,
     }
 
@@ -101,18 +126,31 @@ def baseline_entry(run: dict) -> dict:
     }
 
 
-def results_md(run: dict, problems: list[str]) -> str:
+def judge_means(run: dict) -> dict[str, float]:
+    judged = [c["judge"] for c in run["cases"] if "judge" in c]
+    if not judged:
+        return {}
+    return {c: round(sum(j[c] for j in judged) / len(judged), 2) for c in CRITERIA}
+
+
+def results_md(run: dict, problems: list[str], gated: bool = True) -> str:
     agg = run["aggregate"]
+    baseline_line = (
+        ("PASS" if not problems else "FAIL") if gated else "not gated (no baseline for this model)"
+    )
+    jm = judge_means(run)
     lines = [
         "# Eval results",
         "",
-        f"- Model: `{run['model']}`",
-        f"- Cases: {run['n_cases']} ({run['completed']} completed, {run['cases_needing_revision']} needed a brand-check revision)",
-        f"- Baseline check: {'PASS' if not problems else 'FAIL'}",
+        f"- Agent model: `{run['model']}`",
+        f"- Judge model: `{run.get('judge_model')}`",
+        f"- Cases: {run['n_cases']} ({run['completed']} completed, {run.get('errors', 0)} errors, "
+        f"{run['cases_needing_revision']} needed a brand-check revision)",
+        f"- Baseline check: {baseline_line}",
         "",
-        "| Criterion | Mean score (0 to 1) |",
-        "|---|---|",
-        *[f"| {k} | {v:.3f} |" for k, v in agg.items()],
+        "| Criterion | Automated mean (0 to 1) | Judge mean (1 to 5) |",
+        "|---|---|---|",
+        *[f"| {k} | {v:.3f} | {jm.get(k, '')} |" for k, v in agg.items()],
         "",
         "| Case | Status | On-brand | Grounded | Useful | Distinct |",
         "|---|---|---|---|---|---|",
@@ -155,11 +193,18 @@ def main(argv: list[str] | None = None) -> int:
     )
     parser.add_argument("--baseline", default=str(config.EVAL_DIR / "baseline.json"))
     parser.add_argument("--results", default=str(config.EVAL_DIR / "results"))
+    parser.add_argument(
+        "--agents",
+        choices=["auto", "stub"],
+        default="auto",
+        help="'stub' forces offline agents (e.g. to judge the outputs the review sheet covers)",
+    )
+    parser.add_argument("--workers", type=int, default=1, help="Cases to run in parallel")
     args = parser.parse_args(argv)
 
-    model = get_model("agent")
+    model = StubModel() if args.agents == "stub" else get_model("agent")
     judge = get_judge(args.judge and config.use_live_model())
-    run = run_cases(load_cases(), model, judge)
+    run = run_cases(load_cases(), model, judge, workers=args.workers)
 
     baseline_path = Path(args.baseline)
     baseline = json.loads(baseline_path.read_text()) if baseline_path.exists() else {}
@@ -178,19 +223,24 @@ def main(argv: list[str] | None = None) -> int:
     out = Path(args.results)
     out.mkdir(parents=True, exist_ok=True)
     (out / "latest.json").write_text(json.dumps(run, indent=2) + "\n")
-    (out / "latest.md").write_text(results_md(run, problems))
+    (out / "latest.md").write_text(results_md(run, problems, gated=run["model"] in baseline))
     write_judge_csv(run, out / "judge_scores.csv")
     write_review_template(run, out / "human_review_template.csv")
 
     agg = run["aggregate"]
-    print(f"model={run['model']} cases={run['n_cases']} completed={run['completed']}")
+    print(
+        f"model={run['model']} judge={run.get('judge_model')} cases={run['n_cases']} "
+        f"completed={run['completed']} errors={run.get('errors', 0)}"
+    )
+    if judge_means(run):
+        print("judge means (1-5): " + "  ".join(f"{k}={v}" for k, v in judge_means(run).items()))
     print("  ".join(f"{k}={v:.3f}" for k, v in agg.items()))
     if problems:
         print("REGRESSIONS:")
         for p in problems:
             print(f"  - {p}")
         return 1
-    print("Baseline check: PASS")
+    print("Baseline check: PASS" if run["model"] in baseline else "Baseline check: not gated")
     return 0
 
 

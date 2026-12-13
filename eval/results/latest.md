@@ -1,16 +1,17 @@
 # Eval results
 
-- Model: `stub`
-- Cases: 24 (24 completed, 6 needed a brand-check revision)
+- Agent model: `stub`
+- Judge model: `stub`
+- Cases: 24 (24 completed, 0 errors, 6 needed a brand-check revision)
 - Baseline check: PASS
 
-| Criterion | Mean score (0 to 1) |
-|---|---|
-| on_brand | 0.995 |
-| grounded | 1.000 |
-| useful | 0.905 |
-| distinct | 0.864 |
-| overall | 0.941 |
+| Criterion | Automated mean (0 to 1) | Judge mean (1 to 5) |
+|---|---|---|
+| on_brand | 0.995 | 5.0 |
+| grounded | 1.000 | 5.0 |
+| useful | 0.905 | 5.0 |
+| distinct | 0.864 | 4.38 |
+| overall | 0.941 |  |
 
 | Case | Status | On-brand | Grounded | Useful | Distinct |
 |---|---|---|---|---|---|

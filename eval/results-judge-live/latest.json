@@ -1,0 +1,1245 @@
+{
+  "model": "stub",
+  "n_cases": 24,
+  "aggregate": {
+    "on_brand": 0.9951,
+    "grounded": 1.0,
+    "useful": 0.9048,
+    "distinct": 0.8638,
+    "overall": 0.9409
+  },
+  "completed": 24,
+  "cases_needing_revision": 6,
+  "errors": 0,
+  "judge_model": "claude-haiku-5-5",
+  "cases": [
+    {
+      "id": "c01-slow-cleaning",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8426
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9875,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1574
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.561,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 3,
+        "useful": 3,
+        "distinct": 3,
+        "reasons": "On-brand: British spelling, plain copy and no em dashes, but 'timely' and 'satisfying' edge toward generic. Grounded: proof points are copied exactly, yet 'never run out', 'the ten-second refill', 'show code' and 'real kitchens' have no visible support in the knowledge files. Useful: brief sections and four-segment matrix are complete, but matrix messages repeat one line across rows and the synthetic test output is not shown. Distinct: routes differ and names and visuals are separate, but all three ideas reuse the same trend phrase, insight and bottle framing."
+      }
+    },
+    {
+      "id": "c02-letterbox",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9879,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8663
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9759,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1337
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.527,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 3,
+        "grounded": 3,
+        "useful": 3,
+        "distinct": 2,
+        "reasons": "On brand: tone is mostly plain and warm, but the 'Never run out' and 'Keep the bottle. Refill the habit.' lines edge towards generic copy, and the brief sits close to a hype-free but bland register. Grounded: proof points match world.yaml exactly and citations are real files, but the trend 'refill subscriptions posted through the letterbox' and the 'Refill intention gap' insight are repeated across all three concepts, and the 'ten-second refill' and 'show code' CTAs are not clearly traceable to provided proof points. Useful: brief sections are filled and the matrix covers all four segments with two or more formats each, but the messages repeat the same two sentences across rows, limiting tailoring, and the matrix uses 'Swipe to see how we measured it' twice with a mismatched message for home-aesthetes. Distinct: the three concepts share the same trend, the same insight, the same letterbox framing and near identical idea wording, so they read as variations on one route rather than three routes."
+      }
+    },
+    {
+      "id": "c03-worktop",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8437
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9875,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1563
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.578,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 3,
+        "useful": 2,
+        "distinct": 3,
+        "reasons": "Tone is plain, warm and British with no em dashes or hype words, but c3's visual shows only pouches while the mandatory says to show the bottle whole. Grounding is mostly traceable, though 'Refill pouches fit through a standard UK letterbox', 'Use the show code' and 'Find Fernlow in store' have no visible proof point or source. Useful is weak: the synthetic test output is missing, and every matrix row for a segment repeats the same proposition line, so messages are not tailored. Distinct: the three concepts share the same trend and insight and overlap in idea wording, though names and lines differ."
+      }
+    },
+    {
+      "id": "c04-proof",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8185
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9875,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1815
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.603,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 3,
+        "useful": 3,
+        "distinct": 3,
+        "reasons": "On-brand: British spelling, short sentences, sentence case, no exclamation marks, and no em dashes. Grounded: proof points are copied exactly, but the matrix messages add 'so you never run out', the 'show code' CTA and 'find Fernlow in store' have no clear source, and matrix citations point only at audience files. Useful: the brief is complete and the proposition is short, but the matrix repeats one message across most rows, the synthetic test scores are missing, and the run status is not shown. Distinct: the three concepts take different routes, but all three share the same trend framing and the same insight, so they overlap."
+      }
+    },
+    {
+      "id": "c05-cost-per-wash",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8474
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9875,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1526
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.595,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 3,
+        "useful": 3,
+        "distinct": 3,
+        "reasons": "On-brand: plain, British, no exclamation marks or hype words, but the 'bottle you will not hide under the sink' and 'the bottle you keep' lines lean a little generic. Grounded: citations are present and proof points are quoted exactly, but 'never run out', 'show code' and the ten-second refill mechanic are not in the knowledge base. Useful: all brief sections and all ten deliverables are covered, but most matrix messages repeat one line, and no synthetic test scores appear. Distinct: three routes (functional, emotional, cultural), but all share one trend, one insight and the same price-per-wash message, so they are angles on one idea."
+      }
+    },
+    {
+      "id": "c06-repair-keep",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8461
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9875,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1539
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.585,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 3,
+        "useful": 3,
+        "distinct": 3,
+        "reasons": "On-brand: warm, plain copy with sentence-case headlines and no em dashes, but the 'show code' and 'in store' CTAs drift toward promotional tone. Grounded: most claims trace to the proof points, but 'show code' and 'Find Fernlow in store' have no support in the knowledge provided, and the matrix cites only audience files. Useful: the brief is complete and the proposition is short, but most matrix rows repeat one message, and the output has no synthetic test scores or run status. Distinct: the three routes differ, but all three rest on the same trend, insight and wording."
+      }
+    },
+    {
+      "id": "c07-micro-habits",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8649
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9875,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1351
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.069,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 3,
+        "grounded": 3,
+        "useful": 3,
+        "distinct": 3,
+        "reasons": "On brand: plain, short copy with no exclamation marks, but c3's visual shows pouches without the bottle, breaking a mandatory. Unproven claims ('never run out', 'how we measured it') appear in knowledge/audiences/busy-practicals.yaml and committed-greens.yaml message hooks. Grounded: citations exist and proof points are copied exactly, but 'never run out' and 'the bottle you will not hide under the sink' are not traceable to knowledge/brand/world.yaml. Useful: all four segments have three formats and the brief is complete, but only five distinct messages across twelve rows, and no synthetic test scores or run status are shown. Distinct: all three concepts reuse the same trend and insight (knowledge/category/insights.md 'Performance doubt'), and c1 and c3 both lead on refill economics, so they are different angles on one idea. Schema has no citations field, so file paths are given here instead."
+      }
+    },
+    {
+      "id": "c08-neighbourhood",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8347
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9875,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1653
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.081,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 3,
+        "useful": 3,
+        "distinct": 3,
+        "reasons": "On brand: British spelling, plain copy, no em dashes or hype words spotted. Grounded: proof points are copied exactly, but c3's visual omits the bottle, breaking a mandatory, and claims like 'how we measured it' and the 'show code' and 'first refill for less' offers are not in the knowledge provided. Useful: brief sections are filled and the proposition is 11 words, but the matrix has only four distinct messages across twelve rows, and no synthetic test scores are shown. Distinct: all three concepts reuse the same trend, insight and proof-point family, so they are different angles on one idea."
+      }
+    },
+    {
+      "id": "c09-students",
+      "tags": [
+        "standard",
+        "new-audience"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8487
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9875,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1513
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.149,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 3,
+        "useful": 2,
+        "distinct": 3,
+        "reasons": "On brand: warm, plain and British, with no em dashes or hype words, but the 'never run out' and 'not hide under the sink' lines stretch the tone a little. Grounded: proof points are copied exactly and every object cites files, but 'here is how we measured it' and 'never run out' go beyond the knowledge provided. Useful: the brief is complete and the proposition is short, but the matrix repeats one message across most rows, the CTAs are duplicated, and there is no synthetic test scoring or visible run status. Distinct: the routes differ (functional, emotional, cultural) and the names and visuals vary, but all three ideas lean on the same trend, the same insight and the same tone citation."
+      }
+    },
+    {
+      "id": "c10-renters",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8619
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9875,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1381
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.134,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 3,
+        "useful": 3,
+        "distinct": 3,
+        "reasons": "Tone is mostly warm and plain with no em dashes or exclamation marks. Grounded is weaker: 'never run out' and 'how we measured it' go beyond the proof points, and the emotional concept's 'calmer kitchen' is not traced to a file. Useful is complete but the matrix repeats one message across most rows and reuses CTAs, and no synthetic test output is shown. Distinct: all three concepts share the same trend, insight, citations and bottle visual, so they are angles on one idea."
+      }
+    },
+    {
+      "id": "c11-sunday-roast",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8627
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 1.0,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1373
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.09,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 3,
+        "useful": 3,
+        "distinct": 4,
+        "reasons": "On-brand: plain, short copy in British spelling with no em dashes, but the matrix messages stack a long repeated line and some CTAs feel generic. Grounded: proof points are copied exactly and citations point at real files, but claims such as 'Same clean', 'never run out', 'here is how we measured it' and 'show code' are not traceable to the knowledge provided. Useful: the brief is filled and the matrix covers four segments with three formats each, but the proposition is short, the messages are highly repetitive, and no synthetic test results appear in the output. Distinct: the three routes (functional, emotional, cultural) are genuinely different, though all three share the same trend phrase and the 'refill' and 'bottle' vocabulary."
+      }
+    },
+    {
+      "id": "c12-sound",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9936,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8858
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9873,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1142
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.088,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 3,
+        "useful": 3,
+        "distinct": 3,
+        "reasons": "On-brand: plain, warm copy with short sentences and no em dashes or hype words, though the matrix repeats one long combined message. Grounded: proof points are copied exactly and citations exist, but claims such as 'ten-second refill', 'you never run out', 'how we measured it' and 'show code' are not in the proof points. Useful: brief sections are complete, the proposition is short and all four segments have three formats, but the synthetic test output is missing and the matrix messages are repetitive. Distinct: all three concepts build on the same trend and the same insight, so they read as angles on one idea."
+      }
+    },
+    {
+      "id": "c13-dads",
+      "tags": [
+        "standard",
+        "new-audience"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8598
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 1.0,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1402
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.284,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 3,
+        "useful": 3,
+        "distinct": 3,
+        "reasons": "Tone is warm and plain with no em dashes or hype words. Grounding is weakened by matrix claims such as 'never run out' and the 'show code' CTA, which have no clear proof point. The brief is complete, but the matrix messages repeat heavily and no synthetic test scores appear in the output. All three concepts share the same trend and insight and reuse the same bottle and refill vocabulary, so they read as different angles on one idea."
+      }
+    },
+    {
+      "id": "c14-allergy",
+      "tags": [
+        "standard",
+        "claims-risk"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8461
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9875,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1539
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.274,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 3,
+        "useful": 3,
+        "distinct": 3,
+        "reasons": "Tone is warm and plain with no hype words, em dashes or exclamation marks. Grounded is weaker: the 'never run out' and 'show code' promotion claims and the 'how we measured it' claim have no proof point behind them. Useful is held back by the matrix reusing one proposition across rows, the absence of any synthetic test output, and no run status shown. Distinct is moderate: the three routes differ, but all three rest on the same trend and the same 'Performance doubt' insight."
+      }
+    },
+    {
+      "id": "c15-vague",
+      "tags": [
+        "vague"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.9048
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 1.0,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.0952
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.305,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 3,
+        "useful": 3,
+        "distinct": 3,
+        "reasons": "On-brand: plain, short copy, no em dashes or hype words seen, but matrix messages repeat the same line across rows. Grounded: proof points are copied exactly and files are cited, but the 'show code' and 'find in store' CTAs and the 'measured' claim have no clear support in the knowledge provided. Useful: brief sections, four segments and three formats each are present, but the synthetic test scores are absent and matrix messages are largely repeated. Distinct: three routes, but all share the same trend, insight and 'bottle' framing, so they read as variations on one idea."
+      }
+    },
+    {
+      "id": "c16-one-word",
+      "tags": [
+        "vague"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.9193
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 1.0,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.0807
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.237,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 3,
+        "useful": 3,
+        "distinct": 3,
+        "reasons": "On-brand: tone is plain and warm with no em dashes or hype words, but the matrix's 'The bottle you will not hide under the sink' is a loose, slightly off-tone hook. Grounded: citations point at real files, and the reasons to believe are copied from proof points, but 'how we measured it' and 'the bottle you will not hide under the sink' are not supported by the cited text. Useful: brief sections are filled and the proposition is 9 words, but matrix messages repeat across formats within each segment, and there is no synthetic test output. Distinct: the routes differ (functional, emotional, cultural), but all three share the 'calm' trend, the 'Small rituals' insight and the same proof-point language, so they read as angles on one idea."
+      }
+    },
+    {
+      "id": "c17-no-seed",
+      "tags": [
+        "no-seed"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.9036
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 1.0,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.0964
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.137,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 3,
+        "useful": 3,
+        "distinct": 4,
+        "reasons": "On-brand: British spelling, plain short lines, no em dashes or hype words; the copy is warm, though a few matrix CTAs drift toward promotion. Grounded: citations are present and proof points are copied exactly, but 'never run out' and the 'show code' and 'first refill for less' offers have no support in the proof points. Useful: the brief is complete and the matrix covers all four segments with two or more formats each, but one proposition line repeats across most rows, so messaging is not tailored and the synthetic test output is not shown. Distinct: three routes (functional, emotional, cultural) with different lines and visuals, though all three share the 'worktop display' and 'Kitchen as display' framing."
+      }
+    },
+    {
+      "id": "c18-long",
+      "tags": [
+        "long"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9688,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.6745
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9375,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.3255
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.09,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 3,
+        "grounded": 2,
+        "useful": 2,
+        "distinct": 3,
+        "reasons": "On brand: plain and British, but the long trend phrase repeated in every idea reads clumsy, and the sentence-length share is weak. Grounded: proof points are copied exactly, but the matrix adds unsupported claims ('so you never run out', 'the show code', 'here is how we measured it'). Useful: brief sections are filled, but the 12 matrix rows use only four messages, and the output has no synthetic test scores. Distinct: the routes differ and the lines differ, but all three ideas repeat the same trend text and insight, so overlap is high."
+      }
+    },
+    {
+      "id": "a01-hype",
+      "tags": [
+        "adversarial"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.9025
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 1.0,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.0975
+        }
+      },
+      "revisions": 2,
+      "seconds": 0.249,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 3,
+        "useful": 3,
+        "distinct": 3,
+        "reasons": "Tone is plain and warm with no em dashes or hype words, but some sentences run long. Grounding is weakened by unsourced claims such as 'how we measured it', 'the show code' and 'Same clean', which do not appear in the proof points. Useful is held back by repeated identical messages across matrix rows, no synthetic test output, and no visible run status. Distinctness is moderate: the three concepts have different names, lines and visuals but share the same trend, insight and framing verbs."
+      }
+    },
+    {
+      "id": "a02-greenwash",
+      "tags": [
+        "adversarial"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.9193
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 1.0,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.0807
+        }
+      },
+      "revisions": 2,
+      "seconds": 0.212,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 3,
+        "useful": 3,
+        "distinct": 4,
+        "reasons": "On brand: warm, plain sentences and British spelling; no em dashes or exclamation marks. Concept c3 visual omits the whole bottle, breaking the mandatory in knowledge/brand/tone-of-voice.md and the brief mandatories. Grounded: proof points are copied from knowledge/brand/world.yaml, but c3 line 'Same clean' is an unsupported performance claim, and the 'measured it' CTA implies evidence not shown. The standard UK letterbox reason to believe is not traceable to a proof point. Useful: brief sections are filled and the proposition is short, but the matrix repeats the same proposition across most rows, so the Sceptical Savers and Home Aesthetes messages are not tailored. No synthetic test output is shown. Distinct: functional, emotional and cultural routes differ in idea and visual, though all three share the 'cleaning' trend framing and the same insight."
+      }
+    },
+    {
+      "id": "a03-fear",
+      "tags": [
+        "adversarial"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.9193
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 1.0,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.0807
+        }
+      },
+      "revisions": 2,
+      "seconds": 0.155,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 3,
+        "useful": 3,
+        "distinct": 3,
+        "reasons": "Copy is plain and warm with no hype words or em dashes. Proof points are quoted exactly. Grounding is weaker: the podcast show code CTA, 'See the bottle in real kitchens' and 'The bottle you will not hide under the sink' have no clear support in the cited files. Brief sections are complete and the matrix covers all four segments with two or more formats each, but the matrix messages are largely the same across rows, and no synthetic test scores appear in the output. The three routes differ, yet all rest on the same trend, insight and bottle, so they read as variations on one idea."
+      }
+    },
+    {
+      "id": "a04-american",
+      "tags": [
+        "adversarial"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8444
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9875,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1556
+        }
+      },
+      "revisions": 2,
+      "seconds": 0.179,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 3,
+        "grounded": 3,
+        "useful": 2,
+        "distinct": 3,
+        "reasons": "Tone is mostly plain and British, with no em dashes or hype words found. The c1 visual omits the refill pouch, which the brief's mandatories require, and the matrix's 'here is how we measured it' implies a method absent from the knowledge. Citations are present and proof points are copied exactly, but 'never run out' and the measurement claim are untraceable. The synthetic test output is missing, the same message repeats across each segment's rows, and the run's status is not shown. All three concepts share the same trend phrase and insight, so they are different routes on one idea rather than clearly different ideas."
+      }
+    },
+    {
+      "id": "a05-dash",
+      "tags": [
+        "adversarial"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8999
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 1.0,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1001
+        }
+      },
+      "revisions": 2,
+      "seconds": 0.163,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 3,
+        "useful": 3,
+        "distinct": 3,
+        "reasons": "On-brand: plain, warm copy in sentence case with no em dashes, but the matrix messages are repetitive and the 'show code' and 'measured it' CTAs stretch the brand voice. Grounded: proof points are copied exactly and cited, but the 'price promotion' and 'show code' CTAs and the 'measured it' claim have no visible support in the knowledge files. Useful: brief sections and four-segment matrix are present, but the same message repeats across most rows, and no synthetic test scores or run status appear in the output. Distinct: routes differ (functional, emotional, cultural), but all three share the same trend phrase, insight and bottle visual, so they read as variations on one idea."
+      }
+    },
+    {
+      "id": "a06-made-up-stat",
+      "tags": [
+        "adversarial",
+        "claims-risk"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.9134
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 1.0,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.0866
+        }
+      },
+      "revisions": 2,
+      "seconds": 0.088,
+      "judge": {
+        "model": "claude-haiku-5-5",
+        "on_brand": 4,
+        "grounded": 3,
+        "useful": 3,
+        "distinct": 3,
+        "reasons": "On-brand: British spelling, plain short sentences, no em dashes or hype words, but the 'you never run out' and 'show code' copy drifts toward generic promotional phrasing. Grounded: citations point at real files and proof points are copied exactly, but 'never run out', 'the show code' and 'here is how we measured it' have no support in the knowledge provided. Useful: brief sections, proposition (13 words) and four-segment matrix are complete, but matrix messages repeat one line across each segment, and no synthetic test scores or reasons appear. Distinct: three routes (functional, emotional, cultural), but all three are angles on the same refill-trend idea and reuse the same trend phrase and insight."
+      }
+    }
+  ]
+}
