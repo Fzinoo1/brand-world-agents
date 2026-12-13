@@ -14,7 +14,9 @@ barriers:
 motivations: [convenience, reliability, saving time]
 media: [Instagram Reels, TikTok, supermarket app, radio in the car]
 preferred_formats: [short video, app banner, audio]
+# Each hook names the proof point it rests on. proof_point: null means a tone line
+# that makes no factual claim and must not be turned into one.
 message_hooks:
-  - Refills arrive through the letterbox, so you never run out
-  - Ten-second refills
+  - {text: "Refill pouches fit through your letterbox", proof_point: letterbox}
+  - {text: "Open the pouch, pour, put the bottle back", proof_point: null}
 centroid: {price_sensitivity: 3, eco_motivation: 2, convenience_need: 5, design_interest: 2, scepticism: 3}

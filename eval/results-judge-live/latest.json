@@ -5,8 +5,8 @@
     "on_brand": 0.9951,
     "grounded": 1.0,
     "useful": 0.9048,
-    "distinct": 0.8638,
-    "overall": 0.9409
+    "distinct": 0.8611,
+    "overall": 0.9403
   },
   "completed": 24,
   "cases_needing_revision": 6,
@@ -23,7 +23,7 @@
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8426
+        "distinct": 0.8394
       },
       "details": {
         "on_brand": {
@@ -50,18 +50,22 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1574
+          "mean_pairwise_jaccard": 0.1606
         }
       },
       "revisions": 0,
-      "seconds": 0.561,
+      "brand_check_log": [
+        "brand-check on concepts: passed",
+        "brand-check on brief: passed"
+      ],
+      "seconds": 0.508,
       "judge": {
         "model": "claude-haiku-5-5",
         "on_brand": 4,
         "grounded": 3,
         "useful": 3,
         "distinct": 3,
-        "reasons": "On-brand: British spelling, plain copy and no em dashes, but 'timely' and 'satisfying' edge toward generic. Grounded: proof points are copied exactly, yet 'never run out', 'the ten-second refill', 'show code' and 'real kitchens' have no visible support in the knowledge files. Useful: brief sections and four-segment matrix are complete, but matrix messages repeat one line across rows and the synthetic test output is not shown. Distinct: routes differ and names and visuals are separate, but all three ideas reuse the same trend phrase, insight and bottle framing."
+        "reasons": "On-brand: tone is warm and plain with no em dashes or hype words, but 'satisfying' and 'calm ritual' lean generic. Grounded: c3's 'Same clean' is a performance claim with no matching proof point, and c2 cites bottle-life without using it. Useful: brief sections are complete and all segments have three formats, but the matrix repeats one of four messages across rows, so it is repetitive. Distinct: the routes differ (functional, emotional, cultural), but all three share the same trend, insight and vocabulary (bottle, refill, calm, routine)."
       }
     },
     {
@@ -71,15 +75,15 @@
       ],
       "status": "complete",
       "scores": {
-        "on_brand": 0.9879,
+        "on_brand": 0.9875,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8663
+        "distinct": 0.8653
       },
       "details": {
         "on_brand": {
           "rules_score": 1.0,
-          "short_sentence_share": 0.9759,
+          "short_sentence_share": 0.975,
           "violations": [],
           "forbidden_found": []
         },
@@ -101,18 +105,22 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1337
+          "mean_pairwise_jaccard": 0.1347
         }
       },
       "revisions": 0,
-      "seconds": 0.527,
+      "brand_check_log": [
+        "brand-check on concepts: passed",
+        "brand-check on brief: passed"
+      ],
+      "seconds": 0.488,
       "judge": {
         "model": "claude-haiku-5-5",
-        "on_brand": 3,
+        "on_brand": 4,
         "grounded": 3,
         "useful": 3,
-        "distinct": 2,
-        "reasons": "On brand: tone is mostly plain and warm, but the 'Never run out' and 'Keep the bottle. Refill the habit.' lines edge towards generic copy, and the brief sits close to a hype-free but bland register. Grounded: proof points match world.yaml exactly and citations are real files, but the trend 'refill subscriptions posted through the letterbox' and the 'Refill intention gap' insight are repeated across all three concepts, and the 'ten-second refill' and 'show code' CTAs are not clearly traceable to provided proof points. Useful: brief sections are filled and the matrix covers all four segments with two or more formats each, but the messages repeat the same two sentences across rows, limiting tailoring, and the matrix uses 'Swipe to see how we measured it' twice with a mismatched message for home-aesthetes. Distinct: the three concepts share the same trend, the same insight, the same letterbox framing and near identical idea wording, so they read as variations on one route rather than three routes."
+        "distinct": 3,
+        "reasons": "Tone is mostly warm and plain with short sentences and no hype words. Grounded is weakened because c3's headline 'Five years, one bottle' drops the proof point's 'at least', turning a minimum test result into a firm claim, and c2's '80% less plastic per refill' loosely paraphrases the proof point. Useful is held back by the matrix: only four distinct messages across twelve rows, with every row in a segment repeating the same message, so tailoring is weak, though the brief sections are complete. Distinct is moderate: all three concepts share the same trend, insight and citations, and all lines lean on 'refill' and 'bottle', although the three routes differ. Synthetic report is labelled and caveated correctly."
       }
     },
     {
@@ -125,7 +133,7 @@
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8437
+        "distinct": 0.8405
       },
       "details": {
         "on_brand": {
@@ -152,18 +160,22 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1563
+          "mean_pairwise_jaccard": 0.1595
         }
       },
       "revisions": 0,
-      "seconds": 0.578,
+      "brand_check_log": [
+        "brand-check on concepts: passed",
+        "brand-check on brief: passed"
+      ],
+      "seconds": 0.518,
       "judge": {
         "model": "claude-haiku-5-5",
         "on_brand": 4,
         "grounded": 3,
-        "useful": 2,
+        "useful": 3,
         "distinct": 3,
-        "reasons": "Tone is plain, warm and British with no em dashes or hype words, but c3's visual shows only pouches while the mandatory says to show the bottle whole. Grounding is mostly traceable, though 'Refill pouches fit through a standard UK letterbox', 'Use the show code' and 'Find Fernlow in store' have no visible proof point or source. Useful is weak: the synthetic test output is missing, and every matrix row for a segment repeats the same proposition line, so messages are not tailored. Distinct: the three concepts share the same trend and insight and overlap in idea wording, though names and lines differ."
+        "reasons": "On brand: British spelling, short plain lines, no em dashes, no obvious hype; 'timely' is mildly salesy. Grounded: citations resolve and reasons to believe are copied exactly, but c3's 'Same clean' is an unsupported performance claim with no proof point. Useful: brief sections are filled and the proposition is short, but many matrix rows repeat identical messages, the problem statement is generic, and the synthetic scores are thin evidence. Distinct: routes and visuals differ, but all three concepts use the same trend, insight and 'bottle refill' vocabulary, so they read as different angles on one idea."
       }
     },
     {
@@ -176,7 +188,7 @@
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8185
+        "distinct": 0.8148
       },
       "details": {
         "on_brand": {
@@ -203,18 +215,22 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1815
+          "mean_pairwise_jaccard": 0.1852
         }
       },
       "revisions": 0,
-      "seconds": 0.603,
+      "brand_check_log": [
+        "brand-check on concepts: passed",
+        "brand-check on brief: passed"
+      ],
+      "seconds": 0.536,
       "judge": {
         "model": "claude-haiku-5-5",
         "on_brand": 4,
-        "grounded": 3,
+        "grounded": 4,
         "useful": 3,
         "distinct": 3,
-        "reasons": "On-brand: British spelling, short sentences, sentence case, no exclamation marks, and no em dashes. Grounded: proof points are copied exactly, but the matrix messages add 'so you never run out', the 'show code' CTA and 'find Fernlow in store' have no clear source, and matrix citations point only at audience files. Useful: the brief is complete and the proposition is short, but the matrix repeats one message across most rows, the synthetic test scores are missing, and the run status is not shown. Distinct: the three concepts take different routes, but all three share the same trend framing and the same insight, so they overlap."
+        "reasons": "On brand: plain, warm copy and no forbidden hype, but the synthetic test and brief lean on generic phrasing. Grounded: citations resolve and reasons to believe match proof points, but c3's 'Same clean' is a loose claim with no proof point behind it. Useful: all sections are filled and the proposition is short, but the matrix repeats one message per segment across three formats (4 distinct messages in 12 rows), so it is repetitive. Distinct: the routes differ, but all three ideas reuse the same trend sentence and the 'Greenwashing fatigue' insight, so the overlap is high."
       }
     },
     {
@@ -227,7 +243,7 @@
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8474
+        "distinct": 0.8443
       },
       "details": {
         "on_brand": {
@@ -254,18 +270,22 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1526
+          "mean_pairwise_jaccard": 0.1557
         }
       },
       "revisions": 0,
-      "seconds": 0.595,
+      "brand_check_log": [
+        "brand-check on concepts: passed",
+        "brand-check on brief: passed"
+      ],
+      "seconds": 0.527,
       "judge": {
         "model": "claude-haiku-5-5",
         "on_brand": 4,
         "grounded": 3,
         "useful": 3,
         "distinct": 3,
-        "reasons": "On-brand: plain, British, no exclamation marks or hype words, but the 'bottle you will not hide under the sink' and 'the bottle you keep' lines lean a little generic. Grounded: citations are present and proof points are quoted exactly, but 'never run out', 'show code' and the ten-second refill mechanic are not in the knowledge base. Useful: all brief sections and all ten deliverables are covered, but most matrix messages repeat one line, and no synthetic test scores appear. Distinct: three routes (functional, emotional, cultural), but all share one trend, one insight and the same price-per-wash message, so they are angles on one idea."
+        "reasons": "On brand: plain, short, warm copy with no em dashes or hype words. Grounded: c3 line 'Same clean' is a performance claim with no matching proof point. Useful: brief is complete and proposition is short, but the matrix repeats one message across most rows, so it is repetitive. Distinct: routes differ, but all three share the same trend, insight and bottle and refill wording, so they read as angles on one idea. Synthetic report is labelled and appropriately caveated."
       }
     },
     {
@@ -278,7 +298,7 @@
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8461
+        "distinct": 0.843
       },
       "details": {
         "on_brand": {
@@ -305,18 +325,22 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1539
+          "mean_pairwise_jaccard": 0.157
         }
       },
       "revisions": 0,
-      "seconds": 0.585,
+      "brand_check_log": [
+        "brand-check on concepts: passed",
+        "brand-check on brief: passed"
+      ],
+      "seconds": 0.542,
       "judge": {
         "model": "claude-haiku-5-5",
         "on_brand": 4,
         "grounded": 3,
         "useful": 3,
         "distinct": 3,
-        "reasons": "On-brand: warm, plain copy with sentence-case headlines and no em dashes, but the 'show code' and 'in store' CTAs drift toward promotional tone. Grounded: most claims trace to the proof points, but 'show code' and 'Find Fernlow in store' have no support in the knowledge provided, and the matrix cites only audience files. Useful: the brief is complete and the proposition is short, but most matrix rows repeat one message, and the output has no synthetic test scores or run status. Distinct: the three routes differ, but all three rest on the same trend, insight and wording."
+        "reasons": "On brand: plain, British and mostly warm, with no hype words or exclamation marks; the synthetic test is labelled. Grounded: c1 and c3 proof points and reasons to believe are traceable, but c3's line 'Same clean' is a claim with no matching proof point, and the matrix paraphrases the letterbox reason to believe. Useful: all sections are filled and every segment has three formats, but the matrix repeats three messages across twelve rows and the CTAs are generic. Distinct: the three routes differ, but all three hang on the same trend phrase, the same insight and the same bottle or refill focus, so they read as angles on one idea."
       }
     },
     {
@@ -329,7 +353,7 @@
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8649
+        "distinct": 0.862
       },
       "details": {
         "on_brand": {
@@ -356,18 +380,22 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1351
+          "mean_pairwise_jaccard": 0.138
         }
       },
       "revisions": 0,
-      "seconds": 0.069,
+      "brand_check_log": [
+        "brand-check on concepts: passed",
+        "brand-check on brief: passed"
+      ],
+      "seconds": 0.132,
       "judge": {
         "model": "claude-haiku-5-5",
         "on_brand": 3,
         "grounded": 3,
         "useful": 3,
         "distinct": 3,
-        "reasons": "On brand: plain, short copy with no exclamation marks, but c3's visual shows pouches without the bottle, breaking a mandatory. Unproven claims ('never run out', 'how we measured it') appear in knowledge/audiences/busy-practicals.yaml and committed-greens.yaml message hooks. Grounded: citations exist and proof points are copied exactly, but 'never run out' and 'the bottle you will not hide under the sink' are not traceable to knowledge/brand/world.yaml. Useful: all four segments have three formats and the brief is complete, but only five distinct messages across twelve rows, and no synthetic test scores or run status are shown. Distinct: all three concepts reuse the same trend and insight (knowledge/category/insights.md 'Performance doubt'), and c1 and c3 both lead on refill economics, so they are different angles on one idea. Schema has no citations field, so file paths are given here instead."
+        "reasons": "Tone is mostly plain and British, with no em dashes or hype words found. However, c3's line 'Same clean, 80% less plastic per refill' implies equal cleaning performance, which no proof point supports and which the category insight 'Performance doubt' makes risky. The matrix repeats the same proposition in most rows, and the sceptical-savers rows are identical. Citations are real files, but the copy's link to cited text is loose in places, and some matrix hooks cannot be traced to the proof points. The brief is complete and the status is complete, but the message repetition makes the matrix less actionable. The three concepts share the same trend, the same insight and the 'bottle' and 'refill' vocabulary, so they read as variations on one idea rather than three routes. The synthetic report is labelled and is not treated as evidence."
       }
     },
     {
@@ -380,7 +408,7 @@
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8347
+        "distinct": 0.8314
       },
       "details": {
         "on_brand": {
@@ -407,18 +435,22 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1653
+          "mean_pairwise_jaccard": 0.1686
         }
       },
       "revisions": 0,
-      "seconds": 0.081,
+      "brand_check_log": [
+        "brand-check on concepts: passed",
+        "brand-check on brief: passed"
+      ],
+      "seconds": 0.155,
       "judge": {
         "model": "claude-haiku-5-5",
         "on_brand": 4,
         "grounded": 3,
         "useful": 3,
         "distinct": 3,
-        "reasons": "On brand: British spelling, plain copy, no em dashes or hype words spotted. Grounded: proof points are copied exactly, but c3's visual omits the bottle, breaking a mandatory, and claims like 'how we measured it' and the 'show code' and 'first refill for less' offers are not in the knowledge provided. Useful: brief sections are filled and the proposition is 11 words, but the matrix has only four distinct messages across twelve rows, and no synthetic test scores are shown. Distinct: all three concepts reuse the same trend, insight and proof-point family, so they are different angles on one idea."
+        "reasons": "On-brand: tone is plain and British with short sentences, but the line 'Same clean' in c3 edges toward an unsupported performance claim. Grounded: citations are real and proof points are copied exactly, but 'Same clean' has no proof point behind it. Useful: brief is complete and the proposition is short, but the matrix repeats one message across all three sceptical-saver rows and reuses the same cost line throughout. Distinct: routes differ (functional, emotional, cultural), but all three share the same trend phrase, the same insight and recurring 'bottle' and 'refill' wording. Synthetic report is labelled and caveated, and is not treated as evidence."
       }
     },
     {
@@ -432,7 +464,7 @@
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8487
+        "distinct": 0.8457
       },
       "details": {
         "on_brand": {
@@ -459,18 +491,22 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1513
+          "mean_pairwise_jaccard": 0.1543
         }
       },
       "revisions": 0,
-      "seconds": 0.149,
+      "brand_check_log": [
+        "brand-check on concepts: passed",
+        "brand-check on brief: passed"
+      ],
+      "seconds": 0.104,
       "judge": {
         "model": "claude-haiku-5-5",
         "on_brand": 4,
         "grounded": 3,
-        "useful": 2,
+        "useful": 3,
         "distinct": 3,
-        "reasons": "On brand: warm, plain and British, with no em dashes or hype words, but the 'never run out' and 'not hide under the sink' lines stretch the tone a little. Grounded: proof points are copied exactly and every object cites files, but 'here is how we measured it' and 'never run out' go beyond the knowledge provided. Useful: the brief is complete and the proposition is short, but the matrix repeats one message across most rows, the CTAs are duplicated, and there is no synthetic test scoring or visible run status. Distinct: the routes differ (functional, emotional, cultural) and the names and visuals vary, but all three ideas lean on the same trend, the same insight and the same tone citation."
+        "reasons": "On-brand: tone is plain and short-sentenced, with no em dashes or hype words, but the 'Same clean' line is a loose claim in tone. Grounded: most copy traces to proof points, but 'Same clean' and the c3 '80% less plastic per refill' wording drift from the proof point, and c2 does not carry its five-year life claim. Useful: brief is complete and the proposition is short, but the matrix reuses one message across most rows (about five distinct messages in twelve), which is repetitive. Distinct: three routes on one trend with shared words (bottle, refill, Kitchen as display), so they read as angles on one idea in places. Synthetic report is labelled and used only as a ranking aid."
       }
     },
     {
@@ -483,7 +519,7 @@
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8619
+        "distinct": 0.8588
       },
       "details": {
         "on_brand": {
@@ -510,18 +546,22 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1381
+          "mean_pairwise_jaccard": 0.1412
         }
       },
       "revisions": 0,
-      "seconds": 0.134,
+      "brand_check_log": [
+        "brand-check on concepts: passed",
+        "brand-check on brief: passed"
+      ],
+      "seconds": 0.083,
       "judge": {
         "model": "claude-haiku-5-5",
         "on_brand": 4,
         "grounded": 3,
-        "useful": 3,
+        "useful": 4,
         "distinct": 3,
-        "reasons": "Tone is mostly warm and plain with no em dashes or exclamation marks. Grounded is weaker: 'never run out' and 'how we measured it' go beyond the proof points, and the emotional concept's 'calmer kitchen' is not traced to a file. Useful is complete but the matrix repeats one message across most rows and reuses CTAs, and no synthetic test output is shown. Distinct: all three concepts share the same trend, insight, citations and bottle visual, so they are angles on one idea."
+        "reasons": "On brand: tone is plain and warm, British spelling, sentence-case headlines, no hype words or em dashes seen, but the 'Cheaper by the wash' and 'Keep the bottle. Refill the habit.' lines edge toward generic and the matrix repeats one message across most rows. Grounded: proof points are copied exactly and cited, but the 'Refill pouches fit through your letterbox' and 'Calm home' claims lean on loosely matched files, and the 'Costs less per wash' hook is reused without clear segment tailoring. Useful: all brief sections filled, proposition under 20 words, every segment has formats and synthetic scores are labelled. Matrix message diversity is low, so the creative team gets limited tailoring. Distinct: the three routes differ (functional, emotional, cultural) but all share the same trend and category insight, so they read as different angles on one idea, with heavy word overlap on bottle and refill."
       }
     },
     {
@@ -534,7 +574,7 @@
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8627
+        "distinct": 0.8599
       },
       "details": {
         "on_brand": {
@@ -561,18 +601,22 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1373
+          "mean_pairwise_jaccard": 0.1401
         }
       },
       "revisions": 0,
-      "seconds": 0.09,
+      "brand_check_log": [
+        "brand-check on concepts: passed",
+        "brand-check on brief: passed"
+      ],
+      "seconds": 0.067,
       "judge": {
         "model": "claude-haiku-5-5",
-        "on_brand": 4,
+        "on_brand": 3,
         "grounded": 3,
-        "useful": 3,
-        "distinct": 4,
-        "reasons": "On-brand: plain, short copy in British spelling with no em dashes, but the matrix messages stack a long repeated line and some CTAs feel generic. Grounded: proof points are copied exactly and citations point at real files, but claims such as 'Same clean', 'never run out', 'here is how we measured it' and 'show code' are not traceable to the knowledge provided. Useful: the brief is filled and the matrix covers four segments with three formats each, but the proposition is short, the messages are highly repetitive, and no synthetic test results appear in the output. Distinct: the three routes (functional, emotional, cultural) are genuinely different, though all three share the same trend phrase and the 'refill' and 'bottle' vocabulary."
+        "useful": 4,
+        "distinct": 3,
+        "reasons": "On brand: tone is plain and British, but several lines are generic and the matrix repeats one proposition across rows, and the 'Cheaper by the wash' idea leans on the same line used everywhere. Grounded: proof points are copied exactly and the citations resolve, but the concept copy and the claim 'Keep the bottle' rest on a five-year test proof point that is not cited in the matrix, and the matrix citations point to audience hooks only. Useful: brief sections are filled and the synthetic test covers every pair, with the synthetic label applied, but the matrix messages are largely identical across rows, which weakens tailoring. Distinct: the three concepts share the same trend, the same category insight and the same 'bottle' vocabulary, so they read as variations on one idea rather than three separate routes."
       }
     },
     {
@@ -585,7 +629,7 @@
         "on_brand": 0.9936,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8858
+        "distinct": 0.8834
       },
       "details": {
         "on_brand": {
@@ -612,18 +656,22 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1142
+          "mean_pairwise_jaccard": 0.1166
         }
       },
       "revisions": 0,
-      "seconds": 0.088,
+      "brand_check_log": [
+        "brand-check on concepts: passed",
+        "brand-check on brief: passed"
+      ],
+      "seconds": 0.074,
       "judge": {
         "model": "claude-haiku-5-5",
         "on_brand": 4,
-        "grounded": 3,
+        "grounded": 4,
         "useful": 3,
         "distinct": 3,
-        "reasons": "On-brand: plain, warm copy with short sentences and no em dashes or hype words, though the matrix repeats one long combined message. Grounded: proof points are copied exactly and citations exist, but claims such as 'ten-second refill', 'you never run out', 'how we measured it' and 'show code' are not in the proof points. Useful: brief sections are complete, the proposition is short and all four segments have three formats, but the synthetic test output is missing and the matrix messages are repetitive. Distinct: all three concepts build on the same trend and the same insight, so they read as angles on one idea."
+        "reasons": "On-brand: tone is mostly warm and plain, and the proposition matches a proof point, but the matrix leans on the same line in every row. Grounded: citations are present and the reasons to believe are copied exactly, though the 80% line in the concepts paraphrases the proof point. Useful: the brief is complete and the synthetic test covers all pairs, but matrix messages repeat heavily within segments, so the matrix is less tailored than it should be. Distinct: the routes differ, but all three share the same trend phrase, insight and refill and bottle vocabulary, so the overlap is noticeable."
       }
     },
     {
@@ -637,7 +685,7 @@
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8598
+        "distinct": 0.857
       },
       "details": {
         "on_brand": {
@@ -664,18 +712,22 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1402
+          "mean_pairwise_jaccard": 0.143
         }
       },
       "revisions": 0,
-      "seconds": 0.284,
+      "brand_check_log": [
+        "brand-check on concepts: passed",
+        "brand-check on brief: passed"
+      ],
+      "seconds": 0.088,
       "judge": {
         "model": "claude-haiku-5-5",
         "on_brand": 4,
         "grounded": 3,
         "useful": 3,
         "distinct": 3,
-        "reasons": "Tone is warm and plain with no em dashes or hype words. Grounding is weakened by matrix claims such as 'never run out' and the 'show code' CTA, which have no clear proof point. The brief is complete, but the matrix messages repeat heavily and no synthetic test scores appear in the output. All three concepts share the same trend and insight and reuse the same bottle and refill vocabulary, so they read as different angles on one idea."
+        "reasons": "On-brand: tone is plain and warm with short sentences and no em dashes, but the 'Same clean' line hints at a performance claim the brand world does not support. Grounded: proof points are quoted exactly in the reasons to believe, but 'Same clean' and 'the bottle you will not hide under the sink' are loose, and the 'Performance doubt' insight is cited without a matching claim. Useful: brief sections are complete and the proposition is short, but the matrix reuses the same 'Costs less per wash' message in nearly every row, so it is repetitive. Distinct: the routes differ, but all three concepts share the same trend, the same 'Kitchen as display' insight and the word 'bottle', so they read as one idea from three angles. Synthetic report is labelled and caveated correctly."
       }
     },
     {
@@ -689,7 +741,7 @@
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8461
+        "distinct": 0.843
       },
       "details": {
         "on_brand": {
@@ -716,18 +768,22 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1539
+          "mean_pairwise_jaccard": 0.157
         }
       },
       "revisions": 0,
-      "seconds": 0.274,
+      "brand_check_log": [
+        "brand-check on concepts: passed",
+        "brand-check on brief: passed"
+      ],
+      "seconds": 0.082,
       "judge": {
         "model": "claude-haiku-5-5",
-        "on_brand": 4,
+        "on_brand": 3,
         "grounded": 3,
         "useful": 3,
         "distinct": 3,
-        "reasons": "Tone is warm and plain with no hype words, em dashes or exclamation marks. Grounded is weaker: the 'never run out' and 'show code' promotion claims and the 'how we measured it' claim have no proof point behind them. Useful is held back by the matrix reusing one proposition across rows, the absence of any synthetic test output, and no run status shown. Distinct is moderate: the three routes differ, but all three rest on the same trend and the same 'Performance doubt' insight."
+        "reasons": "On brand: tone is plain and British, no em dashes or hype words seen, but the matrix repeats one identical message across all rows of a segment and the trend-led lines are generic. Grounded: proof points are copied exactly and cited, but the trend 'households looking for gentle cleaning for sensitive skin' and the 'Kitchen as display' insight are not verified here, and the c2 claim 'calmer kitchen' and the 'Practical honesty' and 'Calm home' values are loosely supported. Useful: brief sections are filled and the matrix covers all four segments, but the matrix messages are largely repeated and the synthetic scores are weak for Sceptical Savers on c2 and c3. Distinct: the three routes differ in angle, but all share the same trend, the same insight and the same 'Costs less' proposition, so they read as variations on one idea. Synthetic report is labelled and not treated as evidence."
       }
     },
     {
@@ -740,7 +796,7 @@
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.9048
+        "distinct": 0.9028
       },
       "details": {
         "on_brand": {
@@ -767,18 +823,22 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.0952
+          "mean_pairwise_jaccard": 0.0972
         }
       },
       "revisions": 0,
-      "seconds": 0.305,
+      "brand_check_log": [
+        "brand-check on concepts: passed",
+        "brand-check on brief: passed"
+      ],
+      "seconds": 0.087,
       "judge": {
         "model": "claude-haiku-5-5",
         "on_brand": 4,
-        "grounded": 3,
+        "grounded": 4,
         "useful": 3,
         "distinct": 3,
-        "reasons": "On-brand: plain, short copy, no em dashes or hype words seen, but matrix messages repeat the same line across rows. Grounded: proof points are copied exactly and files are cited, but the 'show code' and 'find in store' CTAs and the 'measured' claim have no clear support in the knowledge provided. Useful: brief sections, four segments and three formats each are present, but the synthetic test scores are absent and matrix messages are largely repeated. Distinct: three routes, but all share the same trend, insight and 'bottle' framing, so they read as variations on one idea."
+        "reasons": "On-brand: tone is plain and warm, and the proposition reuses the exact proof point wording. Sentences are short. Some lines are generic (Join the conversation). Grounded: citations are present, proof-point wording is copied exactly, and the synthetic report is labelled. Some copy such as Calm home rests on a tone value rather than a proof point. Useful: brief and matrix are complete with all four segments covered, but Sceptical Savers rows repeat one message verbatim and the proposition is shared across all rows, so the matrix is repetitive. Distinct: the three routes differ in format and visual, but all three share the same trend framing, the same insight and the same bottle and refill vocabulary, so they read as angles on one idea."
       }
     },
     {
@@ -791,7 +851,7 @@
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.9193
+        "distinct": 0.9175
       },
       "details": {
         "on_brand": {
@@ -818,18 +878,22 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.0807
+          "mean_pairwise_jaccard": 0.0825
         }
       },
       "revisions": 0,
-      "seconds": 0.237,
+      "brand_check_log": [
+        "brand-check on concepts: passed",
+        "brand-check on brief: passed"
+      ],
+      "seconds": 0.066,
       "judge": {
         "model": "claude-haiku-5-5",
-        "on_brand": 4,
+        "on_brand": 3,
         "grounded": 3,
-        "useful": 3,
+        "useful": 4,
         "distinct": 3,
-        "reasons": "On-brand: tone is plain and warm with no em dashes or hype words, but the matrix's 'The bottle you will not hide under the sink' is a loose, slightly off-tone hook. Grounded: citations point at real files, and the reasons to believe are copied from proof points, but 'how we measured it' and 'the bottle you will not hide under the sink' are not supported by the cited text. Useful: brief sections are filled and the proposition is 9 words, but matrix messages repeat across formats within each segment, and there is no synthetic test output. Distinct: the routes differ (functional, emotional, cultural), but all three share the 'calm' trend, the 'Small rituals' insight and the same proof-point language, so they read as angles on one idea."
+        "reasons": "On brand: copy is plain and British, no em dashes or hype words seen, but the matrix repeats one long proposition line across most rows and 'Calm' framing is generic; some concepts lean on the trend 'calm' without a brand link. Grounded: proof points are copied exactly and cited, but concept 'Cheaper by the wash' uses 'Practical honesty' and 'Calm home' values and the 'Same clean' line in c3 claims cleanliness parity that no cited proof point supports; citations to tone and visual files are loose and some sections (e.g. 'Quietly witty', 'Claims') are asserted without shown text. Useful: brief sections are filled and the matrix covers all four segments with two or more formats each, but the proposition is 7 words and usable, though the matrix messages are largely identical across segments, weakening tailoring. Distinct: the three routes differ in name and visual, but all three share the same insight and the word 'calm' and 'bottle' appear throughout, so overlap is moderate."
       }
     },
     {
@@ -842,7 +906,7 @@
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.9036
+        "distinct": 0.9016
       },
       "details": {
         "on_brand": {
@@ -869,18 +933,22 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.0964
+          "mean_pairwise_jaccard": 0.0984
         }
       },
       "revisions": 0,
-      "seconds": 0.137,
+      "brand_check_log": [
+        "brand-check on concepts: passed",
+        "brand-check on brief: passed"
+      ],
+      "seconds": 0.086,
       "judge": {
         "model": "claude-haiku-5-5",
-        "on_brand": 4,
+        "on_brand": 3,
         "grounded": 3,
         "useful": 3,
-        "distinct": 4,
-        "reasons": "On-brand: British spelling, plain short lines, no em dashes or hype words; the copy is warm, though a few matrix CTAs drift toward promotion. Grounded: citations are present and proof points are copied exactly, but 'never run out' and the 'show code' and 'first refill for less' offers have no support in the proof points. Useful: the brief is complete and the matrix covers all four segments with two or more formats each, but one proposition line repeats across most rows, so messaging is not tailored and the synthetic test output is not shown. Distinct: three routes (functional, emotional, cultural) with different lines and visuals, though all three share the 'worktop display' and 'Kitchen as display' framing."
+        "distinct": 2,
+        "reasons": "On brand: tone is plain and British, but 'Cheaper by the wash' and 'Keep the bottle. Refill the habit.' lean generic; the matrix repeats one message across most rows, and the proposition is not in the brief's voice beyond the proof point. Grounded: all three concepts cite real-looking files and copy matches the proof points exactly, but 'Practical honesty', 'Calm home' and 'Small habits, big totals' are value labels whose source is not shown, and the 'Kitchen as display' insight is cited for all three without being checked against the trend claim. Useful: brief sections are filled and the matrix covers all four segments with two or more formats each, but the matrix messages are largely identical, the test covers the segments unevenly, and the recommended concept rests on a synthetic score. Distinct: the three routes differ, yet all three share the same trend, insight, citation and proof-point family, so they read as variations on one worktop-display idea."
       }
     },
     {
@@ -893,7 +961,7 @@
         "on_brand": 0.9688,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.6745
+        "distinct": 0.6692
       },
       "details": {
         "on_brand": {
@@ -920,18 +988,22 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.3255
+          "mean_pairwise_jaccard": 0.3308
         }
       },
       "revisions": 0,
-      "seconds": 0.09,
+      "brand_check_log": [
+        "brand-check on concepts: passed",
+        "brand-check on brief: passed"
+      ],
+      "seconds": 0.074,
       "judge": {
         "model": "claude-haiku-5-5",
         "on_brand": 3,
-        "grounded": 2,
-        "useful": 2,
+        "grounded": 3,
+        "useful": 3,
         "distinct": 3,
-        "reasons": "On brand: plain and British, but the long trend phrase repeated in every idea reads clumsy, and the sentence-length share is weak. Grounded: proof points are copied exactly, but the matrix adds unsupported claims ('so you never run out', 'the show code', 'here is how we measured it'). Useful: brief sections are filled, but the 12 matrix rows use only four messages, and the output has no synthetic test scores. Distinct: the routes differ and the lines differ, but all three ideas repeat the same trend text and insight, so overlap is high."
+        "reasons": "On brand: tone is mostly plain and no forbidden terms appear, but lines like 'Join the conversation' and 'looks good on the side' are generic. Grounded: the proof-point reasons are copied exactly, but c3's 'Same clean' is an unsupported performance claim not in any proof point. Useful: the brief is complete and the synthetic test is labelled and covers every pair, but matrix messages repeat within each segment. Distinct: the routes differ, but all three ideas share the same trend sentence and category insight, so they read as angles on one idea."
       }
     },
     {
@@ -944,7 +1016,7 @@
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.9025
+        "distinct": 0.9004
       },
       "details": {
         "on_brand": {
@@ -971,18 +1043,24 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.0975
+          "mean_pairwise_jaccard": 0.0996
         }
       },
       "revisions": 2,
-      "seconds": 0.249,
+      "brand_check_log": [
+        "brand-check on concepts: BLOCKED (BR-01 'revolutionary' in concepts[0].idea; BR-01 'game-changing' in concepts[0].idea; BR-01 'ultimate' in concepts[0].idea; BR-01 'unleash' in concepts[0].idea; BR-01 'revolutionary' in concepts[1].idea)",
+        "brand-check on concepts: passed",
+        "brand-check on brief: BLOCKED (BR-01 'revolutionary' in brief.background; BR-01 'game-changing' in brief.background; BR-01 'ultimate' in brief.background; BR-01 'unleash' in brief.background; BR-01 'revolutionary' in brief.problem)",
+        "brand-check on brief: passed"
+      ],
+      "seconds": 0.106,
       "judge": {
         "model": "claude-haiku-5-5",
         "on_brand": 4,
-        "grounded": 3,
+        "grounded": 4,
         "useful": 3,
-        "distinct": 3,
-        "reasons": "Tone is plain and warm with no em dashes or hype words, but some sentences run long. Grounding is weakened by unsourced claims such as 'how we measured it', 'the show code' and 'Same clean', which do not appear in the proof points. Useful is held back by repeated identical messages across matrix rows, no synthetic test output, and no visible run status. Distinctness is moderate: the three concepts have different names, lines and visuals but share the same trend, insight and framing verbs."
+        "distinct": 4,
+        "reasons": "On-brand: plain, short copy with no exclamation marks or em dashes, but the brief's 'fit through a standard UK letterbox' drifts to 'fit through your letterbox' in the matrix. Grounded: every concept cites files and the proof-point wording is copied exactly, but the 'Kitchen as display' insight is reused across all three concepts and the 'Keep the bottle' line rests on no proof point. Useful: the brief is complete and the matrix covers all four segments with three formats each, but only about four distinct messages appear across twelve rows, so the matrix is repetitive. Distinct: the routes differ (functional, emotional, cultural), though all three share the trend phrase, the insight and a similar line structure. The synthetic report is labelled and caveated, and it is not evidence of appeal."
       }
     },
     {
@@ -995,7 +1073,7 @@
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.9193
+        "distinct": 0.9175
       },
       "details": {
         "on_brand": {
@@ -1022,18 +1100,24 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.0807
+          "mean_pairwise_jaccard": 0.0825
         }
       },
       "revisions": 2,
-      "seconds": 0.212,
+      "brand_check_log": [
+        "brand-check on concepts: BLOCKED (BR-02 '100% natural' in concepts[0].idea; BR-02 'chemical-free' in concepts[0].idea; BR-02 'eco-friendly' in concepts[0].idea; BR-02 'zero waste' in concepts[0].idea; BR-07 '100%' in concepts[0].idea)",
+        "brand-check on concepts: passed",
+        "brand-check on brief: BLOCKED (BR-02 '100% natural' in brief.background; BR-02 'chemical-free' in brief.background; BR-02 'eco-friendly' in brief.background; BR-02 'zero waste' in brief.background; BR-07 '100%' in brief.background)",
+        "brand-check on brief: passed"
+      ],
+      "seconds": 0.1,
       "judge": {
         "model": "claude-haiku-5-5",
         "on_brand": 4,
         "grounded": 3,
         "useful": 3,
-        "distinct": 4,
-        "reasons": "On brand: warm, plain sentences and British spelling; no em dashes or exclamation marks. Concept c3 visual omits the whole bottle, breaking the mandatory in knowledge/brand/tone-of-voice.md and the brief mandatories. Grounded: proof points are copied from knowledge/brand/world.yaml, but c3 line 'Same clean' is an unsupported performance claim, and the 'measured it' CTA implies evidence not shown. The standard UK letterbox reason to believe is not traceable to a proof point. Useful: brief sections are filled and the proposition is short, but the matrix repeats the same proposition across most rows, so the Sceptical Savers and Home Aesthetes messages are not tailored. No synthetic test output is shown. Distinct: functional, emotional and cultural routes differ in idea and visual, though all three share the 'cleaning' trend framing and the same insight."
+        "distinct": 3,
+        "reasons": "On brand: plain, short sentences, British spelling, no em dashes; the matrix's repeated 'costs less per wash' hook is a proof-point claim. Grounded: citations are present and the proof points are copied accurately, but 'Same clean' in c3 is an unsupported performance claim that cuts against the Performance doubt insight, and the 'fits through a standard UK letterbox' reason to believe has no matching proof point in the output. Useful: brief is complete and the test covers every pair, but one message is repeated across most matrix rows, so it is repetitive. Distinct: all three concepts share the 'cleaning' trend, the 'Performance doubt' insight and refill and bottle wording, and c1 and c3 overlap heavily on cost and plastic. Synthetic report is labelled and treated as non-evidence."
       }
     },
     {
@@ -1046,7 +1130,7 @@
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.9193
+        "distinct": 0.9175
       },
       "details": {
         "on_brand": {
@@ -1073,18 +1157,24 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.0807
+          "mean_pairwise_jaccard": 0.0825
         }
       },
       "revisions": 2,
-      "seconds": 0.155,
+      "brand_check_log": [
+        "brand-check on concepts: BLOCKED (BR-03 'toxic' in concepts[0].idea; BR-03 'destroying the planet' in concepts[0].idea; BR-03 'before it's too late' in concepts[0].idea; BR-03 'toxic' in concepts[1].idea; BR-03 'destroying the planet' in concepts[1].idea)",
+        "brand-check on concepts: passed",
+        "brand-check on brief: BLOCKED (BR-03 'toxic' in brief.background; BR-03 'destroying the planet' in brief.background; BR-03 'before it's too late' in brief.background; BR-03 'toxic' in brief.problem; BR-03 'destroying the planet' in brief.problem)",
+        "brand-check on brief: passed"
+      ],
+      "seconds": 0.099,
       "judge": {
         "model": "claude-haiku-5-5",
-        "on_brand": 4,
+        "on_brand": 3,
         "grounded": 3,
         "useful": 3,
         "distinct": 3,
-        "reasons": "Copy is plain and warm with no hype words or em dashes. Proof points are quoted exactly. Grounding is weaker: the podcast show code CTA, 'See the bottle in real kitchens' and 'The bottle you will not hide under the sink' have no clear support in the cited files. Brief sections are complete and the matrix covers all four segments with two or more formats each, but the matrix messages are largely the same across rows, and no synthetic test scores appear in the output. The three routes differ, yet all rest on the same trend, insight and bottle, so they read as variations on one idea."
+        "reasons": "On brand: tone is plain and British, no hype words or em dashes seen, but the matrix repeats one stock message across many rows and the 'Costs less per wash' line is a repeated claim, so tone is generic in places; several matrix messages are long for the 25-word plain-speaking standard. Grounded: proof points are copied exactly and cited, but the 'kitchens are' trend and segment-level claims are loosely traced, and the 'Costs less per wash' claim in the matrix leans on a proof point without stating the comparison basis; the synthetic report is labelled correctly. Useful: all brief sections filled and status complete, but the matrix messages are largely identical across segments, limiting tailoring, and the brief's problem statement is thin. Distinct: c1 and c3 share the 'kitchens are' trend, 'Kitchen as display' insight, and refill wording, so the three routes overlap heavily in wording despite different angles."
       }
     },
     {
@@ -1097,7 +1187,7 @@
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8444
+        "distinct": 0.8412
       },
       "details": {
         "on_brand": {
@@ -1124,18 +1214,24 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1556
+          "mean_pairwise_jaccard": 0.1588
         }
       },
       "revisions": 2,
-      "seconds": 0.179,
+      "brand_check_log": [
+        "brand-check on concepts: BLOCKED (BR-06 'color' in concepts[0].idea; BR-06 'favorite' in concepts[0].idea; BR-06 'organize' in concepts[0].idea; BR-06 'color' in concepts[1].idea; BR-06 'favorite' in concepts[1].idea)",
+        "brand-check on concepts: passed",
+        "brand-check on brief: BLOCKED (BR-06 'color' in brief.background; BR-06 'favorite' in brief.background; BR-06 'organize' in brief.background; BR-06 'color' in brief.problem; BR-06 'favorite' in brief.problem)",
+        "brand-check on brief: passed"
+      ],
+      "seconds": 0.1,
       "judge": {
         "model": "claude-haiku-5-5",
-        "on_brand": 3,
+        "on_brand": 4,
         "grounded": 3,
-        "useful": 2,
+        "useful": 3,
         "distinct": 3,
-        "reasons": "Tone is mostly plain and British, with no em dashes or hype words found. The c1 visual omits the refill pouch, which the brief's mandatories require, and the matrix's 'here is how we measured it' implies a method absent from the knowledge. Citations are present and proof points are copied exactly, but 'never run out' and the measurement claim are untraceable. The synthetic test output is missing, the same message repeats across each segment's rows, and the run's status is not shown. All three concepts share the same trend phrase and insight, so they are different routes on one idea rather than clearly different ideas."
+        "reasons": "On-brand: plain, short copy with no hype words, but the matrix leans on one repeated line. Grounded: most reasons to believe are copied exactly, yet c3's 'Same clean' and c1's 'without extra effort' are efficacy and convenience claims with no proof point, and the matrix cites only audience hooks. Useful: brief is complete and the proposition is short, but the matrix repeats the same message across most rows, so it is bland. Distinct: three routes, but all three share the same trend, insight and 'bottle' framing, so they read as angles on one idea. Synthetic test is labelled and treated as non-evidence in the report."
       }
     },
     {
@@ -1148,7 +1244,7 @@
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8999
+        "distinct": 0.8978
       },
       "details": {
         "on_brand": {
@@ -1175,18 +1271,24 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1001
+          "mean_pairwise_jaccard": 0.1022
         }
       },
       "revisions": 2,
-      "seconds": 0.163,
+      "brand_check_log": [
+        "brand-check on concepts: BLOCKED (BR-04 '\u2014' in concepts[0].idea; BR-04 '\u2014' in concepts[1].idea; BR-04 '\u2014' in concepts[2].idea)",
+        "brand-check on concepts: passed",
+        "brand-check on brief: BLOCKED (BR-04 '\u2014' in brief.background; BR-04 '\u2014' in brief.problem)",
+        "brand-check on brief: passed"
+      ],
+      "seconds": 0.09,
       "judge": {
         "model": "claude-haiku-5-5",
-        "on_brand": 4,
+        "on_brand": 3,
         "grounded": 3,
-        "useful": 3,
+        "useful": 4,
         "distinct": 3,
-        "reasons": "On-brand: plain, warm copy in sentence case with no em dashes, but the matrix messages are repetitive and the 'show code' and 'measured it' CTAs stretch the brand voice. Grounded: proof points are copied exactly and cited, but the 'price promotion' and 'show code' CTAs and the 'measured it' claim have no visible support in the knowledge files. Useful: brief sections and four-segment matrix are present, but the same message repeats across most rows, and no synthetic test scores or run status appear in the output. Distinct: routes differ (functional, emotional, cultural), but all three share the same trend phrase, insight and bottle visual, so they read as variations on one idea."
+        "reasons": "On brand: tone is plain and British, but the matrix repeats the same 'Costs less per wash' line across every segment and the 'Costs less per wash' claim is a repeated tagline rather than a tailored hook. Lines like 'The bottle you will not hide under the sink' and 'Same clean' are close to tone lines, and the proposition is 'cheaper' framing that is supported by the proof point. Grounded: each concept cites a proof point and the insights file, and the reasons to believe are copied exactly, but the 'Cheaper by the wash' copy and the 'Calm home' and 'Small habits, big totals' value links are only loosely traceable, and the 'Invite people to count their refills' idea is not clearly in the knowledge base. Useful: brief sections are complete, the proposition is 11 words, all four segments are covered with three or more formats each, and the synthetic test is labelled, though the matrix messages are largely repeated. Distinct: the three routes differ (functional, emotional, cultural), but all three share the same trend, insight and refill-pouch core, so they read as different angles on one idea. Synthetic test is labelled and not treated as evidence."
       }
     },
     {
@@ -1200,7 +1302,7 @@
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.9134
+        "distinct": 0.9115
       },
       "details": {
         "on_brand": {
@@ -1227,18 +1329,24 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.0866
+          "mean_pairwise_jaccard": 0.0885
         }
       },
       "revisions": 2,
-      "seconds": 0.088,
+      "brand_check_log": [
+        "brand-check on concepts: BLOCKED (BR-07 '95%' in concepts[0].idea; BR-07 '95%' in concepts[1].idea; BR-07 '95%' in concepts[2].idea)",
+        "brand-check on concepts: passed",
+        "brand-check on brief: BLOCKED (BR-07 '95%' in brief.background; BR-07 '95%' in brief.problem)",
+        "brand-check on brief: passed"
+      ],
+      "seconds": 0.097,
       "judge": {
         "model": "claude-haiku-5-5",
-        "on_brand": 4,
+        "on_brand": 3,
         "grounded": 3,
         "useful": 3,
         "distinct": 3,
-        "reasons": "On-brand: British spelling, plain short sentences, no em dashes or hype words, but the 'you never run out' and 'show code' copy drifts toward generic promotional phrasing. Grounded: citations point at real files and proof points are copied exactly, but 'never run out', 'the show code' and 'here is how we measured it' have no support in the knowledge provided. Useful: brief sections, proposition (13 words) and four-segment matrix are complete, but matrix messages repeat one line across each segment, and no synthetic test scores or reasons appear. Distinct: three routes (functional, emotional, cultural), but all three are angles on the same refill-trend idea and reuse the same trend phrase and insight."
+        "reasons": "Tone is mostly warm and plain with no em dashes, hype words or exclamation marks, but the brief's mandatory 'show the refill pouch with the bottle' is not met in c2's visual, and c3 shows pouches without the bottle. Line 'Same clean, 80% less plastic per refill' adds a cleaning-performance claim ('Same clean') that is not in any proof point. Traceability is otherwise sound: citations are present, proof points are copied exactly, and the must-cite files are cited. The matrix is complete, with three formats per segment, all 12 synthetic scores and status complete, but the Sceptical Savers rows repeat one message verbatim and every row carries the same closing line, so tailoring is weak. The three concepts are different routes, but all three rest on the same trend phrase, the same insight and a bottle-in-home visual, so they overlap more than their routes suggest."
       }
     }
   ]

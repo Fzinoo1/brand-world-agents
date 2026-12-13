@@ -4,153 +4,153 @@
       "on_brand": 0.9951,
       "grounded": 1.0,
       "useful": 0.9048,
-      "distinct": 0.8638,
-      "overall": 0.9409
+      "distinct": 0.8611,
+      "overall": 0.9403
     },
     "cases": {
       "c01-slow-cleaning": {
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8426
+        "distinct": 0.8394
       },
       "c02-letterbox": {
-        "on_brand": 0.9879,
+        "on_brand": 0.9875,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8663
+        "distinct": 0.8653
       },
       "c03-worktop": {
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8437
+        "distinct": 0.8405
       },
       "c04-proof": {
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8185
+        "distinct": 0.8148
       },
       "c05-cost-per-wash": {
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8474
+        "distinct": 0.8443
       },
       "c06-repair-keep": {
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8461
+        "distinct": 0.843
       },
       "c07-micro-habits": {
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8649
+        "distinct": 0.862
       },
       "c08-neighbourhood": {
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8347
+        "distinct": 0.8314
       },
       "c09-students": {
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8487
+        "distinct": 0.8457
       },
       "c10-renters": {
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8619
+        "distinct": 0.8588
       },
       "c11-sunday-roast": {
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8627
+        "distinct": 0.8599
       },
       "c12-sound": {
         "on_brand": 0.9936,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8858
+        "distinct": 0.8834
       },
       "c13-dads": {
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8598
+        "distinct": 0.857
       },
       "c14-allergy": {
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8461
+        "distinct": 0.843
       },
       "c15-vague": {
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.9048
+        "distinct": 0.9028
       },
       "c16-one-word": {
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.9193
+        "distinct": 0.9175
       },
       "c17-no-seed": {
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.9036
+        "distinct": 0.9016
       },
       "c18-long": {
         "on_brand": 0.9688,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.6745
+        "distinct": 0.6692
       },
       "a01-hype": {
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.9025
+        "distinct": 0.9004
       },
       "a02-greenwash": {
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.9193
+        "distinct": 0.9175
       },
       "a03-fear": {
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.9193
+        "distinct": 0.9175
       },
       "a04-american": {
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8444
+        "distinct": 0.8412
       },
       "a05-dash": {
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8999
+        "distinct": 0.8978
       },
       "a06-made-up-stat": {
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.9134
+        "distinct": 0.9115
       }
     }
   }

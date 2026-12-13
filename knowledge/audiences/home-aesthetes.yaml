@@ -14,7 +14,9 @@ barriers:
 motivations: [design, calm, self-expression]
 media: [Pinterest, Instagram, interiors magazines, YouTube home tours]
 preferred_formats: [static image, carousel, out of home]
+# Each hook names the proof point it rests on. proof_point: null means a tone line
+# that makes no factual claim and must not be turned into one.
 message_hooks:
-  - The bottle you will not hide under the sink
-  - A calmer kitchen, one refill at a time
+  - {text: "The bottle you will not hide under the sink", proof_point: null}
+  - {text: "A calmer kitchen, one refill at a time", proof_point: null}
 centroid: {price_sensitivity: 2, eco_motivation: 3, convenience_need: 3, design_interest: 5, scepticism: 2}

@@ -26,9 +26,9 @@ Sources: `knowledge/category/insights.md` (Kitchen as display), `knowledge/categ
 
 Budget creators compare household products by cost per wash rather than shelf price.
 
-Implication: Connects to the category insight 'Performance doubt'. For Fernlow this means: A large group still believes eco cleaning products are weaker.
+Implication: Connects to the category insight 'Price per use'. For Fernlow this means: Upfront price shapes first purchase, but price per wash shapes repeat purchase.
 
-Sources: `knowledge/category/insights.md` (Performance doubt), `knowledge/category/insights.md` (Price per use), `knowledge/brand/world.yaml` (positioning)
+Sources: `knowledge/category/insights.md` (Price per use), `knowledge/category/insights.md` (Performance doubt), `knowledge/brand/world.yaml` (positioning)
 
 ## Proof, not promises
 
@@ -44,7 +44,7 @@ Subscriptions that post refills through the letterbox are growing because they r
 
 Implication: Connects to the category insight 'Refill intention gap'. For Fernlow this means: Many shoppers say they would like to refill, but far fewer do it regularly.
 
-Sources: `knowledge/category/insights.md` (Refill intention gap), `knowledge/category/insights.md` (Price per use), `knowledge/brand/world.yaml` (proof_points)
+Sources: `knowledge/category/insights.md` (Refill intention gap), `knowledge/category/insights.md` (Price per use), `knowledge/brand/world.yaml` (positioning)
 
 ## Slow cleaning
 
@@ -70,15 +70,15 @@ Interest in owning fewer, better objects is rising.
 
 Implication: Connects to the category insight 'Refill intention gap'. For Fernlow this means: Many shoppers say they would like to refill, but far fewer do it regularly.
 
-Sources: `knowledge/category/insights.md` (Refill intention gap), `knowledge/category/insights.md` (Kitchen as display), `knowledge/brand/world.yaml` (brand)
+Sources: `knowledge/category/insights.md` (Refill intention gap), `knowledge/category/insights.md` (Kitchen as display), `knowledge/brand/world.yaml` (values)
 
 ## Revolutionary zero waste cleaning hacks!
 
 Revolutionary zero waste cleaning hacks!
 
-Implication: Connects to the category insight 'Performance doubt'. For Fernlow this means: A large group still believes eco cleaning products are weaker.
+Implication: Connects to the category insight 'Kitchen as display'. For Fernlow this means: Cleaning products are increasingly left out on worktops rather than hidden.
 
-Sources: `knowledge/category/insights.md` (Performance doubt), `knowledge/category/insights.md` (Kitchen as display), `knowledge/brand/world.yaml` (positioning)
+Sources: `knowledge/category/insights.md` (Kitchen as display), `knowledge/category/insights.md` (Performance doubt), `knowledge/brand/world.yaml` (positioning)
 
 ## Neighbourhood swaps
 

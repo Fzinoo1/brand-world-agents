@@ -27,12 +27,23 @@ def to_five(score: float) -> int:
     return int(min(5, max(1, round(1 + 4 * score))))
 
 
+def judge_input(state: dict) -> dict:
+    """Everything the judge sees: released concepts and brief, plus the synthetic test."""
+    out = dict(released(state))
+    if state.get("test_report"):
+        out["synthetic_test_report"] = state["test_report"]
+    out["status"] = state.get("status")
+    return out
+
+
 def judge_case(state: dict, auto_scores: dict, model: Model) -> JudgeVerdict:
     rubric = (config.EVAL_DIR / "rubric.md").read_text(encoding="utf-8")
-    outputs = json.dumps(released(state), indent=1)[:60000]
+    outputs = json.dumps(judge_input(state), indent=1)[:80000]
     prompt = (
         "You are judging the output of a brand strategy agent system for a fictional brand. "
-        "Score each criterion from 1 to 5 using the rubric. Be strict and brief in your reasons.\n\n"
+        "Score each criterion from 1 to 5 using the rubric. Be strict and brief in your reasons. "
+        "The synthetic test report is included so you see the full output; it is labelled "
+        "synthetic and is not research, so judge it as such.\n\n"
         f"RUBRIC:\n{rubric}\n\nOUTPUTS:\n{outputs}"
     )
 

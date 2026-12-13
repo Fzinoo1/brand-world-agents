@@ -1,43 +1,43 @@
 # Campaign concepts
 
-## c1: The Pour, Measured (functional)
+## c1: The Pour (functional)
 
-A single unbroken film of a refill pour into an aluminium bottle, shot as a calm kitchen ritual. A small caption names the number and what it is compared with, so the calm mood is backed by something you can check.
+A calm film of one refill routine from start to finish. A hand opens the pouch and pours it into the aluminium bottle. A cloth is folded and the bottle goes back on its shelf. Nothing is rushed. The only fact on screen is the plastic saving, stated plainly.
 
-Line: Pour slowly. Use 80% less plastic.
+Line: One pour. 80% less plastic.
 
-Visual: Close, slow shot of the pouch tipping into the bottle neck in soft daylight. No cut shorter than one second. A quiet caption appears once the pour ends: 'Each refill pouch uses 80% less plastic than a standard 500ml bottle.' The empty pouch is folded flat and set beside the sink.
+Visual: Close, unhurried shot of the refill pour as the signature moment. Soft daylight and a tidy worktop. Every shot lasts longer than one second. On-screen text appears once, after the pour, with the full claim in small type.
 
 Proof point: `refill-plastic`
 
-Why it fits: People respond to cleaning framed as a small ritual of care, and the pour is our signature shot. Shoppers discount vague green claims, so the film pairs the calm tone with one specific, checkable figure. It says what the pouch does and does not claim, which fits Practical honesty.
+Why it fits: The insight says calm and order motivate people more than fear of dirt, so the film shows care and keeps germs out of it. It makes one precise claim and avoids any promise about cleaning performance or speed. The pour is the brand's signature shot.
 
-Sources: `knowledge/category/insights.md` (Small rituals), `knowledge/category/insights.md` (Greenwashing fatigue), `knowledge/brand/world.yaml` (proof_points), `knowledge/brand/visual-rules.md` (Motion)
+Sources: `knowledge/brand/world.yaml` (proof_points), `knowledge/brand/visual-rules.md` (Motion), `knowledge/category/insights.md` (Small rituals), `knowledge/brand/tone-of-voice.md` (Claims)
 
-## c2: Same Bottle, Another Year (emotional)
+## c2: Kept on the Shelf (emotional)
 
-A quiet film series that follows one bottle on one windowsill through a day, then through the seasons. Each scene is a small refill ritual. The feeling is looking after a home you plan to stay in, with a bottle you plan to keep.
+A quiet film about a bottle that stays in the home. We see the same aluminium bottle in the same spot across ordinary days, being refilled, wiped and put back. The feeling is a home looked after. The bottle is part of that, and it is tested to last at least five years of daily use.
 
-Line: Keep the bottle. Refill the habit.
+Line: A bottle to keep. A home to look after.
 
-Visual: Slow, steady shots of the same hands refilling the same aluminium bottle as the light changes from morning to winter evening. The pour is held in each scene. Transitions are gentle dissolves, none under one second. The end card reads: 'Tested to last at least five years of daily use.'
+Visual: Slow, steady shots of one bottle in one place as the light changes across the day. The refill pour comes once, unhurried. Gentle dissolves, with no cut under one second. The closing card says: Tested to last at least five years of daily use.
 
 Proof point: `bottle-life`
 
-Why it fits: Calm and order motivate people more than fear of dirt. This concept shows cleaning as part of looking after a home. It celebrates the repeat habit of refilling, not a grand gesture. The five-year test result keeps the warm mood tied to a fact. It also supports the Made to last value.
+Why it fits: It draws on the values 'Made to last' and 'Calm home', and treats cleaning as care for the home rather than a fight. The only product claim is the tested bottle life, worded exactly as in the proof point.
 
-Sources: `knowledge/category/insights.md` (Small rituals), `knowledge/brand/world.yaml` (values), `knowledge/brand/world.yaml` (proof_points), `knowledge/brand/visual-rules.md` (Motion), `knowledge/brand/tone-of-voice.md` (Principles)
+Sources: `knowledge/brand/world.yaml` (values), `knowledge/brand/world.yaml` (proof_points), `knowledge/category/insights.md` (Small rituals), `knowledge/brand/visual-rules.md` (Motion)
 
-## c3: The Quiet Post (cultural)
+## c3: Pour Slowly (cultural)
 
-Borrow a familiar British household moment: something soft landing on the doormat. A refill pouch arrives through an ordinary letterbox, and the calm refill ritual starts from there. Refilling becomes part of the home's routine, as ordinary as putting the kettle on.
+We invite people to film their own calm refill routine and share it as a small weekly ritual. The format is simple: one pour, one tidy shelf, no talking over it. We add one fact to the series. A refill costs less per wash than the bottle it replaces. It celebrates the repeat habit, not a grand gesture.
 
-Line: It fits through the letterbox. So does the habit.
+Line: Small habit. Slow pour. Costs less per wash.
 
-Visual: A slow shot of a flat pouch sliding through a standard UK letterbox and landing on the mat. Then an unhurried walk to the kitchen and the signature refill pour. Long, steady takes with no cut under one second. A small caption reads: 'Refill pouches fit through a standard UK letterbox.'
+Visual: A grid of real kitchens and bathrooms, each showing a single unhurried refill pour. Our own films set the pace, with every shot held longer than one second. The price fact appears as one short line of text at the end of the series film.
 
-Proof point: `letterbox`
+Proof point: `refill-price`
 
-Why it fits: The film keeps the calm ritual format and roots it in everyday UK home life. The letterbox fact is simple and checkable, and it shows that refilling does not make cleaning harder. That matches our positioning for UK households who want to cut waste without extra effort.
+Why it fits: It builds on the 'Small habits, big totals' value and turns the slow-cleaning format into something people can join. The price line repeats the proof point without stating any figure, and the tone stays free of fear.
 
-Sources: `knowledge/category/insights.md` (Small rituals), `knowledge/brand/world.yaml` (positioning), `knowledge/brand/world.yaml` (proof_points), `knowledge/brand/visual-rules.md` (Motion), `knowledge/brand/tone-of-voice.md` (Principles)
+Sources: `knowledge/brand/world.yaml` (values), `knowledge/brand/world.yaml` (proof_points), `knowledge/category/insights.md` (Small rituals), `knowledge/brand/tone-of-voice.md` (Principles)

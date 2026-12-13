@@ -23,12 +23,12 @@ ROUTE_VALUES = {
 PROOF_LINES = {
     "refill-price": "Costs less per wash than the bottle it replaces.",
     "letterbox": "Refills that fit through your letterbox.",
-    "plant-surfactants": "Plant-derived cleaning, tested on real kitchens.",
+    "plant-surfactants": "Our surfactants are plant-derived.",
     "bottle-life": "Keep the bottle. Refill the habit.",
     "refill-plastic": "Same clean, 80% less plastic per refill.",
 }
 VISUALS = {
-    "functional": "Close-up of hands doing the ten-second refill pour in daylight, bottle shown whole.",
+    "functional": "Close-up of hands doing the refill pour in daylight, bottle shown whole.",
     "emotional": "The fern green bottle left out on a calm, sunlit worktop with chalk tones and space around it.",
     "cultural": "A year of empty refill pouches stacked by a front door letterbox, one marigold accent.",
 }
@@ -36,8 +36,8 @@ VISUALS = {
 
 NAMES = {
     ("functional", "refill-price"): "Cheaper by the wash",
-    ("functional", "letterbox"): "Never run out",
-    ("functional", "plant-surfactants"): "Tested on real kitchens",
+    ("functional", "letterbox"): "Through the letterbox",
+    ("functional", "plant-surfactants"): "Plain about what is inside",
     ("emotional", "bottle-life"): "The bottle you keep",
     ("emotional", "refill-plastic"): "Lighter on the bin",
     ("emotional", "letterbox"): "Refills on the doormat",

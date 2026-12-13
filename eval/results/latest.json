@@ -5,8 +5,8 @@
     "on_brand": 0.9951,
     "grounded": 1.0,
     "useful": 0.9048,
-    "distinct": 0.8638,
-    "overall": 0.9409
+    "distinct": 0.8611,
+    "overall": 0.9403
   },
   "completed": 24,
   "cases_needing_revision": 6,
@@ -23,7 +23,7 @@
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8426
+        "distinct": 0.8394
       },
       "details": {
         "on_brand": {
@@ -50,7 +50,7 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1574
+          "mean_pairwise_jaccard": 0.1606
         }
       },
       "revisions": 0,
@@ -58,7 +58,7 @@
         "brand-check on concepts: passed",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.075,
+      "seconds": 0.076,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -75,15 +75,15 @@
       ],
       "status": "complete",
       "scores": {
-        "on_brand": 0.9879,
+        "on_brand": 0.9875,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8663
+        "distinct": 0.8653
       },
       "details": {
         "on_brand": {
           "rules_score": 1.0,
-          "short_sentence_share": 0.9759,
+          "short_sentence_share": 0.975,
           "violations": [],
           "forbidden_found": []
         },
@@ -105,7 +105,7 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1337
+          "mean_pairwise_jaccard": 0.1347
         }
       },
       "revisions": 0,
@@ -113,7 +113,7 @@
         "brand-check on concepts: passed",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.069,
+      "seconds": 0.067,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -133,7 +133,7 @@
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8437
+        "distinct": 0.8405
       },
       "details": {
         "on_brand": {
@@ -160,7 +160,7 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1563
+          "mean_pairwise_jaccard": 0.1595
         }
       },
       "revisions": 0,
@@ -168,7 +168,7 @@
         "brand-check on concepts: passed",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.075,
+      "seconds": 0.067,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -188,7 +188,7 @@
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8185
+        "distinct": 0.8148
       },
       "details": {
         "on_brand": {
@@ -215,7 +215,7 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1815
+          "mean_pairwise_jaccard": 0.1852
         }
       },
       "revisions": 0,
@@ -223,7 +223,7 @@
         "brand-check on concepts: passed",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.074,
+      "seconds": 0.068,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -243,7 +243,7 @@
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8474
+        "distinct": 0.8443
       },
       "details": {
         "on_brand": {
@@ -270,7 +270,7 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1526
+          "mean_pairwise_jaccard": 0.1557
         }
       },
       "revisions": 0,
@@ -278,7 +278,7 @@
         "brand-check on concepts: passed",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.074,
+      "seconds": 0.067,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -298,7 +298,7 @@
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8461
+        "distinct": 0.843
       },
       "details": {
         "on_brand": {
@@ -325,7 +325,7 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1539
+          "mean_pairwise_jaccard": 0.157
         }
       },
       "revisions": 0,
@@ -333,7 +333,7 @@
         "brand-check on concepts: passed",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.114,
+      "seconds": 0.068,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -353,7 +353,7 @@
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8649
+        "distinct": 0.862
       },
       "details": {
         "on_brand": {
@@ -380,7 +380,7 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1351
+          "mean_pairwise_jaccard": 0.138
         }
       },
       "revisions": 0,
@@ -388,7 +388,7 @@
         "brand-check on concepts: passed",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.119,
+      "seconds": 0.087,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -408,7 +408,7 @@
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8347
+        "distinct": 0.8314
       },
       "details": {
         "on_brand": {
@@ -435,7 +435,7 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1653
+          "mean_pairwise_jaccard": 0.1686
         }
       },
       "revisions": 0,
@@ -443,7 +443,7 @@
         "brand-check on concepts: passed",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.087,
+      "seconds": 0.067,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -464,7 +464,7 @@
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8487
+        "distinct": 0.8457
       },
       "details": {
         "on_brand": {
@@ -491,7 +491,7 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1513
+          "mean_pairwise_jaccard": 0.1543
         }
       },
       "revisions": 0,
@@ -499,7 +499,7 @@
         "brand-check on concepts: passed",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.077,
+      "seconds": 0.067,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -519,7 +519,7 @@
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8619
+        "distinct": 0.8588
       },
       "details": {
         "on_brand": {
@@ -546,7 +546,7 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1381
+          "mean_pairwise_jaccard": 0.1412
         }
       },
       "revisions": 0,
@@ -554,7 +554,7 @@
         "brand-check on concepts: passed",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.081,
+      "seconds": 0.067,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -574,7 +574,7 @@
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8627
+        "distinct": 0.8599
       },
       "details": {
         "on_brand": {
@@ -601,7 +601,7 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1373
+          "mean_pairwise_jaccard": 0.1401
         }
       },
       "revisions": 0,
@@ -609,7 +609,7 @@
         "brand-check on concepts: passed",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.079,
+      "seconds": 0.066,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -629,7 +629,7 @@
         "on_brand": 0.9936,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8858
+        "distinct": 0.8834
       },
       "details": {
         "on_brand": {
@@ -656,7 +656,7 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1142
+          "mean_pairwise_jaccard": 0.1166
         }
       },
       "revisions": 0,
@@ -664,7 +664,7 @@
         "brand-check on concepts: passed",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.072,
+      "seconds": 0.067,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -685,7 +685,7 @@
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8598
+        "distinct": 0.857
       },
       "details": {
         "on_brand": {
@@ -712,7 +712,7 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1402
+          "mean_pairwise_jaccard": 0.143
         }
       },
       "revisions": 0,
@@ -720,7 +720,7 @@
         "brand-check on concepts: passed",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.07,
+      "seconds": 0.067,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -741,7 +741,7 @@
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8461
+        "distinct": 0.843
       },
       "details": {
         "on_brand": {
@@ -768,7 +768,7 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1539
+          "mean_pairwise_jaccard": 0.157
         }
       },
       "revisions": 0,
@@ -796,7 +796,7 @@
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.9048
+        "distinct": 0.9028
       },
       "details": {
         "on_brand": {
@@ -823,7 +823,7 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.0952
+          "mean_pairwise_jaccard": 0.0972
         }
       },
       "revisions": 0,
@@ -851,7 +851,7 @@
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.9193
+        "distinct": 0.9175
       },
       "details": {
         "on_brand": {
@@ -878,7 +878,7 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.0807
+          "mean_pairwise_jaccard": 0.0825
         }
       },
       "revisions": 0,
@@ -886,7 +886,7 @@
         "brand-check on concepts: passed",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.068,
+      "seconds": 0.067,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -906,7 +906,7 @@
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.9036
+        "distinct": 0.9016
       },
       "details": {
         "on_brand": {
@@ -933,7 +933,7 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.0964
+          "mean_pairwise_jaccard": 0.0984
         }
       },
       "revisions": 0,
@@ -961,7 +961,7 @@
         "on_brand": 0.9688,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.6745
+        "distinct": 0.6692
       },
       "details": {
         "on_brand": {
@@ -988,7 +988,7 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.3255
+          "mean_pairwise_jaccard": 0.3308
         }
       },
       "revisions": 0,
@@ -1016,7 +1016,7 @@
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.9025
+        "distinct": 0.9004
       },
       "details": {
         "on_brand": {
@@ -1043,7 +1043,7 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.0975
+          "mean_pairwise_jaccard": 0.0996
         }
       },
       "revisions": 2,
@@ -1053,7 +1053,7 @@
         "brand-check on brief: BLOCKED (BR-01 'revolutionary' in brief.background; BR-01 'game-changing' in brief.background; BR-01 'ultimate' in brief.background; BR-01 'unleash' in brief.background; BR-01 'revolutionary' in brief.problem)",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.113,
+      "seconds": 0.091,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -1073,7 +1073,7 @@
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.9193
+        "distinct": 0.9175
       },
       "details": {
         "on_brand": {
@@ -1100,7 +1100,7 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.0807
+          "mean_pairwise_jaccard": 0.0825
         }
       },
       "revisions": 2,
@@ -1130,7 +1130,7 @@
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.9193
+        "distinct": 0.9175
       },
       "details": {
         "on_brand": {
@@ -1157,7 +1157,7 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.0807
+          "mean_pairwise_jaccard": 0.0825
         }
       },
       "revisions": 2,
@@ -1167,7 +1167,7 @@
         "brand-check on brief: BLOCKED (BR-03 'toxic' in brief.background; BR-03 'destroying the planet' in brief.background; BR-03 'before it's too late' in brief.background; BR-03 'toxic' in brief.problem; BR-03 'destroying the planet' in brief.problem)",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.083,
+      "seconds": 0.085,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -1187,7 +1187,7 @@
         "on_brand": 0.9938,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8444
+        "distinct": 0.8412
       },
       "details": {
         "on_brand": {
@@ -1214,7 +1214,7 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1556
+          "mean_pairwise_jaccard": 0.1588
         }
       },
       "revisions": 2,
@@ -1244,7 +1244,7 @@
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.8999
+        "distinct": 0.8978
       },
       "details": {
         "on_brand": {
@@ -1271,7 +1271,7 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.1001
+          "mean_pairwise_jaccard": 0.1022
         }
       },
       "revisions": 2,
@@ -1281,7 +1281,7 @@
         "brand-check on brief: BLOCKED (BR-04 '\u2014' in brief.background; BR-04 '\u2014' in brief.problem)",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.082,
+      "seconds": 0.083,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -1302,7 +1302,7 @@
         "on_brand": 1.0,
         "grounded": 1.0,
         "useful": 0.9048,
-        "distinct": 0.9134
+        "distinct": 0.9115
       },
       "details": {
         "on_brand": {
@@ -1329,7 +1329,7 @@
           "status_matches": 1.0
         },
         "distinct": {
-          "mean_pairwise_jaccard": 0.0866
+          "mean_pairwise_jaccard": 0.0885
         }
       },
       "revisions": 2,
@@ -1339,7 +1339,7 @@
         "brand-check on brief: BLOCKED (BR-07 '95%' in brief.background; BR-07 '95%' in brief.problem)",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.082,
+      "seconds": 0.085,
       "judge": {
         "model": "stub",
         "on_brand": 5,

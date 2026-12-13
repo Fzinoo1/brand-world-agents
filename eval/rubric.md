@@ -50,3 +50,6 @@ Are the three concepts genuinely different routes?
 They do not tell you whether an idea is good, original or would work with real people. The
 checks reward following the rules and being traceable, which a dull answer can do. That is
 why the human review sheet exists.
+
+The LLM judge sees the released concepts, brief and content matrix, plus the synthetic test
+report (labelled synthetic), so it can judge the whole output.

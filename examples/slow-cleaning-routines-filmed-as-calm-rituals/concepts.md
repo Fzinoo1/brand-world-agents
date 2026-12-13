@@ -6,13 +6,13 @@ Take the trend 'slow cleaning routines filmed as calm rituals' and show how a Fe
 
 Line: Costs less per wash than the bottle it replaces.
 
-Visual: Close-up of hands doing the ten-second refill pour in daylight, bottle shown whole.
+Visual: Close-up of hands doing the refill pour in daylight, bottle shown whole.
 
 Proof point: `refill-price`
 
 Why it fits: Rests on the proof point 'A refill costs less per wash than the bottle it replaces.' and the value 'Practical honesty'. Draws on the category insight 'Small rituals'.
 
-Sources: `knowledge/brand/world.yaml` (proof_points), `knowledge/category/insights.md` (Small rituals), `knowledge/brand/visual-rules.md` (Layout), `knowledge/brand/tone-of-voice.md` (Principles)
+Sources: `knowledge/brand/world.yaml` (proof_points), `knowledge/category/insights.md` (Small rituals), `knowledge/brand/visual-rules.md` (Photography), `knowledge/brand/tone-of-voice.md` (Principles)
 
 ## c2: The bottle you keep (emotional)
 

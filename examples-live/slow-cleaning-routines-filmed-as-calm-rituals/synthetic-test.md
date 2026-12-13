@@ -4,35 +4,34 @@
 
 | Concept | busy-practicals | committed-greens | home-aesthetes | sceptical-savers | Average |
 |---|---|---|---|---|---|
-| The Pour, Measured | 2 | 4 | 4 | 2 | 3.00 |
-| Same Bottle, Another Year | 2 | 4 | 5 | 3 | 3.50 |
-| The Quiet Post | 4 | 2 | 3 | 3 | 3.00 |
+| The Pour | 3 | 5 | 4 | 2 | 3.50 |
+| Kept on the Shelf | 2 | 4 | 5 | 2 | 3.25 |
+| Pour Slowly | 2 | 3 | 3 | 4 | 3.00 |
 
-Recommended (synthetic): **Same Bottle, Another Year**
+Recommended (synthetic): **The Pour**
 
 ## Reasons
 
-- The Pour, Measured x busy-practicals (2/5): Strongest match: the pour is calm and easy to follow, and the film shows refilling is simple to do.; Biggest risk: the slow, unbroken pour and the line 'Pour slowly' sit against a need for cleaning sorted with little thought. It could read as another chore, and nothing speaks to never running out.
-- The Pour, Measured x committed-greens (4/5): Strongest match: one specific, checkable figure (80% less plastic than a standard 500ml bottle) answers the need for clear evidence and a brand that does not overclaim.; Biggest risk: the caption gives no method, while this segment's own hook promises 'here is how we measured it'. A sceptical green viewer may still ask how the figure was reached.
-- The Pour, Measured x home-aesthetes (4/5): Strongest match: soft daylight, a close shot and an aluminium bottle fit the wish for a calm, considered kitchen.; Biggest risk: the lead message is a plastic figure rather than design or self-expression, and a film is not the static or carousel format this segment prefers.
-- The Pour, Measured x sceptical-savers (2/5): Strongest match: a plain, checkable number and no lecturing tone suit a segment that dislikes being preached at.; Biggest risk: the figure is about plastic, which this segment cares little about. There is no cost per wash and no proof of cleaning performance, and the ritual mood feels like lifestyle content.
-- Same Bottle, Another Year x busy-practicals (2/5): Strongest match: a bottle you keep and a repeat habit suggest a routine that settles into the home.; Biggest risk: a slow seasonal series says nothing about saving time or never running out, and it may feel like a heavy commitment to a time-poor viewer.
-- Same Bottle, Another Year x committed-greens (4/5): Strongest match: it echoes the hook 'The most sustainable bottle is the one you keep', and the five-year test result is a concrete fact.; Biggest risk: there is no plastic-reduction figure, and 'at least five years' with no test detail may draw the suspicion this segment holds towards claims that sound too good to be true.
-- Same Bottle, Another Year x home-aesthetes (5/5): Strongest match: the same aluminium bottle on a windowsill through changing light speaks directly to calm, design and a bottle you will not hide under the sink.; Biggest risk: the higher upfront bottle cost and doubt about the effort are not addressed, and a film series is not their preferred static format.
-- Same Bottle, Another Year x sceptical-savers (3/5): Strongest match: a bottle that lasts five years hints at value and eases the upfront cost barrier a little.; Biggest risk: the emotional, home-care tone can feel like a lifestyle message, and there is no cost per wash or cleaning proof.
-- The Quiet Post x busy-practicals (4/5): Strongest match: the letterbox fact is the closest of the three to the hook 'Refills arrive through the letterbox, so you never run out', and it shows refilling adds no effort.; Biggest risk: long, steady takes with no cut under one second may be too slow for Reels and TikTok, and the film still does not show how quick a refill is.
-- The Quiet Post x committed-greens (2/5): Strongest match: the caption is a simple, checkable fact and makes no inflated claim.; Biggest risk: the proof point is about convenience, not impact. There is no evidence of plastic saved, so it does not meet the need for clear evidence of a real difference.
-- The Quiet Post x home-aesthetes (3/5): Strongest match: it keeps the calm refill ritual and an unhurried, uncluttered mood.; Biggest risk: the letterbox moment is practical rather than design-led, and nothing speaks to how the bottle looks on the side or to upfront cost.
-- The Quiet Post x sceptical-savers (3/5): Strongest match: an everyday British moment and a plain fact, with no lifestyle lecture, suit a segment that dislikes being preached at.; Biggest risk: there is no cost per wash and no proof that the product cleans as well as the usual brand, which are this segment's main needs.
+- The Pour x busy-practicals (3/5): Strongest match: the film shows the routine as open the pouch, pour, put the bottle back, which echoes their tone hook and makes refilling look simple.; Biggest risk: the slow pace and the plastic fact do not speak to saving time or reliability, so refilling may still read as another chore.
+- The Pour x committed-greens (5/5): Strongest match: one plain plastic-saving claim from the refill-plastic proof point, with the full wording in small type, suits their need for evidence and no overclaiming.; Biggest risk: the short line '80% less plastic' leaves out the comparison, so a sceptical green viewer may look for the baseline in the small type.
+- The Pour x home-aesthetes (4/5): Strongest match: soft daylight, a tidy worktop and an unhurried pour fit their wish for a calm, uncluttered home.; Biggest risk: the film is about the routine, not the look of the bottle, and a film is not their preferred format. It does not address upfront bottle cost.
+- The Pour x sceptical-savers (2/5): Strongest match: it makes no lifestyle lecture and keeps to one factual claim, which suits their wish not to be preached at.; Biggest risk: a plastic saving is an eco message for a segment with low eco motivation, and nothing addresses cost per wash or cleaning performance.
+- Kept on the Shelf x busy-practicals (2/5): Strongest match: a bottle that stays in one place on the shelf hints at a settled routine.; Biggest risk: the quiet, emotional treatment offers no convenience or time-saving cue, and the five-year bottle life does not answer their worry about refills running out.
+- Kept on the Shelf x committed-greens (4/5): Strongest match: the closing card repeats the bottle-life proof point exactly (tested to last at least five years of daily use), which gives them a checkable fact and a keep-it-longer story.; Biggest risk: there is no plastic figure and the line 'A home to look after' is soft, so the film may feel more mood than proof.
+- Kept on the Shelf x home-aesthetes (5/5): Strongest match: one bottle left out in the same spot as the light changes, with slow dissolves, speaks directly to design, calm and products that look good on the side.; Biggest risk: it does not address the higher upfront bottle cost, so the worth-the-effort doubt stays open.
+- Kept on the Shelf x sceptical-savers (2/5): Strongest match: a bottle that lasts at least five years may suggest value over time, and the tone is free of lectures.; Biggest risk: it gives no cost per wash and says nothing about cleaning performance, so an emotional film leaves their main needs unmet.
+- Pour Slowly x busy-practicals (2/5): Strongest match: the single pour and tidy shelf format is simple and shows a quick routine.; Biggest risk: asking people to film and share a weekly ritual adds a task for a time-poor audience, and the price fact is not their main motivation.
+- Pour Slowly x committed-greens (3/5): Strongest match: a community of real kitchens fits their motivation for community and the series avoids fear.; Biggest risk: the only fact is price, not impact, and user-made films are harder to keep free of overclaims, which matters to a greenwashing-fatigued audience.
+- Pour Slowly x home-aesthetes (3/5): Strongest match: the 'small habit' framing and shared grid suit self-expression and a calm routine.; Biggest risk: real kitchens and bathrooms will vary in look and tidiness, which may undercut the considered, uncluttered feel they want.
+- Pour Slowly x sceptical-savers (4/5): Strongest match: 'Costs less per wash' repeats the refill-price proof point and their cost-per-wash hook, and the format does not lecture.; Biggest risk: no figure is shown and nothing speaks to cleaning performance, so a sceptic may find the claim too vague and the sharing ritual beside the point.
 
 ## Caveats
 
-- SYNTHETIC - not real research. These scores are a structured judgement against written segment definitions, not responses from real people.
-- The segments are synthetic definitions and their size estimates are part of that definition, so the averages are unweighted and should not be read as market share.
-- The averages are close (3.5 against 3.0 twice), so the ranking is a prompt for discussion, not a finding.
-- None of the concepts gives cost per wash or cleaning performance, so Sceptical Savers are weakly served by all three. A separate value-led route may be needed for them.
-- Busy Practicals respond best to c3, but its slow pacing may weaken that fit in short-video placements. Check this with real viewers before relying on it.
-- Claims such as 80% less plastic, five-year bottle life and letterbox fit come from the concepts and should be checked against the approved proof points before anything is made.
-- Validate with real audience research before any spend or launch decision.
+- This is a synthetic exercise based on written segment definitions. It is not real research and should not be treated as evidence of how real people would respond.
+- Scores are judgements against each segment's stated needs, barriers and message hooks. No real audience was shown any concept.
+- Averages are unweighted. Weighting by the synthetic panel sizes (32%, 21%, 24%, 23%) gives roughly 3.4 for c1, 3.1 for c2 and 2.9 for c3, so the order does not change.
+- c1 scores lowest with Sceptical Savers and is only middling with Busy Practicals. A real test should check whether a cost or convenience line would lift those two segments without breaking the calm tone.
+- c2 and c3 each win with one segment (Home Aesthetes and Sceptical Savers respectively), so they may suit targeted use better than a single broad launch.
+- Only claims that match the concepts' proof points (refill-plastic, bottle-life, refill-price) were relied on. Message hooks with no proof point were treated as tone lines, not claims.
 
-Sources: `knowledge/audiences/busy-practicals.yaml`, `knowledge/audiences/committed-greens.yaml`, `knowledge/audiences/home-aesthetes.yaml`, `knowledge/audiences/sceptical-savers.yaml`
+Sources: `knowledge/audiences/busy-practicals.yaml`, `knowledge/audiences/committed-greens.yaml`, `knowledge/audiences/home-aesthetes.yaml`, `knowledge/audiences/sceptical-savers.yaml`, `knowledge/brand/world.yaml` (proof_points), `knowledge/brand/world.yaml` (values)

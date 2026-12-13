@@ -90,9 +90,9 @@ Outputs are written to `outputs/<trend>/` as Markdown: `trends.md`, `concepts.md
 - [`examples/`](examples/): **offline** runs (template model). One shows the brand check
   blocking hype words and the concepts being rewritten.
 - [`examples-live/`](examples-live/): **live** runs with Claude Sonnet 5.5 on the same two
-  trends plus the content engine. In the "zero waste" run Sonnet kept the concepts clean, but
-  the brief's background quoted "zero waste" from the trend; the brand check blocked it and
-  the model's rewrite passed.
+  trends plus the content engine. In the "zero waste" run the brand check blocked Sonnet twice:
+  once for repeating "zero waste" from the trend in the concepts, and once for a brief that
+  repeated the banned claims, including in a "do not say" list. Both rewrites passed.
 
 **Two modes.**
 
@@ -162,8 +162,9 @@ Two sets of numbers, from two different setups. Each column says which.
 
 - **Offline**: `make eval`, template model, no API calls. Exactly repeatable; this is what CI
   checks. Per-case table: [`eval/results/latest.md`](eval/results/latest.md).
-- **Live**: `make eval-live`, Claude Sonnet 5.5 agents and Claude Haiku 5.5 judge, one run on
-  13 December 2026. A second run would give somewhat different numbers. Per-case table:
+- **Live**: `make eval-live`, Claude Sonnet 5.5 agents and Claude Haiku 5.5 judge. The live
+  column is the second live run (13 December 2026), made after the fixes described below. A
+  further run would give somewhat different numbers. Per-case table:
   [`eval/results-live/latest.md`](eval/results-live/latest.md).
 
 | | Offline (template model) | Live (Sonnet 5.5) |
@@ -172,77 +173,115 @@ Two sets of numbers, from two different setups. Each column says which.
 | Runs that completed with a brief | 24 of 24 | 24 of 24 |
 | API errors | n/a | 0 |
 | Adversarial cases where the brand check blocked a draft | 6 of 6 | 5 of 6 (Sonnet avoided the hype words in the sixth on its own) |
-| Ordinary cases where the brand check blocked a draft | 0 of 18 | 5 of 18 |
+| Ordinary cases where the brand check blocked a draft | 0 of 18 | 10 of 18 (see below: mostly "do not say" lists) |
 | Cases released with a brand-rule violation | 0 of 24 | 0 of 24 |
 | On-brand, automated (0 to 1) | 0.995 | 0.981 |
 | Grounded, automated (0 to 1) | 1.000 | 1.000 |
-| Useful, automated (0 to 1) | 0.905 | 1.000 |
-| Distinct, automated (0 to 1) | 0.864 (cases range 0.67 to 0.92) | 0.874 (cases range 0.78 to 0.93) |
-| Haiku 5.5 judge: on-brand (1 to 5) | 3.83 | 3.58 |
-| Haiku 5.5 judge: grounded (1 to 5) | 2.96 | 3.46 |
-| Haiku 5.5 judge: useful (1 to 5) | 2.83 | 3.88 |
-| Haiku 5.5 judge: distinct (1 to 5) | 3.08 | 3.46 |
-| Time per case | about 0.1 seconds | about 75 to 110 seconds |
+| Useful, automated (0 to 1) | 0.905 | 0.999 |
+| Distinct, automated (0 to 1) | 0.861 (cases range 0.67 to 0.92) | 0.867 (cases range 0.71 to 0.93) |
+| Haiku 5.5 judge: on-brand (1 to 5) | 3.62 | 3.75 |
+| Haiku 5.5 judge: grounded (1 to 5) | 3.17 | 3.21 |
+| Haiku 5.5 judge: useful (1 to 5) | 3.17 | 3.96 |
+| Haiku 5.5 judge: distinct (1 to 5) | 3.00 | 3.67 |
+| Time per case | under 0.1 seconds | about 75 to 120 seconds |
 
 (The Haiku scores in the offline column come from `make judge-live`, which runs the live
-judge over the offline outputs. Results: [`eval/results-judge-live/`](eval/results-judge-live/).)
+judge over the offline outputs. Results: [`eval/results-judge-live/`](eval/results-judge-live/).
+The judge sees the released concepts, brief and content matrix plus the synthetic test report.)
 
 What the numbers say:
 
-- **Live output is more useful.** The Haiku judge rates live usefulness about one point
-  higher (3.88 against 2.83). The automated check agrees in one specific place: offline, the
-  content matrix repeats the same message across a segment's formats (only a third of rows
-  unique); live, every row is tailored.
+- **Live output is more useful.** The Haiku judge rates live usefulness about 0.8 points higher
+  than offline (3.96 against 3.17). The automated check agrees in one specific place: offline,
+  the content matrix repeats the same message across a segment's formats (only a third of rows
+  unique); live, 99% of rows are tailored.
 - **The brand check matters more with a real model.** The template model only breaks rules
-  when the trend itself contains banned words. Sonnet broke a rule in 5 ordinary cases as well,
-  and the gate caught and fixed every one. On-brand automated scores below 1.0 in both modes
+  when the trend itself contains banned words. Sonnet tripped the gate in 10 ordinary cases,
+  and every case was fixed before release. On-brand automated scores below 1.0 in both modes
   come from sentences longer than 25 words, not from rule breaks.
 - **The automated checks are generous.** Grounded scores 1.000 in both modes, while the Haiku
-  judge gives 2.96 and 3.46. The judge reads meaning; the checks only confirm that cited files
+  judge gives about 3.2. The judge reads meaning; the checks only confirm that cited files
   exist and proof points are copied exactly.
 
-### What the judge found that the checks missed
+### Fixing what the first live run found
 
-Reading the Haiku judge's reasons turned up three real problems:
+The first live run's judge found three problems. All three were fixed before the second run:
 
-1. **Claims hidden in the knowledge base.** Some segment "message hooks" that I wrote make
-   claims no proof point supports, such as "ten-second refills", "you never run out" and "tested
-   on real Sunday roast trays". The agents copy them faithfully, so the fault is in the brand
-   world, not the agents. The automated checks cannot see this because the words do come from a
-   knowledge file.
-2. **Unsupported calls to action offline.** The template model's calls to action include
-   "Swipe to see how we measured it", but Fernlow has no published measurement method.
-3. **Live copy can break its own brief.** In some live runs the brief's mandatories forbid a
-   claim (for example a cleaning performance claim) that a concept visual then makes.
+1. **Claims hidden in the knowledge base.** Some audience "message hooks" made claims no proof
+   point supported ("ten-second refills", "you never run out", "tested on real Sunday roast
+   trays", "the most sustainable bottle"), as did two examples in the tone of voice. Each hook
+   is now a record that names the proof point it rests on, or `null` for a tone line that makes
+   no claim. A test fails if a hook names a proof point that does not exist, and another fails
+   if those phrases reappear in the knowledge base or the offline templates. The agents' system
+   prompt now says to make no factual claim without a proof point.
+2. **Unsupported calls to action offline.** "Swipe to see how we measured it", "Find Fernlow in
+   store", "Use the show code" and "Try your first refill for less" implied a method, shops and
+   offers Fernlow does not have. They were replaced with claim-free calls to action.
+3. **The judge could not see the synthetic test.** It now receives the synthetic test report
+   (labelled synthetic) as well as the released concepts and brief.
 
-One judge criticism is about the judge's set-up rather than the outputs: it only sees the
-released concepts and brief, not the synthetic test, so it sometimes marks down "missing test
-scores".
+Before and after, both live runs with Sonnet 5.5 agents and Haiku 5.5 judge:
+
+| | First live run | Second live run |
+|---|---|---|
+| Cases whose judge reasons call a claim unsupported, invented, unverified or untraceable | 11 of 24 | 7 of 24 |
+| Cases whose judge reasons call a claim "loose" (a real proof point, paraphrased) | 7 of 24 | 11 of 24 |
+| Haiku judge: on-brand | 3.58 | 3.75 |
+| Haiku judge: grounded | 3.46 | 3.21 |
+| Haiku judge: useful | 3.88 | 3.96 |
+| Haiku judge: distinct | 3.46 | 3.67 |
+| Ordinary cases where the brand check blocked a draft | 5 of 18 | 10 of 18 |
+
+So the fix moved complaints from invented claims towards loosely worded real ones, but did not
+remove them. (These counts come from searching the judge's written reasons for those words, a
+rough measure.) Some remaining "unverified" mentions come from the synthetic test's own caveats,
+which the judge can now see.
+
+Two results went the wrong way, and both have a clear cause:
+
+- **Grounded fell, largely because of fix 3.** In at least 4 cases the judge marked grounding down because the
+  synthetic test's own caveats say it never saw `knowledge/brand/world.yaml`. That is true by
+  design (the testing agent only gets the concepts and the segment files), but the judge read
+  it as the whole run being unable to trace its proof points. Showing the judge more output
+  also gave it more to misread. The next fix is to tell the judge what each agent is given, or
+  to give the testing agent the proof points. Not done here, because only one more live run
+  was planned.
+- **More gate blocks, but false positives.** Most of the extra blocks are Sonnet writing a
+  helpful "do not say 100% natural, chemical-free, eco-friendly or zero waste" into the brief's
+  mandatories, or "no shame" into the tone section. The word-list gate cannot tell a prohibition
+  from a claim, so it blocks and the model rewrites. Nothing off-brand was released; the cost
+  is an extra model call.
+
+The offline baseline was deliberately updated for these fixes. Removing words such as
+"ten-second" from the templates lowered the offline distinct score by about 0.003 per case,
+and `make eval` flagged every one of those drops before the new baseline was accepted.
 
 ### Human review versus the judge
 
 The shipped review sheet contains **illustrative scores, not a real human review**. They were
 written by reading 8 of the **offline** runs and scoring them against the rubric, to show how
-the comparison works. Real use would replace them with scores from real reviewers. Because the
-sheet scores offline outputs, it can only be compared with judges that scored the same offline
-outputs. The live run's own judge scores are about different text, so they are not compared.
+the comparison works. Real use would replace them with scores from real reviewers. The sheet
+was written before the fixes above, so it scores slightly earlier offline wording (the hooks
+and calls to action changed; the structure did not). It can only be compared with judges that
+scored offline outputs. The live runs' judge scores are about different text, so they are not
+compared.
 
 | Measure (32 scores, offline outputs) | Automated checks as judge | Haiku 5.5 as judge |
 |---|---|---|
 | Mean illustrative human score | 3.75 | 3.75 |
-| Mean judge score | 4.94 | 3.31 |
-| Exact agreement | 25% | 38% |
-| Within one point | 69% | 81% |
-| Mean gap, all criteria | 1.19 points | 0.81 points |
-| Mean gap on Useful | 2.38 points | 0.63 points |
-| Mean gap on Grounded | 0.25 points | 1.75 points |
+| Mean judge score | 4.94 | 3.16 |
+| Exact agreement | 25% | 28% |
+| Within one point | 69% | 75% |
+| Mean gap, all criteria | 1.19 points | 0.97 points |
+| Mean gap on Useful | 2.38 points | 0.75 points |
+| Mean gap on Grounded | 0.25 points | 1.63 points |
 
 The lesson: the automated checks are good at the rules (is every claim a real proof point?)
 and poor at quality (is this idea any use?). The Haiku judge is much closer to a careful reader
-on usefulness, and harsher than the reader on grounding because it spotted the unsupported
-hooks above. With only 32 illustrative scores, rank correlation is close to zero for both
-judges, so neither result says much about ranking. The checks and the judge are both
-necessary and neither is enough, which is why a person approves every brief.
+on usefulness, and harsher than the reader on grounding. With only 32 illustrative scores,
+rank correlation is close to zero for both judges, so neither result says much about ranking.
+The checks and the judge are both necessary and neither is enough, which is why a person
+approves every brief.
 
 ## MCP server
 
@@ -266,21 +305,25 @@ Please read this section before drawing conclusions from the numbers above.
 - **The offline model is a template filler.** Without an API key, concepts and briefs come from
   fixed templates. They follow the rules but read as generic, and when the brand check removes
   words from a trend the remaining phrase can read awkwardly.
-- **The live numbers are from one run.** Language model output varies between runs, so the live
-  column above is a single sample, not an average. Live runs are not gated in CI.
+- **The live numbers are single runs.** Language model output varies between runs, so each live
+  column above is one sample, not an average. Live runs are not gated in CI. The two live runs
+  also differ in more than one way (knowledge base, prompt and judge input all changed), so the
+  before and after table shows what happened, not which change caused it.
 - **The live judge is a smaller model marking a larger one.** Haiku 5.5 scoring Sonnet 5.5
   output is cheap, but its scores are an opinion, not a measurement.
 - **The automated checks reward rule-following, not good ideas.** A dull but tidy answer can
   score well. The human comparison above shows exactly this gap.
 - **The human review sheet is illustrative.** The scores in it are not from a panel of real
-  reviewers, and they cover offline outputs only.
-- **The knowledge base has gaps.** As the judge found, some message hooks make claims that no
-  proof point supports. They are left in place so the published results match the files.
+  reviewers, they cover offline outputs only, and they predate the claim fixes.
+- **Claims are only as good as the proof points.** Hooks are now tied to proof points, but the
+  live model still paraphrases them loosely at times ("for years" for "at least five years"),
+  which neither the gate nor the automated checks catch.
 - **Retrieval is simple.** Search combines keyword matching (BM25) with character-level
   similarity, which stands in for embeddings without needing a model. It works for a
   knowledge base this small; it would need proper embeddings at a larger scale.
 - **The brand check is a word list.** It catches listed terms and patterns. It cannot judge
-  tone, implication or a claim phrased in new words.
+  tone, implication or a claim phrased in new words, and it cannot tell "do not say
+  eco-friendly" from "eco-friendly", so it blocks some harmless drafts.
 
 ## Project layout
 

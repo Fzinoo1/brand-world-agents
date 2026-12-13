@@ -71,7 +71,7 @@ def _segment_vocab(segment: dict) -> set[str]:
         segment["summary"],
         *segment["needs"],
         *segment["motivations"],
-        *segment["message_hooks"],
+        *KnowledgeBase.hook_texts(segment),
     ]
     return set(tokens(" ".join(fields)))
 

@@ -39,7 +39,9 @@ CAVEATS = [
 
 
 def _segment_text(seg: dict) -> str:
-    return " ".join([seg["summary"], *seg["needs"], *seg["motivations"], *seg["message_hooks"]])
+    return " ".join(
+        [seg["summary"], *seg["needs"], *seg["motivations"], *KnowledgeBase.hook_texts(seg)]
+    )
 
 
 def _score(concept, seg: dict, kb: KnowledgeBase) -> SegmentScore:

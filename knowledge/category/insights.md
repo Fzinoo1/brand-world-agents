@@ -24,7 +24,8 @@ category.
 ## Performance doubt
 
 A large group still believes eco cleaning products are weaker. Demonstrations on familiar, tough
-jobs (roasting trays, hob grease) do more than ingredient lists.
+jobs (roasting trays, hob grease) do more than ingredient lists. Fernlow has no published
+performance test yet, so a demonstration route needs one before it can run.
 
 ## Kitchen as display
 

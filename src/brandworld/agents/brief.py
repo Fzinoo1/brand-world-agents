@@ -22,16 +22,16 @@ from .concepts import trend_phrase
 MAX_PROPOSITION_WORDS = 20
 
 CTAS = {
-    "short video": "Watch the ten-second refill",
+    "short video": "Watch the refill pour",
     "app banner": "Add a refill to your basket",
     "audio": "Search Fernlow refills",
-    "carousel": "Swipe to see how we measured it",
+    "carousel": "Swipe for the refill facts",
     "long read": "Read how the refill system works",
-    "podcast ad": "Use the show code for your first refill",
+    "podcast ad": "Search Fernlow refills",
     "static image": "See the bottle in real kitchens",
-    "out of home": "Find Fernlow in store",
+    "out of home": "See the refill bottle up close",
     "comparison table": "Compare the cost per wash",
-    "price promotion": "Try your first refill for less",
+    "price promotion": "Compare the cost per wash",
 }
 
 MANDATORIES = [
@@ -95,7 +95,7 @@ def _stub_package(
     for seg in ranked:
         share = (segment_shares or {}).get(seg["id"], 0.25)
         n_formats = 3 if share >= 0.25 else 2
-        hook = seg["message_hooks"][0].rstrip(".")
+        hook = kb.hook_texts(seg)[0].rstrip(".")
         formats = (segment_formats or {}).get(seg["id"]) or seg["preferred_formats"]
         for fmt in formats[:n_formats]:
             rows.append(

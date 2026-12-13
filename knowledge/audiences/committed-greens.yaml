@@ -14,7 +14,9 @@ barriers:
 motivations: [less plastic, transparency, community]
 media: [Instagram carousels, podcasts, newsletters, community groups]
 preferred_formats: [carousel, long read, podcast ad]
+# Each hook names the proof point it rests on. proof_point: null means a tone line
+# that makes no factual claim and must not be turned into one.
 message_hooks:
-  - 80% less plastic per refill, and here is how we measured it
-  - The most sustainable bottle is the one you keep
+  - {text: "80% less plastic per refill pouch than a standard 500ml bottle", proof_point: refill-plastic}
+  - {text: "A bottle tested to last at least five years of daily use", proof_point: bottle-life}
 centroid: {price_sensitivity: 2, eco_motivation: 5, convenience_need: 2, design_interest: 3, scepticism: 2}

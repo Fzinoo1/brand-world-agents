@@ -4,34 +4,36 @@
 
 | Concept | busy-practicals | committed-greens | home-aesthetes | sceptical-savers | Average |
 |---|---|---|---|---|---|
-| Price per wash, shown | 3 | 2 | 2 | 5 | 3.00 |
-| Keep the bottle | 2 | 5 | 5 | 2 | 3.50 |
-| The only hack is the doormat | 4 | 2 | 2 | 3 | 2.75 |
+| The whole claim | 2 | 5 | 2 | 3 | 3.00 |
+| Keep the bottle | 2 | 3 | 5 | 2 | 3.00 |
+| Not a hack, a habit | 3 | 3 | 3 | 4 | 3.25 |
 
-Recommended (synthetic): **Keep the bottle**
+Recommended (synthetic): **Not a hack, a habit**
 
 ## Reasons
 
-- Price per wash, shown x busy-practicals (3/5): Strongest match: a clear saving per wash suits a household that wants reliability and no wasted money, and price sensitivity is mid-level at 3.; Biggest risk: the concept says nothing about convenience, which is their top need, and does not answer the worry that refilling is another chore.
-- Price per wash, shown x committed-greens (2/5): Strongest match: a single checkable figure fits their dislike of overclaiming and their wish for transparency.; Biggest risk: the concept deliberately drops the planet and shows no impact evidence such as plastic saved, which is what this segment (eco motivation 5, price sensitivity 2) looks for.
-- Price per wash, shown x home-aesthetes (2/5): Strongest match: a cost per wash figure may help ease their worry about the higher upfront bottle cost.; Biggest risk: the plain worktop shot and price focus do not speak to design, calm or self-expression, which drive this segment (design interest 5).
-- Price per wash, shown x sceptical-savers (5/5): Strongest match: it delivers their first stated need, a clear cost per wash, and echoes the hook 'Costs less per wash than the bottle it replaces' with no lifestyle lecture.; Biggest risk: it does not show the product cleans as well as the usual brand, and the upfront bottle cost could still undercut the sum.
-- Keep the bottle x busy-practicals (2/5): Strongest match: a bottle that lasts means one less thing to replace, which is mildly reassuring.; Biggest risk: the calm, unhurried refilling scene can read as a ritual, which feeds the barrier that refilling is another chore, and there is no convenience or never-run-out message.
-- Keep the bottle x committed-greens (5/5): Strongest match: it echoes their hook 'The most sustainable bottle is the one you keep' and gives a specific tested figure, which suits a segment tired of greenwashing.; Biggest risk: the five-year figure needs its test method shown, as their hook 'here is how we measured it' implies, or this segment may treat it as another unsupported claim.
-- Keep the bottle x home-aesthetes (5/5): Strongest match: soft light, an aluminium bottle by the sink and an uncluttered feel match their hooks about a calmer kitchen and a bottle worth leaving out.; Biggest risk: the higher upfront bottle cost is not addressed, and they may still doubt that refilling is worth the effort.
-- Keep the bottle x sceptical-savers (2/5): Strongest match: a specific tested figure rather than a vague promise fits their wish for proof.; Biggest risk: no cost per wash is shown, the mood is emotional and lifestyle-led, and a premium bottle you keep highlights the upfront cost they already object to.
-- The only hack is the doormat x busy-practicals (4/5): Strongest match: the letterbox fact is almost identical to their hook 'Refills arrive through the letterbox, so you never run out', and it makes refilling an ordinary routine.; Biggest risk: the wry hack humour is not clearly tied to saving time, and the concept does not show how quick the refill itself is.
-- The only hack is the doormat x committed-greens (2/5): Strongest match: the plain, checkable fact and the lack of absolute claims suit a segment wary of overclaiming.; Biggest risk: a letterbox fit says nothing about impact or plastic reduction, so it gives none of the evidence this segment needs.
-- The only hack is the doormat x home-aesthetes (2/5): Strongest match: the habit of refills landing on the doormat supports the idea of small, considered upgrades.; Biggest risk: an ordinary hallway scene with post is cheerful but not design-led, so it does little for a segment driven by how the home looks and feels.
-- The only hack is the doormat x sceptical-savers (3/5): Strongest match: dry humour, no lecture and a single checkable fact suit a segment that dislikes being preached at.; Biggest risk: it offers no cost per wash and no cleaning performance proof, so it does not answer their main needs.
+- The whole claim x busy-practicals (2/5): Strongest match: one plain claim is quick to take in and does not lecture.; Biggest risk: a plastic figure speaks to eco motivation, which is low for this segment. It does nothing about their barrier that refilling sounds like another chore.
+- The whole claim x committed-greens (5/5): Strongest match: a single checkable number with a stated limit gives the evidence they ask for and answers their greenwashing fatigue. It matches their own hook on the refill-plastic proof point.; Biggest risk: the line says '80% less plastic per refill' without the 'than a standard 500ml bottle' comparison. A careful reader may ask what the figure is measured against.
+- The whole claim x home-aesthetes (2/5): Strongest match: the plain worktop and soft daylight suit their taste for calm and uncluttered scenes.; Biggest risk: a number-led line gives them nothing about design, calm or self-expression, and does not ease their doubt that the refill system is worth the effort.
+- The whole claim x sceptical-savers (3/5): Strongest match: a specific figure with no badges or lifestyle lecture suits their wish not to be preached at.; Biggest risk: the claim is about plastic, not cost per wash or cleaning performance, which are the things they need to see.
+- Keep the bottle x busy-practicals (2/5): Strongest match: the bottle is kept on view and the refill is shown as simple and repeatable.; Biggest risk: an unhurried morning ritual is a poor fit for time-poor parents and shift workers. Celebrating the refill may reinforce their view that it is another chore.
+- Keep the bottle x committed-greens (3/5): Strongest match: keeping the bottle links to their hook on a bottle tested to last at least five years of daily use (bottle-life proof point).; Biggest risk: the line and visual carry mood, not evidence, so this segment gets no clear measure of impact.
+- Keep the bottle x home-aesthetes (5/5): Strongest match: the bottle on the windowsill and the calm kitchen echo their hooks about a bottle they will not hide under the sink and a calmer kitchen. Those hooks stay as tone and are not turned into claims.; Biggest risk: it does not address the higher upfront bottle cost, so the worth-the-effort doubt may remain.
+- Keep the bottle x sceptical-savers (2/5): Strongest match: it has no lecture and no fear of dirt, which they would accept.; Biggest risk: a ritual of care offers no cost per wash and no proof of performance. It may read as lifestyle styling aimed at someone else.
+- Not a hack, a habit x busy-practicals (3/5): Strongest match: the anti-hack stance and the plain, wry tone suit people who want things sorted with little thought.; Biggest risk: 'a habit' still implies something to maintain, and the idea gives no reassurance about convenience or refills running out.
+- Not a hack, a habit x committed-greens (3/5): Strongest match: setting the idea against hype fits their suspicion of anything that sounds too good to be true.; Biggest risk: the proof point is price, not plastic or durability, so the main evidence they look for is missing.
+- Not a hack, a habit x home-aesthetes (3/5): Strongest match: the understated, wry style and the same bottle seen in different homes suit their taste for considered small upgrades.; Biggest risk: plain dated captions carry less visual appeal than they want, and the price angle does not speak to design or calm.
+- Not a hack, a habit x sceptical-savers (4/5): Strongest match: the idea builds on the refill-price proof point, costs less per wash than the bottle it replaces, which matches their top need. The line also avoids a lifestyle lecture.; Biggest risk: the line and visual do not show a cost per wash figure, and the upfront bottle cost is left unaddressed.
 
 ## Caveats
 
-- This is a synthetic exercise, not research. The scores are a structured judgement against written segment definitions, with no real respondents involved.
-- Averages are simple means across four segments. Weighting by the synthetic panel sizes (Busy Practicals 32%, Home Aesthetes 24%, Sceptical Savers 23%, Committed Greens 21%) gives roughly c2 3.35, c1 3.01 and c3 2.87, so the order does not change.
-- c2 wins on two strong segments (Committed Greens and Home Aesthetes) but scores only 2 with Busy Practicals, the largest segment, and with Sceptical Savers. A real test should check whether it can carry a convenience or cost-per-wash line.
-- c1 is the safest fit for Sceptical Savers (5) but weak elsewhere. c3 is strongest for Busy Practicals (4) but thin on evidence for the other three segments.
-- I could only read the four audience files and the concept brief. Brand, tone and category files cited by the concepts were not provided, so claims such as the five-year bottle life, the refill price and the letterbox fit are taken as given and not verified.
-- Segment scores rely on centroid values and stated needs, barriers and hooks. They cannot show how real people react to the creative, tone or media context.
+- This is a synthetic exercise, not research. The scores are judgements made from written segment profiles, not responses from real people.
+- Segment profiles are themselves synthetic, so the scores reflect the assumptions in them.
+- The margin between concepts is small (3.0, 3.0 and 3.25 on a simple average). Weighting by the stated segment sizes gives the same order, but the result is not robust and should not be treated as a finding.
+- c1 gives the figure '80% less plastic per refill' without the comparison to a standard 500ml bottle. Any live version should keep the full proof point wording.
+- c3 would need the cost per wash shown plainly to support the refill-price proof point, and its framing should not go beyond that proof point.
+- c2 uses home aesthete mood lines as tone only. They carry no proof point and must not be treated as claims.
+- Proof point wording was taken from the segment message hooks. Final copy should be checked against knowledge/brand/world.yaml.
+- Concepts were scored as written. Execution, media and formats were not tested.
 
-Sources: `knowledge/audiences/busy-practicals.yaml` (barriers), `knowledge/audiences/busy-practicals.yaml` (message_hooks), `knowledge/audiences/committed-greens.yaml` (needs), `knowledge/audiences/committed-greens.yaml` (message_hooks), `knowledge/audiences/home-aesthetes.yaml` (barriers), `knowledge/audiences/home-aesthetes.yaml` (message_hooks), `knowledge/audiences/sceptical-savers.yaml` (needs), `knowledge/audiences/sceptical-savers.yaml` (message_hooks)
+Sources: `knowledge/audiences/busy-practicals.yaml` (barriers), `knowledge/audiences/committed-greens.yaml` (message_hooks), `knowledge/audiences/home-aesthetes.yaml` (message_hooks), `knowledge/audiences/sceptical-savers.yaml` (message_hooks), `knowledge/brand/world.yaml` (proof_points), `knowledge/category/insights.md` (Greenwashing fatigue), `knowledge/brand/tone-of-voice.md` (Claims)

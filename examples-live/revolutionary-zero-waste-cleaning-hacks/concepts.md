@@ -1,43 +1,43 @@
 # Campaign concepts
 
-## c1: Price per wash, shown (functional)
+## c1: The whole claim (functional)
 
-Answer the cleaning hack question with arithmetic. Every refill pack and every ad shows the running cost per wash next to the bottle it replaces, so a sceptical shopper can check the saving themselves. No lecture about the planet. Just the sum.
+Take the hype out of the trend. Instead of a big promise about cleaning without waste, state one specific, checkable number about what a Fernlow refill does and say plainly where the claim stops. This answers shoppers who now discount vague environmental claims, and gives Committed Greens the proof they want.
 
-Line: Less per wash than the bottle it replaces.
+Line: 80% less plastic per refill. That is the claim.
 
-Visual: Plain, well-lit shot of a refill pouch beside a standard bottle on a worktop. A simple cost-per-wash figure sits under each, taken from the real pack. No stock green imagery, no leaves, no slogans.
+Visual: A refill pouch beside a Fernlow bottle on a plain, uncluttered worktop in soft daylight. One number is set in clear type, with no badges, leaves or stamps.
 
-Proof point: `refill-price`
+Proof point: `refill-plastic`
 
-Why it fits: Sceptical Savers need a clear cost per wash and no lifestyle lectures. Price per wash drives repeat purchase more than upfront price. It also replaces a vague hack theme with one checkable claim, which suits practical honesty.
+Why it fits: It reframes the seed headline from an absolute claim to a single checkable point. That matches practical honesty and the category's greenwashing fatigue, and it keeps to one claim that the proof point supports.
 
-Sources: `knowledge/brand/world.yaml` (proof_points), `knowledge/category/insights.md` (Price per use), `knowledge/audiences/sceptical-savers.yaml` (needs), `knowledge/brand/tone-of-voice.md` (Claims)
+Sources: `knowledge/brand/tone-of-voice.md` (Claims), `knowledge/category/insights.md` (Greenwashing fatigue), `knowledge/brand/world.yaml` (values), `knowledge/audiences/committed-greens.yaml` (summary)
 
 ## c2: Keep the bottle (emotional)
 
-Cleaning hacks promise a quick fix. We offer something calmer: one bottle you keep and refill, tested to last at least five years of daily use. The feeling is of a home that is looked after steadily, not fixed in a rush.
+Cleaning as a small ritual of care. The bottle is designed to be kept, so refilling becomes a quiet, repeated moment in a calm kitchen rather than a clever trick. The mood is calm and order, not fear of dirt or a fight against grime.
 
-Line: One bottle. At least five years of daily use.
+Line: Keep the bottle. Refill the habit.
 
-Visual: Soft morning light on an aluminium bottle by a kitchen sink. A hand refills it from a pouch. Quiet, unhurried, uncluttered. A small on-screen note states the tested five-year figure.
+Visual: Early morning in a tidy kitchen. A hand tops up a Fernlow bottle that sits on the windowsill, not hidden under the sink. Warm light, unhurried pace, no before-and-after dirt shots.
 
 Proof point: `bottle-life`
 
-Why it fits: It rests on the values of Calm home and Made to last, and celebrates the repeat habit of refilling over a grand gesture. It states a specific, tested figure, which answers greenwashing fatigue and speaks to Committed Greens who want evidence and no overclaiming.
+Why it fits: It rests on the made to last value and the calm home value. The refilling ritual is celebrated, and the home aesthete mood lines stay as tone only and are not turned into claims.
 
-Sources: `knowledge/brand/world.yaml` (proof_points), `knowledge/brand/world.yaml` (values), `knowledge/category/insights.md` (Greenwashing fatigue), `knowledge/audiences/committed-greens.yaml` (needs)
+Sources: `knowledge/brand/world.yaml` (values), `knowledge/category/insights.md` (Small rituals), `knowledge/audiences/home-aesthetes.yaml` (message_hooks), `knowledge/brand/tone-of-voice.md` (Headlines and punctuation)
 
-## c3: The only hack is the doormat (cultural)
+## c3: Not a hack, a habit (cultural)
 
-Poke gentle fun at the cleaning hack culture of vinegar, lemons and mixing tricks. Our one hack is a fact: refill pouches fit through a standard UK letterbox. It lands on the doormat and the habit takes care of itself. Warm, dry and neighbourly.
+Set Fernlow against the culture of one-off cleaning hacks and viral shortcuts. The real change is the repeat behaviour of refilling, which works out cheaper over time. The campaign celebrates the ordinary repeat, and small habits adding up, over grand gestures.
 
-Line: Our only hack: it fits through the letterbox.
+Line: Not a hack. A habit.
 
-Visual: A refill pouch on a hallway doormat among the usual post. A cheerful, slightly wry scene in a normal British home. Captions are short and plain, with no hype.
+Visual: A simple series of everyday shots showing the same bottle being refilled over time in different homes. Each frame is captioned with a plain, dated note instead of a slogan, in a lightly wry, understated style.
 
-Proof point: `letterbox`
+Proof point: `refill-price`
 
-Why it fits: It joins the hack conversation without absolute claims, and swaps vague promises for one plain, checkable fact. It fits the helpful neighbour voice and the Small habits, big totals value, because refilling becomes an ordinary repeat routine.
+Why it fits: It takes the seed theme and moves it from hype to the small habit of refilling. It uses the small habits, big totals value and the cheaper-over-time benefit, and it makes no claim beyond what the proof point supports.
 
-Sources: `knowledge/brand/world.yaml` (proof_points), `knowledge/brand/tone-of-voice.md` (Principles), `knowledge/brand/tone-of-voice.md` (Claims), `knowledge/category/insights.md` (Greenwashing fatigue)
+Sources: `knowledge/brand/world.yaml` (values), `knowledge/brand/world.yaml` (positioning), `knowledge/category/insights.md` (Greenwashing fatigue), `knowledge/brand/tone-of-voice.md` (Headlines and punctuation)

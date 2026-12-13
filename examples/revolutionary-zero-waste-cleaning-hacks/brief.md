@@ -47,4 +47,4 @@ Warm, never preachy. Plain-spoken. Quietly witty. Short sentences, British spell
 - Recall of the proposition in real post-campaign research
 - Refill subscription sign-ups by segment
 
-Sources: `knowledge/brand/world.yaml` (proof_points), `knowledge/category/insights.md` (Refill intention gap), `knowledge/category/insights.md` (Kitchen as display), `knowledge/brand/tone-of-voice.md` (Principles), `knowledge/brand/visual-rules.md` (Layout)
+Sources: `knowledge/brand/world.yaml` (proof_points), `knowledge/category/insights.md` (Refill intention gap), `knowledge/category/insights.md` (Performance doubt), `knowledge/brand/tone-of-voice.md` (Principles), `knowledge/brand/visual-rules.md` (Layout)

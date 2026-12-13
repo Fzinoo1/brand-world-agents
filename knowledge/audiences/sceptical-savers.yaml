@@ -14,7 +14,9 @@ barriers:
 motivations: [value, performance, not being preached at]
 media: [Facebook, price comparison sites, YouTube reviews, local radio]
 preferred_formats: [comparison table, short video, price promotion]
+# Each hook names the proof point it rests on. proof_point: null means a tone line
+# that makes no factual claim and must not be turned into one.
 message_hooks:
-  - Costs less per wash than the bottle it replaces
-  - Tested on real Sunday roast trays
+  - {text: "Costs less per wash than the bottle it replaces", proof_point: refill-price}
+  - {text: "No lifestyle lecture, just the cost per wash", proof_point: null}
 centroid: {price_sensitivity: 5, eco_motivation: 1, convenience_need: 3, design_interest: 1, scepticism: 5}

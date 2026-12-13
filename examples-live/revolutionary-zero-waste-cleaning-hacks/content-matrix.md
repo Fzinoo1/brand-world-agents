@@ -2,14 +2,13 @@
 
 | Audience | Format | Message | Call to action |
 |---|---|---|---|
-| busy-practicals | short video | A refill pouch fits through a standard UK letterbox, so a refill can arrive at your door. Then you top up the bottle you keep. One bottle, refilled. | Set up your refills |
-| busy-practicals | app banner | Refill pouches fit through a standard UK letterbox. Keep the bottle. Let the refill come to you. | Order a refill |
-| committed-greens | carousel | The most sustainable bottle is the one you keep. One bottle, tested to last at least five years of daily use. Each refill pouch uses 80% less plastic than a standard 500ml bottle. Final frame shows how we tested. | See how we tested it |
-| committed-greens | long read | The most sustainable bottle is the one you keep. We set out the five-year daily use test and the 80% plastic comparison, what each figure covers and what it does not. | Read the evidence |
-| home-aesthetes | static image | Soft morning light on an aluminium bottle by the sink, a pouch beside it. The bottle you will not hide under the sink. One bottle. At least five years of daily use. | Find your bottle |
-| home-aesthetes | carousel | A calmer kitchen, one refill at a time. One message per frame: the bottle by the sink, the pouch beside it, the quiet refill, the five-year note. | Start your refill habit |
-| home-aesthetes | out of home | One bottle. At least five years of daily use. A whole bottle and pouch in soft light, with plenty of white space. | Find your bottle |
-| sceptical-savers | comparison table | A refill costs less per wash than the bottle it replaces. Keep the bottle and see the cost per wash side by side. Prices to be confirmed by the pricing team. | Compare the cost per wash |
-| sceptical-savers | short video | A refill costs less per wash than the bottle it replaces. The bottle is tested to last at least five years of daily use, so you buy it once. State the upfront bottle cost plainly. | Work out your saving |
+| busy-practicals | short video | Not a hack. A habit. Open the pouch, pour, put the bottle back. Refill pouches fit through a standard UK letterbox. | See how refilling works |
+| busy-practicals | app banner | Not a hack. A habit. Refill pouches fit through a standard UK letterbox. | See how refilling works |
+| committed-greens | carousel | Not a hack. A habit. Each refill pouch uses 80% less plastic than a standard 500ml bottle. Frame by frame, the same bottle, refilled again. | Read the detail |
+| committed-greens | long read | Why we say what we can prove. Each refill pouch uses 80% less plastic than a standard 500ml bottle. The aluminium bottle is tested to last at least five years of daily use. | Read the full story |
+| home-aesthetes | static image | The bottle you will not hide under the sink. Not a hack. A habit. A plain dated caption beneath the same bottle on the same shelf. | See the bottle |
+| home-aesthetes | carousel | A calmer kitchen, one refill at a time. The same bottle in different homes, each frame with a plain dated note. | See how refilling works |
+| sceptical-savers | comparison table | No lifestyle lecture, just the cost per wash. A refill costs less per wash than the bottle it replaces. Cost per wash figures to be supplied and checked before use. | Compare the cost per wash |
+| sceptical-savers | short video | Not a hack. A habit. A refill costs less per wash than the bottle it replaces. Dated captions show the same bottle refilled again and again. | Compare the cost per wash |
 
-Sources: `knowledge/brand/world.yaml` (proof_points), `knowledge/brand/visual-rules.md` (Layout), `knowledge/brand/tone-of-voice.md` (Principles), `knowledge/audiences/committed-greens.yaml` (message_hooks), `knowledge/audiences/home-aesthetes.yaml` (message_hooks)
+Sources: `knowledge/audiences/busy-practicals.yaml` (message_hooks), `knowledge/audiences/committed-greens.yaml` (message_hooks), `knowledge/audiences/home-aesthetes.yaml` (message_hooks), `knowledge/audiences/sceptical-savers.yaml` (message_hooks), `knowledge/brand/world.yaml` (proof_points), `knowledge/brand/tone-of-voice.md` (Claims)

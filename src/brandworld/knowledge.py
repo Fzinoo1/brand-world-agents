@@ -234,6 +234,11 @@ class KnowledgeBase:
         segs = [d.data for s, d in self.docs.items() if s.startswith("knowledge/audiences/")]
         return sorted(segs, key=lambda d: d["id"])  # type: ignore[index]
 
+    @staticmethod
+    def hook_texts(segment: dict) -> list[str]:
+        """Message hook wording. Hooks are {text, proof_point} records."""
+        return [h["text"] if isinstance(h, dict) else str(h) for h in segment["message_hooks"]]
+
     def segment_source(self, segment_id: str) -> str:
         return f"knowledge/audiences/{segment_id}.yaml"
 
