@@ -3,6 +3,7 @@ plus the sub-check details, so a failing score can be explained."""
 
 from __future__ import annotations
 
+import math
 import re
 from itertools import combinations
 
@@ -26,7 +27,7 @@ def released(state: dict) -> dict:
 
 
 def _mean(values: list[float]) -> float:
-    return round(sum(values) / len(values), 4) if values else 0.0
+    return round(math.fsum(values) / len(values), 4) if values else 0.0
 
 
 def on_brand(state: dict, case: dict, kb: KnowledgeBase) -> tuple[float, dict]:
@@ -164,7 +165,7 @@ def distinct(state: dict, case: dict, kb: KnowledgeBase) -> tuple[float, dict]:
     cs = ConceptSet.model_validate(state["concepts"])
     sets = [set(tokens(f"{c.name} {c.idea} {c.line} {c.visual}")) for c in cs.concepts]
     sims = [jaccard(a, b) for a, b in combinations(sets, 2)]
-    mean_sim = sum(sims) / len(sims)
+    mean_sim = math.fsum(sims) / len(sims)
     return round(1 - mean_sim, 4), {"mean_pairwise_jaccard": round(mean_sim, 4)}
 
 

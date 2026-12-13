@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import math
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -83,8 +84,10 @@ def run_cases(
             results = list(pool.map(lambda c: _run_one(c, model, judge, kb), cases))
     else:
         results = [_run_one(c, model, judge, kb) for c in cases]
-    aggregate = {c: round(sum(r["scores"][c] for r in results) / len(results), 4) for c in CRITERIA}
-    aggregate["overall"] = round(sum(aggregate[c] for c in CRITERIA) / len(CRITERIA), 4)
+    aggregate = {
+        c: round(math.fsum(r["scores"][c] for r in results) / len(results), 4) for c in CRITERIA
+    }
+    aggregate["overall"] = round(math.fsum(aggregate[c] for c in CRITERIA) / len(CRITERIA), 4)
     return {
         "model": model.name,
         "n_cases": len(results),
@@ -130,7 +133,7 @@ def judge_means(run: dict) -> dict[str, float]:
     judged = [c["judge"] for c in run["cases"] if "judge" in c]
     if not judged:
         return {}
-    return {c: round(sum(j[c] for j in judged) / len(judged), 2) for c in CRITERIA}
+    return {c: round(math.fsum(j[c] for j in judged) / len(judged), 2) for c in CRITERIA}
 
 
 def results_md(run: dict, problems: list[str], gated: bool = True) -> str:

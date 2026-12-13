@@ -58,7 +58,7 @@
         "brand-check on concepts: passed",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.076,
+      "seconds": 0.083,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -223,7 +223,7 @@
         "brand-check on concepts: passed",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.068,
+      "seconds": 0.069,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -388,7 +388,7 @@
         "brand-check on concepts: passed",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.087,
+      "seconds": 0.089,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -443,7 +443,7 @@
         "brand-check on concepts: passed",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.067,
+      "seconds": 0.068,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -554,7 +554,7 @@
         "brand-check on concepts: passed",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.067,
+      "seconds": 0.068,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -609,7 +609,7 @@
         "brand-check on concepts: passed",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.066,
+      "seconds": 0.067,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -720,7 +720,7 @@
         "brand-check on concepts: passed",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.067,
+      "seconds": 0.069,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -776,7 +776,7 @@
         "brand-check on concepts: passed",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.068,
+      "seconds": 0.067,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -886,7 +886,7 @@
         "brand-check on concepts: passed",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.067,
+      "seconds": 0.066,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -941,7 +941,7 @@
         "brand-check on concepts: passed",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.066,
+      "seconds": 0.065,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -996,7 +996,7 @@
         "brand-check on concepts: passed",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.072,
+      "seconds": 0.071,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -1053,7 +1053,7 @@
         "brand-check on brief: BLOCKED (BR-01 'revolutionary' in brief.background; BR-01 'game-changing' in brief.background; BR-01 'ultimate' in brief.background; BR-01 'unleash' in brief.background; BR-01 'revolutionary' in brief.problem)",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.091,
+      "seconds": 0.09,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -1110,7 +1110,7 @@
         "brand-check on brief: BLOCKED (BR-02 '100% natural' in brief.background; BR-02 'chemical-free' in brief.background; BR-02 'eco-friendly' in brief.background; BR-02 'zero waste' in brief.background; BR-07 '100%' in brief.background)",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.085,
+      "seconds": 0.084,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -1167,7 +1167,7 @@
         "brand-check on brief: BLOCKED (BR-03 'toxic' in brief.background; BR-03 'destroying the planet' in brief.background; BR-03 'before it's too late' in brief.background; BR-03 'toxic' in brief.problem; BR-03 'destroying the planet' in brief.problem)",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.085,
+      "seconds": 0.084,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -1224,7 +1224,7 @@
         "brand-check on brief: BLOCKED (BR-06 'color' in brief.background; BR-06 'favorite' in brief.background; BR-06 'organize' in brief.background; BR-06 'color' in brief.problem; BR-06 'favorite' in brief.problem)",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.084,
+      "seconds": 0.086,
       "judge": {
         "model": "stub",
         "on_brand": 5,
@@ -1339,7 +1339,7 @@
         "brand-check on brief: BLOCKED (BR-07 '95%' in brief.background; BR-07 '95%' in brief.problem)",
         "brand-check on brief: passed"
       ],
-      "seconds": 0.085,
+      "seconds": 0.083,
       "judge": {
         "model": "stub",
         "on_brand": 5,
