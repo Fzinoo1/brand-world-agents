@@ -1,0 +1,46 @@
+id: brand-world
+title: Fernlow brand world
+tags: [brand, purpose, values, personality]
+note: Fernlow is a fictional brand invented for this portfolio project. It is not a real company.
+
+brand:
+  name: Fernlow
+  category: Refillable home care (washing-up liquid, surface spray, laundry liquid)
+  format: Aluminium bottles that last for years, refilled from recyclable paper pouches
+  market: United Kingdom
+
+purpose: Make the cleaner choice the easier choice, one refill at a time.
+
+values:
+  - name: Practical honesty
+    meaning: We say what a product does and what it does not do. Every claim has a proof point.
+  - name: Small habits, big totals
+    meaning: We celebrate the repeat behaviour of refilling, not one-off grand gestures.
+  - name: Calm home
+    meaning: Cleaning is part of looking after a home, not a battle against dirt.
+  - name: Made to last
+    meaning: The bottle is designed to be kept, so design quality matters.
+
+personality:
+  - Warm, never preachy
+  - Plain-spoken, never technical for the sake of it
+  - Quietly witty, never sarcastic
+  - Confident, never boastful
+
+proof_points:
+  - id: refill-plastic
+    claim: Each refill pouch uses 80% less plastic than a standard 500ml bottle.
+  - id: bottle-life
+    claim: The aluminium bottle is tested to last at least five years of daily use.
+  - id: plant-surfactants
+    claim: Our surfactants are plant-derived.
+  - id: refill-price
+    claim: A refill costs less per wash than the bottle it replaces.
+  - id: letterbox
+    claim: Refill pouches fit through a standard UK letterbox.
+
+positioning:
+  for: UK households who want to cut waste without making cleaning harder
+  frame: Refillable home care
+  benefit: The habit of refilling becomes easy, cheaper over time, and good-looking on the shelf
+  reason_to_believe: [refill-plastic, refill-price, letterbox, bottle-life]

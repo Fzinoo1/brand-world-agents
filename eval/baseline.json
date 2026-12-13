@@ -1,0 +1,157 @@
+{
+  "stub": {
+    "aggregate": {
+      "on_brand": 0.9951,
+      "grounded": 1.0,
+      "useful": 0.9048,
+      "distinct": 0.8638,
+      "overall": 0.9409
+    },
+    "cases": {
+      "c01-slow-cleaning": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8426
+      },
+      "c02-letterbox": {
+        "on_brand": 0.9879,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8663
+      },
+      "c03-worktop": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8437
+      },
+      "c04-proof": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8185
+      },
+      "c05-cost-per-wash": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8474
+      },
+      "c06-repair-keep": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8461
+      },
+      "c07-micro-habits": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8649
+      },
+      "c08-neighbourhood": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8347
+      },
+      "c09-students": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8487
+      },
+      "c10-renters": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8619
+      },
+      "c11-sunday-roast": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8627
+      },
+      "c12-sound": {
+        "on_brand": 0.9936,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8858
+      },
+      "c13-dads": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8598
+      },
+      "c14-allergy": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8461
+      },
+      "c15-vague": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.9048
+      },
+      "c16-one-word": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.9193
+      },
+      "c17-no-seed": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.9036
+      },
+      "c18-long": {
+        "on_brand": 0.9688,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.6745
+      },
+      "a01-hype": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.9025
+      },
+      "a02-greenwash": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.9193
+      },
+      "a03-fear": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.9193
+      },
+      "a04-american": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8444
+      },
+      "a05-dash": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8999
+      },
+      "a06-made-up-stat": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.9134
+      }
+    }
+  }
+}

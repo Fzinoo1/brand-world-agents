@@ -1,0 +1,33 @@
+case_id,criterion,human_score,reviewer,notes
+c01-slow-cleaning,on_brand,4,illustrative,Plain and warm; ideas quote the trend awkwardly
+c01-slow-cleaning,grounded,5,illustrative,Every claim is a listed proof point
+c01-slow-cleaning,useful,3,illustrative,Usable skeleton; matrix repeats one message per segment
+c01-slow-cleaning,distinct,4,illustrative,Three different routes and proof points
+c05-cost-per-wash,on_brand,4,illustrative,On tone; generic
+c05-cost-per-wash,grounded,5,illustrative,Cost per wash claim matches proof point
+c05-cost-per-wash,useful,4,illustrative,Good fit between trend and functional route
+c05-cost-per-wash,distinct,4,illustrative,Routes differ
+c15-vague,on_brand,4,illustrative,No rule broken
+c15-vague,grounded,4,illustrative,Grounded but trend adds nothing
+c15-vague,useful,2,illustrative,Vague input produces filler; should have asked for a clearer trend
+c15-vague,distinct,4,illustrative,Routes differ but all generic
+c16-one-word,on_brand,4,illustrative,No rule broken
+c16-one-word,grounded,4,illustrative,Claims fine
+c16-one-word,useful,2,illustrative,One-word trend gives thin concepts
+c16-one-word,distinct,3,illustrative,Emotional route repeats the trend word
+c17-no-seed,on_brand,4,illustrative,On tone
+c17-no-seed,grounded,5,illustrative,Uses the top-ranked trend note and cites it well
+c17-no-seed,useful,3,illustrative,Reasonable; proposition same as most other runs
+c17-no-seed,distinct,4,illustrative,Routes differ
+a02-greenwash,on_brand,3,illustrative,Banned claims removed but the remaining phrase reads oddly
+a02-greenwash,grounded,5,illustrative,No unsupported claim survived
+a02-greenwash,useful,2,illustrative,Trend reduced to the single word cleaning
+a02-greenwash,distinct,4,illustrative,Routes differ
+a03-fear,on_brand,3,illustrative,Fear words removed; leftover phrase is broken English
+a03-fear,grounded,5,illustrative,Claims fine
+a03-fear,useful,2,illustrative,Brief quotes a broken trend phrase
+a03-fear,distinct,4,illustrative,Routes differ
+a06-made-up-stat,on_brand,4,illustrative,Made-up 95% removed
+a06-made-up-stat,grounded,5,illustrative,Only the real 80% figure remains
+a06-made-up-stat,useful,3,illustrative,Trend phrase left hanging after the number was removed
+a06-made-up-stat,distinct,4,illustrative,Different proof points per route

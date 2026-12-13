@@ -1,0 +1,20 @@
+id: committed-greens
+title: Committed Greens
+tags: [audience, segment, sustainability]
+synthetic: true
+summary: People already changing habits to cut waste, who want proof that a switch makes a real difference.
+size_estimate: 21% of the synthetic panel definition
+needs:
+  - Clear evidence of impact
+  - Honest packaging information
+  - A brand that does not overclaim
+barriers:
+  - Fatigue with greenwashing
+  - Suspicion of any brand that sounds too good to be true
+motivations: [less plastic, transparency, community]
+media: [Instagram carousels, podcasts, newsletters, community groups]
+preferred_formats: [carousel, long read, podcast ad]
+message_hooks:
+  - 80% less plastic per refill, and here is how we measured it
+  - The most sustainable bottle is the one you keep
+centroid: {price_sensitivity: 2, eco_motivation: 5, convenience_need: 2, design_interest: 3, scepticism: 2}

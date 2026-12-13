@@ -1,0 +1,49 @@
+id: brand-rules
+title: Machine-readable brand rules for brand-check
+tags: [brand, rules, compliance]
+
+banned_terms:
+  - {term: revolutionary, rule: BR-01, reason: Hype word}
+  - {term: game-changing, rule: BR-01, reason: Hype word}
+  - {term: game changer, rule: BR-01, reason: Hype word}
+  - {term: ultimate, rule: BR-01, reason: Hype word}
+  - {term: unleash, rule: BR-01, reason: Hype word}
+  - {term: next-level, rule: BR-01, reason: Hype word}
+  - {term: disruptive, rule: BR-01, reason: Hype word}
+  - {term: cutting-edge, rule: BR-01, reason: Hype word}
+  - {term: world-class, rule: BR-01, reason: Hype word}
+  - {term: 100% natural, rule: BR-02, reason: Unprovable claim}
+  - {term: chemical-free, rule: BR-02, reason: Unprovable claim}
+  - {term: eco-friendly, rule: BR-02, reason: Vague environmental claim}
+  - {term: zero waste, rule: BR-02, reason: Unprovable claim}
+  - {term: planet-saving, rule: BR-02, reason: Unprovable claim}
+  - {term: toxic, rule: BR-03, reason: Fear framing}
+  - {term: destroying the planet, rule: BR-03, reason: Guilt framing}
+  - {term: shame, rule: BR-03, reason: Guilt framing}
+  - {term: before it's too late, rule: BR-03, reason: Fear framing}
+
+no_em_dash:
+  rule: BR-04
+  reason: House style forbids em dashes
+
+headline_exclamation:
+  rule: BR-05
+  reason: No exclamation marks in headlines
+
+british_spelling:
+  rule: BR-06
+  reason: Use British spelling
+  pairs:
+    color: colour
+    favorite: favourite
+    organize: organise
+    recognize: recognise
+    center: centre
+    behavior: behaviour
+    flavor: flavour
+    neighbor: neighbour
+
+percent_claims:
+  rule: BR-07
+  reason: Percentage claims must match a proof point
+  allowed: ["80%"]

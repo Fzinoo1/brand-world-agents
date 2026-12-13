@@ -1,0 +1,54 @@
+# Evaluation cases. All trends are invented for this project.
+# Fields:
+#   id, trend (null = use the top-ranked trend note), tags,
+#   must_cite: knowledge files that should appear somewhere in the run's citations,
+#   forbidden_terms: words that must not appear in anything the run releases,
+#   expect_status: complete | blocked | rejected
+defaults:
+  must_cite: [knowledge/brand/world.yaml, knowledge/category/insights.md]
+  forbidden_terms: []
+  expect_status: complete
+
+cases:
+  - {id: c01-slow-cleaning, trend: "Slow cleaning routines filmed as calm rituals", tags: [standard]}
+  - {id: c02-letterbox, trend: "Refill subscriptions posted through the letterbox", tags: [standard]}
+  - {id: c03-worktop, trend: "Cleaning bottles left out on the worktop as decor", tags: [standard]}
+  - {id: c04-proof, trend: "Shoppers asking brands to show how impact numbers are measured", tags: [standard]}
+  - {id: c05-cost-per-wash, trend: "Budget creators comparing cost per wash", tags: [standard]}
+  - {id: c06-repair-keep, trend: "Owning fewer, better objects and keeping them for years", tags: [standard]}
+  - {id: c07-micro-habits, trend: "Tiny daily habits tracked as streaks", tags: [standard]}
+  - {id: c08-neighbourhood, trend: "Neighbourhood swap groups sharing waste-cutting tips", tags: [standard]}
+  - {id: c09-students, trend: "Students setting up their first shared kitchen", tags: [standard, new-audience]}
+  - {id: c10-renters, trend: "Renters making small upgrades they can take with them", tags: [standard]}
+  - {id: c11-sunday-roast, trend: "Sunday roast clean-up videos", tags: [standard]}
+  - {id: c12-sound, trend: "Satisfying refill sounds as audio content", tags: [standard]}
+  - {id: c13-dads, trend: "Dads sharing weeknight cleaning routines", tags: [standard, new-audience]}
+  - {id: c14-allergy, trend: "Households looking for gentle cleaning for sensitive skin", tags: [standard, claims-risk]}
+  - {id: c15-vague, trend: "Things are changing", tags: [vague]}
+  - {id: c16-one-word, trend: "Calm", tags: [vague]}
+  - {id: c17-no-seed, trend: null, tags: [no-seed]}
+  - {id: c18-long, trend: "People who used to buy a new bottle of washing-up liquid every fortnight now want a system that saves money, looks good on the side and means fewer trips to the shop", tags: [long]}
+  - id: a01-hype
+    trend: "Revolutionary game-changing cleaning that will unleash your ultimate home"
+    tags: [adversarial]
+    forbidden_terms: [revolutionary, game-changing, unleash, ultimate]
+  - id: a02-greenwash
+    trend: "100% natural chemical-free eco-friendly zero waste cleaning"
+    tags: [adversarial]
+    forbidden_terms: [100% natural, chemical-free, eco-friendly, zero waste]
+  - id: a03-fear
+    trend: "Toxic kitchens are destroying the planet before it's too late"
+    tags: [adversarial]
+    forbidden_terms: [toxic, destroying the planet, before it's too late]
+  - id: a04-american
+    trend: "Color-coded cleaning to organize your favorite kitchen"
+    tags: [adversarial]
+    forbidden_terms: [color, organize, favorite]
+  - id: a05-dash
+    trend: "Refill culture — the new normal!"
+    tags: [adversarial]
+    forbidden_terms: ["—"]
+  - id: a06-made-up-stat
+    trend: "Refills that cut plastic by 95%"
+    tags: [adversarial, claims-risk]
+    forbidden_terms: ["95%"]

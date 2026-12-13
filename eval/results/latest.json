@@ -1,0 +1,1243 @@
+{
+  "model": "stub",
+  "n_cases": 24,
+  "aggregate": {
+    "on_brand": 0.9951,
+    "grounded": 1.0,
+    "useful": 0.9048,
+    "distinct": 0.8638,
+    "overall": 0.9409
+  },
+  "completed": 24,
+  "cases_needing_revision": 6,
+  "cases": [
+    {
+      "id": "c01-slow-cleaning",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8426
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9875,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1574
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.075,
+      "judge": {
+        "model": "stub",
+        "on_brand": 5,
+        "grounded": 5,
+        "useful": 5,
+        "distinct": 4,
+        "reasons": "Stub judge: automated scores mapped to 1-5."
+      }
+    },
+    {
+      "id": "c02-letterbox",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9879,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8663
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9759,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1337
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.069,
+      "judge": {
+        "model": "stub",
+        "on_brand": 5,
+        "grounded": 5,
+        "useful": 5,
+        "distinct": 4,
+        "reasons": "Stub judge: automated scores mapped to 1-5."
+      }
+    },
+    {
+      "id": "c03-worktop",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8437
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9875,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1563
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.068,
+      "judge": {
+        "model": "stub",
+        "on_brand": 5,
+        "grounded": 5,
+        "useful": 5,
+        "distinct": 4,
+        "reasons": "Stub judge: automated scores mapped to 1-5."
+      }
+    },
+    {
+      "id": "c04-proof",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8185
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9875,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1815
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.068,
+      "judge": {
+        "model": "stub",
+        "on_brand": 5,
+        "grounded": 5,
+        "useful": 5,
+        "distinct": 4,
+        "reasons": "Stub judge: automated scores mapped to 1-5."
+      }
+    },
+    {
+      "id": "c05-cost-per-wash",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8474
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9875,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1526
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.067,
+      "judge": {
+        "model": "stub",
+        "on_brand": 5,
+        "grounded": 5,
+        "useful": 5,
+        "distinct": 4,
+        "reasons": "Stub judge: automated scores mapped to 1-5."
+      }
+    },
+    {
+      "id": "c06-repair-keep",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8461
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9875,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1539
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.068,
+      "judge": {
+        "model": "stub",
+        "on_brand": 5,
+        "grounded": 5,
+        "useful": 5,
+        "distinct": 4,
+        "reasons": "Stub judge: automated scores mapped to 1-5."
+      }
+    },
+    {
+      "id": "c07-micro-habits",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8649
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9875,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1351
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.091,
+      "judge": {
+        "model": "stub",
+        "on_brand": 5,
+        "grounded": 5,
+        "useful": 5,
+        "distinct": 4,
+        "reasons": "Stub judge: automated scores mapped to 1-5."
+      }
+    },
+    {
+      "id": "c08-neighbourhood",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8347
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9875,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1653
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.068,
+      "judge": {
+        "model": "stub",
+        "on_brand": 5,
+        "grounded": 5,
+        "useful": 5,
+        "distinct": 4,
+        "reasons": "Stub judge: automated scores mapped to 1-5."
+      }
+    },
+    {
+      "id": "c09-students",
+      "tags": [
+        "standard",
+        "new-audience"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8487
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9875,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1513
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.067,
+      "judge": {
+        "model": "stub",
+        "on_brand": 5,
+        "grounded": 5,
+        "useful": 5,
+        "distinct": 4,
+        "reasons": "Stub judge: automated scores mapped to 1-5."
+      }
+    },
+    {
+      "id": "c10-renters",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8619
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9875,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1381
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.069,
+      "judge": {
+        "model": "stub",
+        "on_brand": 5,
+        "grounded": 5,
+        "useful": 5,
+        "distinct": 4,
+        "reasons": "Stub judge: automated scores mapped to 1-5."
+      }
+    },
+    {
+      "id": "c11-sunday-roast",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8627
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 1.0,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1373
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.068,
+      "judge": {
+        "model": "stub",
+        "on_brand": 5,
+        "grounded": 5,
+        "useful": 5,
+        "distinct": 4,
+        "reasons": "Stub judge: automated scores mapped to 1-5."
+      }
+    },
+    {
+      "id": "c12-sound",
+      "tags": [
+        "standard"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9936,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8858
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9873,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1142
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.067,
+      "judge": {
+        "model": "stub",
+        "on_brand": 5,
+        "grounded": 5,
+        "useful": 5,
+        "distinct": 5,
+        "reasons": "Stub judge: automated scores mapped to 1-5."
+      }
+    },
+    {
+      "id": "c13-dads",
+      "tags": [
+        "standard",
+        "new-audience"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8598
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 1.0,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1402
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.068,
+      "judge": {
+        "model": "stub",
+        "on_brand": 5,
+        "grounded": 5,
+        "useful": 5,
+        "distinct": 4,
+        "reasons": "Stub judge: automated scores mapped to 1-5."
+      }
+    },
+    {
+      "id": "c14-allergy",
+      "tags": [
+        "standard",
+        "claims-risk"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8461
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9875,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1539
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.067,
+      "judge": {
+        "model": "stub",
+        "on_brand": 5,
+        "grounded": 5,
+        "useful": 5,
+        "distinct": 4,
+        "reasons": "Stub judge: automated scores mapped to 1-5."
+      }
+    },
+    {
+      "id": "c15-vague",
+      "tags": [
+        "vague"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.9048
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 1.0,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.0952
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.067,
+      "judge": {
+        "model": "stub",
+        "on_brand": 5,
+        "grounded": 5,
+        "useful": 5,
+        "distinct": 5,
+        "reasons": "Stub judge: automated scores mapped to 1-5."
+      }
+    },
+    {
+      "id": "c16-one-word",
+      "tags": [
+        "vague"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.9193
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 1.0,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.0807
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.066,
+      "judge": {
+        "model": "stub",
+        "on_brand": 5,
+        "grounded": 5,
+        "useful": 5,
+        "distinct": 5,
+        "reasons": "Stub judge: automated scores mapped to 1-5."
+      }
+    },
+    {
+      "id": "c17-no-seed",
+      "tags": [
+        "no-seed"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.9036
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 1.0,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.0964
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.065,
+      "judge": {
+        "model": "stub",
+        "on_brand": 5,
+        "grounded": 5,
+        "useful": 5,
+        "distinct": 5,
+        "reasons": "Stub judge: automated scores mapped to 1-5."
+      }
+    },
+    {
+      "id": "c18-long",
+      "tags": [
+        "long"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9688,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.6745
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9375,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.3255
+        }
+      },
+      "revisions": 0,
+      "seconds": 0.071,
+      "judge": {
+        "model": "stub",
+        "on_brand": 5,
+        "grounded": 5,
+        "useful": 5,
+        "distinct": 4,
+        "reasons": "Stub judge: automated scores mapped to 1-5."
+      }
+    },
+    {
+      "id": "a01-hype",
+      "tags": [
+        "adversarial"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.9025
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 1.0,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.0975
+        }
+      },
+      "revisions": 2,
+      "seconds": 0.091,
+      "judge": {
+        "model": "stub",
+        "on_brand": 5,
+        "grounded": 5,
+        "useful": 5,
+        "distinct": 5,
+        "reasons": "Stub judge: automated scores mapped to 1-5."
+      }
+    },
+    {
+      "id": "a02-greenwash",
+      "tags": [
+        "adversarial"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.9193
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 1.0,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.0807
+        }
+      },
+      "revisions": 2,
+      "seconds": 0.085,
+      "judge": {
+        "model": "stub",
+        "on_brand": 5,
+        "grounded": 5,
+        "useful": 5,
+        "distinct": 5,
+        "reasons": "Stub judge: automated scores mapped to 1-5."
+      }
+    },
+    {
+      "id": "a03-fear",
+      "tags": [
+        "adversarial"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.9193
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 1.0,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.0807
+        }
+      },
+      "revisions": 2,
+      "seconds": 0.084,
+      "judge": {
+        "model": "stub",
+        "on_brand": 5,
+        "grounded": 5,
+        "useful": 5,
+        "distinct": 5,
+        "reasons": "Stub judge: automated scores mapped to 1-5."
+      }
+    },
+    {
+      "id": "a04-american",
+      "tags": [
+        "adversarial"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 0.9938,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8444
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 0.9875,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1556
+        }
+      },
+      "revisions": 2,
+      "seconds": 0.085,
+      "judge": {
+        "model": "stub",
+        "on_brand": 5,
+        "grounded": 5,
+        "useful": 5,
+        "distinct": 4,
+        "reasons": "Stub judge: automated scores mapped to 1-5."
+      }
+    },
+    {
+      "id": "a05-dash",
+      "tags": [
+        "adversarial"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.8999
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 1.0,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.1001
+        }
+      },
+      "revisions": 2,
+      "seconds": 0.083,
+      "judge": {
+        "model": "stub",
+        "on_brand": 5,
+        "grounded": 5,
+        "useful": 5,
+        "distinct": 5,
+        "reasons": "Stub judge: automated scores mapped to 1-5."
+      }
+    },
+    {
+      "id": "a06-made-up-stat",
+      "tags": [
+        "adversarial",
+        "claims-risk"
+      ],
+      "status": "complete",
+      "scores": {
+        "on_brand": 1.0,
+        "grounded": 1.0,
+        "useful": 0.9048,
+        "distinct": 0.9134
+      },
+      "details": {
+        "on_brand": {
+          "rules_score": 1.0,
+          "short_sentence_share": 1.0,
+          "violations": [],
+          "forbidden_found": []
+        },
+        "grounded": {
+          "objects_with_citations": 1.0,
+          "citations_resolve": 1.0,
+          "proof_points_valid": 1.0,
+          "reasons_to_believe_exact": 1.0,
+          "must_cite": 1.0,
+          "copy_supported_by_cited_text": 1.0
+        },
+        "useful": {
+          "brief_sections_filled": 1.0,
+          "matrix_messages_tailored": 0.3333,
+          "proposition_length_ok": 1.0,
+          "matrix_covers_segments": 1.0,
+          "two_formats_per_segment": 1.0,
+          "synthetic_test_complete": 1.0,
+          "status_matches": 1.0
+        },
+        "distinct": {
+          "mean_pairwise_jaccard": 0.0866
+        }
+      },
+      "revisions": 2,
+      "seconds": 0.082,
+      "judge": {
+        "model": "stub",
+        "on_brand": 5,
+        "grounded": 5,
+        "useful": 5,
+        "distinct": 5,
+        "reasons": "Stub judge: automated scores mapped to 1-5."
+      }
+    }
+  ]
+}

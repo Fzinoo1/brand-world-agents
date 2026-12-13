@@ -1,0 +1,20 @@
+id: home-aesthetes
+title: Home Aesthetes
+tags: [audience, segment, design]
+synthetic: true
+summary: Renters and first-time buyers who treat their kitchen as part of how their home looks and feels.
+size_estimate: 24% of the synthetic panel definition
+needs:
+  - Products that look good left out on the side
+  - A calm, uncluttered home
+  - Small upgrades that feel considered
+barriers:
+  - Higher upfront bottle cost
+  - Unsure the refill system is worth the effort
+motivations: [design, calm, self-expression]
+media: [Pinterest, Instagram, interiors magazines, YouTube home tours]
+preferred_formats: [static image, carousel, out of home]
+message_hooks:
+  - The bottle you will not hide under the sink
+  - A calmer kitchen, one refill at a time
+centroid: {price_sensitivity: 2, eco_motivation: 3, convenience_need: 3, design_interest: 5, scepticism: 2}

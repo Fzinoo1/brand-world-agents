@@ -1,0 +1,20 @@
+id: sceptical-savers
+title: Sceptical Savers
+tags: [audience, segment, value]
+synthetic: true
+summary: Budget-focused households who doubt green products work and suspect they cost more.
+size_estimate: 23% of the synthetic panel definition
+needs:
+  - Clear cost per wash
+  - Proof that it cleans as well as the usual brand
+  - No lifestyle lectures
+barriers:
+  - Belief that eco products are weaker
+  - Upfront cost of the bottle
+motivations: [value, performance, not being preached at]
+media: [Facebook, price comparison sites, YouTube reviews, local radio]
+preferred_formats: [comparison table, short video, price promotion]
+message_hooks:
+  - Costs less per wash than the bottle it replaces
+  - Tested on real Sunday roast trays
+centroid: {price_sensitivity: 5, eco_motivation: 1, convenience_need: 3, design_interest: 1, scepticism: 5}

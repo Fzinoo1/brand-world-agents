@@ -1,0 +1,20 @@
+id: busy-practicals
+title: Busy Practicals
+tags: [audience, segment, convenience]
+synthetic: true
+summary: Time-poor parents and shift workers who want cleaning sorted with as little thought as possible.
+size_estimate: 32% of the synthetic panel definition
+needs:
+  - Products that work first time
+  - Fewer trips to the shop
+  - Routines that fit around work and children
+barriers:
+  - Refilling sounds like another chore
+  - Worry that refills will run out at the wrong moment
+motivations: [convenience, reliability, saving time]
+media: [Instagram Reels, TikTok, supermarket app, radio in the car]
+preferred_formats: [short video, app banner, audio]
+message_hooks:
+  - Refills arrive through the letterbox, so you never run out
+  - Ten-second refills
+centroid: {price_sensitivity: 3, eco_motivation: 2, convenience_need: 5, design_interest: 2, scepticism: 3}
